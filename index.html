@@ -49,7 +49,7 @@
     <div class="head"><h2>Help to improve a glyph</h2></div>
     <ol class="steps">
       <li><b>Open a page and click a glyph.</b> You see its ink on the photograph and its current shape next to it.</li>
-      <li><b>Trace it.</b> The current shape is already there in red. Add what is missing with the pen and take away what is wrong with the eraser.</li>
+      <li><b>Trace it.</b> The current shape is already there in red. Add what is missing with the pen and take away what is wrong with the eraser. The whole word is shown above, so you can go on with the next glyph.</li>
       <li><b>Send it.</b> The page prepares a GitHub issue for you. Every correction is looked at before it goes into the next version.</li>
     </ol>
   </section>
@@ -91,7 +91,8 @@
 
 <dialog id="tracer" aria-labelledby="ttitle">
   <div class="bar"><h2 id="ttitle">Trace a glyph</h2><span id="tword"></span><button type="button" id="tclose">Close</button></div>
-  <p id="thint">Red is the current shape. Paint what is missing, erase what does not belong to this glyph. Where two glyphs share a stroke, it may belong to both.<br><span class="mouse"><b>Mouse wheel:</b> pen size. <b>Right button:</b> erase. </span><b>Threshold 0:</b> paint anywhere. <b>Threshold 190:</b> only dark ink is painted.<span class="mouse"> <b>Q</b> switches between 0 and 190.</span></p>
+  <p id="thint">Red is the current shape. Paint what is missing, erase what does not belong to this glyph. Where two glyphs share a stroke, it may belong to both. Click another glyph of the word to go on with it, your change is kept.<br><span class="mouse"><b>Mouse wheel:</b> pen size. <b>Right button:</b> erase. </span><b>Threshold 0:</b> paint anywhere. <b>Threshold 190:</b> only dark ink is painted.<span class="mouse"> <b>Q</b> switches between 0 and 190.</span></p>
+  <div id="tstrip"><canvas id="twcan" aria-hidden="true"></canvas><div class="chips"><button type="button" id="tprev" aria-label="Previous glyph">‹</button><span id="twbtn" role="group" aria-label="Glyphs of this word"></span><button type="button" id="tnext" aria-label="Next glyph">›</button></div></div>
   <div id="tarea"><canvas id="tcan" aria-label="Drawing area"></canvas></div>
   <div class="bar tools">
     <span class="grp seg" role="group" aria-label="Tool"><button type="button" id="tpen">Pen</button><button type="button" id="terase">Eraser</button></span>

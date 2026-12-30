@@ -67,7 +67,7 @@ footer{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;pa
 aside{overflow:auto;background:var(--bg);border-left:1px solid var(--line)}
 #sel{padding:18px;background:var(--deep)}#sel h2{font:600 28px/1.2 var(--mono);margin-bottom:2px}
 #sel .pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin:12px 0}#sel canvas{width:100%;display:block}#sel .pair small{color:var(--dim)}
-#sel .chips{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}#sel .chips button{font-family:var(--mono);min-width:44px;padding:4px 8px}#sel .chips [aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:var(--on)}#sel .chips .none{border-style:dashed}
+.chips{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}.chips button{font-family:var(--mono);min-width:44px;padding:4px 8px}.chips [aria-pressed=true]{background:var(--mark);border-color:var(--mark);color:var(--on)}.chips .none{border-style:dashed}
 #sel dl{display:grid;grid-template-columns:auto 1fr;gap:2px 16px;margin:12px 0;font-size:16px}#sel dt{color:var(--dim)}#sel dd{margin:0}
 #sel .acts{margin-top:12px}
 #text{padding:18px}#text h2{font-size:19px;margin-bottom:6px}#text .ln{display:flex;gap:10px;padding:5px 0}#text .ln>i{flex:0 0 3em;font:14px/28px var(--mono);color:var(--dim)}
@@ -86,3 +86,5 @@ dialog h2{font-size:21px}
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.hero .stage{height:52vh;min-height:320px}.work{grid-template-columns:minmax(0,1fr);height:auto}.work .stage{height:58vh}aside{border:0;overflow:visible}#top{flex-wrap:wrap;position:static}#top nav{order:3;width:100%;justify-content:space-between}#top nav a{padding:8px 4px}#files>div{grid-template-columns:minmax(0,1fr) auto}#files .t{grid-column:1/-1}#files span{text-align:left}}
 @media(max-width:520px){.brand{font-size:17px;flex:0 0 100%}#theme{order:1}#tray{order:2;margin-left:auto}#theme,#tray{padding:4px 10px;font-size:15px;white-space:nowrap}#top{gap:4px 10px}#beta{font-size:14px}#rbar{gap:6px 8px;padding-block:6px}#rbar button,#rbar select{padding:4px 9px;font-size:15px}#rbar .tick{font-size:14px;gap:6px}#tracer{overflow:auto}#tarea{flex:0 0 44dvh}#thint{font-size:15px;line-height:1.3}#tracer .bar{padding-block:4px}#tracer h2{font-size:22px}#tword{font-size:14px;flex:1}#tracer .tools input[type=range]{width:96px}#sheet{gap:6px}#sheet a{padding:5px}#sheet a img{height:190px}.bar .grp button{padding:6px 11px}}
 @media(hover:none){.mouse{display:none}}
+#tstrip{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:0 max(12px,1.5vw) 10px}#twcan{cursor:pointer;display:block;max-width:100%}#tstrip .chips{margin:0;align-items:center}#twbtn{display:contents}
+#tmsg .ok{color:var(--ink)}
