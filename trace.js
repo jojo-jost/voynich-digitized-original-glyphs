@@ -1,13 +1,14 @@
 'use strict';
 /* Tracing a glyph, reporting a misread word, and handing both over as a GitHub issue. Kept only in this browser until sent. */
-const KEY='vdog.corrections',FORMAT='VDOG1',MAXURL=7000;var KO={};
+/* VDOG2: coordinates are pixels of the full-size Yale photograph. VDOG1 (first release): coordinates of the earlier raster, not interchangeable. */
+const KEY='vdog.corrections.2',KEY1='vdog.corrections',FORMAT='VDOG2',MAXURL=7000;var KO={};
 const b64=u=>{let s='';for(const b of u)s+=String.fromCharCode(b);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')},unb64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
 const pipe=async(u,S)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(S)).arrayBuffer());
 const pack=async(M,w,h)=>{const b=new Uint8Array(Math.ceil(w*h/8));for(let i=0;i<w*h;i++)if(M[i])b[i>>3]|=128>>(i&7);return b64(await pipe(b,new CompressionStream('deflate')))};
 const unpack=async o=>{const b=await pipe(unb64(o.d),new DecompressionStream('deflate')),M=new Uint8Array(o.w*o.h);for(let i=0;i<M.length;i++)M[i]=b[i>>3]>>(7-(i&7))&1;return M};
 const CRC=new Uint32Array(256).map((_,n)=>{for(let k=0;k<8;k++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n}),crc=s=>{let c=~0;for(const b of new TextEncoder().encode(s))c=CRC[(c^b)&255]^(c>>>8);return((~c)>>>0).toString(16).padStart(8,'0')};
 let canStore=true;function keep(){try{localStorage.setItem(KEY,JSON.stringify({v:IX.version,k:KO}))}catch(e){canStore=false}$('count').textContent=Object.keys(KO).length}
-let old=null;function bootCorrections(){try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');if(o.k)KO=o.k;if(o.v&&o.v!==IX.version&&Object.keys(KO).length)old=o.v}catch(e){canStore=false}keep()}
+let old=null,KO1=null;function bootCorrections(){try{const o=JSON.parse(localStorage.getItem(KEY1)||'{}').k;if(o&&Object.keys(o).length)KO1=o}catch(e){}try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');if(o.k)KO=o.k;if(o.v&&o.v!==IX.version&&Object.keys(KO).length)old=o.v}catch(e){canStore=false}keep()}
 
 /* ---------- tracing ---------- */
 /* threshold on a scale from parchment (0) to dark ink (190 = halfway between parchment and full ink): 0 paints anywhere */
@@ -56,12 +57,13 @@ const saveRead=()=>{const v=$('mnew').value.trim();if(!/^[A-Za-z0-9{}\[\]:?@;'*!
 $('msave').onclick=saveRead;$('mclose').onclick=()=>$('misread').close();$('mform').addEventListener('submit',e=>{e.preventDefault();saveRead()});
 
 /* ---------- handing over ---------- */
-const t64=s=>s?b64(new TextEncoder().encode(s)):'-',row=k=>{const o=KO[k];return k[0]==='M'?`${k} ${o.x} ${o.y} ${o.w} ${o.h} ${o.d} ${t64(o.b)}`:`${k} ${t64(o.l)} ${t64(o.b)}`};
-function issue(K){const r=K.map(row).join('\n'),pp=[...new Set(K.map(k=>k.slice(2).split('_')[0]))];return{t:`Correction: ${pp.slice(0,4).join(', ')}${pp.length>4?' and more':''} (${K.length})`,
-  b:`${K.map(k=>{const o=KO[k];return`- \`${k.slice(2)}\` `+(k[0]==='M'?`glyph ${o.n} in ${o.wd}, traced again`:`read as \`${o.l}\` instead of \`${o.alt}\``)+(o.b?`. Note: ${o.b}`:'')}).join('\n')}\n\nPlease leave the block below unchanged. It holds the exact shapes.\n\n\`\`\`text\n${FORMAT} ${IX.version} ${K.length} ${crc(r)}\n${r}\n${FORMAT}-END\n\`\`\`\n`}}
+const t64=s=>s?b64(new TextEncoder().encode(s)):'-',row=(k,O=KO)=>{const o=O[k];return k[0]==='M'?`${k} ${o.x} ${o.y} ${o.w} ${o.h} ${o.d} ${t64(o.b)}`:`${k} ${t64(o.l)} ${t64(o.b)}`};
+function issue(K,O=KO,F=FORMAT){const r=K.map(k=>row(k,O)).join('\n'),pp=[...new Set(K.map(k=>k.slice(2).split('_')[0]))];return{t:`Correction: ${pp.slice(0,4).join(', ')}${pp.length>4?' and more':''} (${K.length})`,
+  b:`${K.map(k=>{const o=O[k];return`- \`${k.slice(2)}\` `+(k[0]==='M'?`glyph ${o.n} in ${o.wd}, traced again`:`read as \`${o.l}\` instead of \`${o.alt}\``)+(o.b?`. Note: ${o.b}`:'')}).join('\n')}\n\nPlease leave the block below unchanged. It holds the exact shapes.\n\n\`\`\`text\n${F} ${IX.version} ${K.length} ${crc(r)}\n${r}\n${F}-END\n\`\`\`\n`}}
 const url=m=>`https://github.com/${IX.repo}/issues/new?title=${encodeURIComponent(m.t)}&body=${encodeURIComponent(m.b)}`;
 function split(){const A=[];let L=[];for(const k of Object.keys(KO).sort()){if(L.length&&url(issue([...L,k])).length>MAXURL){A.push(L);L=[]}L.push(k)}if(L.length)A.push(L);return A}
 async function basket(){const B=$('blist'),K=Object.keys(KO);B.replaceChildren();if(!$('basket').open)$('basket').showModal();if(!canStore)B.append(el('p',{text:'Your browser does not keep data for this page. Send your corrections before you close it.'}));if(old)B.append(el('p',{text:`Some corrections were made on version ${old}. Please check that they still fit.`}));
+  if(KO1){const L=Object.keys(KO1),t=issue(L,KO1,'VDOG1'),a=el('textarea',{readonly:true,'aria-label':'Text of the earlier corrections'});a.value=t.b;B.append(el('p',{text:`You have ${L.length} earlier correction${L.length>1?'s':''} from before the shapes were rebuilt in the full size of the photographs. They no longer fit the shapes shown now. If you have not sent them yet, copy this text into a new issue.`}),a,el('p',{class:'acts'},el('a',{class:'btn',target:'_blank',rel:'noopener',href:`https://github.com/${IX.repo}/issues/new`,text:'Open a new issue'}),el('button',{type:'button',text:'Remove the earlier ones',onclick:()=>{KO1=null;try{localStorage.removeItem(KEY1)}catch(e){}basket()}})))}
   if(!K.length){B.append(el('p',{text:'Nothing here yet. Open a page, click a glyph and choose “Trace this glyph”.'}));return}
   B.append(el('p',{text:'You need a free GitHub account. The button opens a filled-in issue; you only have to submit it. The issue is public and shows your GitHub name.'}));const S=split();
   S.forEach((L,i)=>{const m=issue(L),big=url(m).length>MAXURL,ta=el('textarea',{readonly:true,'aria-label':'Text of the issue',hidden:!big});ta.value=m.b;B.append(el('p',{class:'acts'},el('a',{class:'btn main',target:'_blank',rel:'noopener',href:big?`https://github.com/${IX.repo}/issues/new`:url(m),text:S.length>1?`Send part ${i+1} of ${S.length} on GitHub`:'Send on GitHub'}),el('button',{type:'button',text:'Copy as text',onclick:async()=>{try{await navigator.clipboard.writeText(m.b);toast('Copied.')}catch(e){ta.hidden=false;ta.focus();ta.select();toast('Please copy the selected text.')}}})));if(big)B.append(el('p',{text:'This one is too long for a link. Copy the text and paste it into the new issue.'}));B.append(ta)});

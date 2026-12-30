@@ -8,7 +8,7 @@ Each page of the manuscript is one plain text file with three levels.
 
 **Level 2, one line per glyph.** glyph = id, line, word, name = EVA label, width, height, above / below = extent above / below the baseline, slant in degrees (+ right), stroke = stroke width, distance to the previous glyph (0.00 = touching), dark = percent darker than the nearby parchment, left / right = the same for the left / right half, direction = reading direction in degrees (0 right, 90 down; circular pages only).
 
-**Level 3, exact shape.** id, name, x and y of the top left corner, then the ink of each raster row as from-to runs counted from x, rows separated by `/`. The second line is a coarse text picture, 1 character = 4 x 4 points, rows separated by `|`. The header of each file gives the conversion to pixels of the Yale photograph.
+**Level 3, exact shape.** id, name, x and y of the top left corner, all in pixels of the full-size Yale photograph (counted from 0), then the ink of each pixel row as from-to runs counted from x, rows separated by `/`. The second line is a coarse text picture, rows separated by `|`. The header of each file gives the photograph and the size of one character in pixels. f101v lies on two photographs, see its header.
 
 EVA names are labels only, not letters and not sounds.
 

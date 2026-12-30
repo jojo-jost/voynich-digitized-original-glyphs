@@ -2,7 +2,7 @@
 
 **Version Jost_WV_1a (working version). PRELIMINARY BETA: it still contains errors, and they are being corrected step by step.**
 
-Glyphs of the Voynich manuscript (Beinecke MS 408) as the exact shape of their ink, together with their measurements and the transliteration. 226 pages, 37,719 words, 171,943 glyphs.
+Glyphs of the Voynich manuscript (Beinecke MS 408) as the exact shape of their ink, together with their measurements and the transliteration. 226 pages, 37,717 words, 171,958 glyphs.
 
 **Website:** https://jojo-jost.github.io/voynich-digitized-original-glyphs/
 
