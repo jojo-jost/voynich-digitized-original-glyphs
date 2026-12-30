@@ -6,7 +6,7 @@
 <title>Voynich Digitized Original Glyphs</title>
 <meta name="claude:search" content="Every glyph of the Voynich manuscript, cut out of the Yale photographs as an exact ink shape. Slide between photograph and digitized ink, read the transliteration, trace a glyph again and submit the correction, and download everything as plain text. Plain layout for light and dark mode, whole manuscript pages faded to grey with the glyphs in black.">
 <meta name="description" content="Every glyph of the Voynich manuscript as an exact ink shape. Compare it with the photograph, trace it again, download everything as plain text. Preliminary beta.">
-<link rel="stylesheet" href="style.css?v=ffac62e25e">
+<link rel="stylesheet" href="style.css?v=81bb8da15c">
 </head>
 <body>
 <header id="top">
@@ -31,18 +31,22 @@
 
   <section id="pages" class="band">
     <div class="head"><h2>Pages</h2>
-      <p>Every page as a whole: the digitized glyphs in black, everything else faded to grey. Choose a page to open it.</p>
+      <p>Every page as a whole: the digitized glyphs in black, everything else faded to grey. Choose a page to open it, or type its name to go there directly.</p>
       <label for="find">Find a page or a word</label><input id="find" type="search" placeholder="f33v or qokedy" autocomplete="off" autocapitalize="off" spellcheck="false">
     </div>
     <p id="found" role="status"></p>
+    <div class="gnav" id="snav" hidden><span class="grp"><button type="button" id="sprev">‹ Previous</button><button type="button" id="snext">Next ›</button></span><span class="gpos" id="spos"></span></div>
     <div id="sheet"></div>
   </section>
 
   <section id="glyphs" class="band alt">
     <div class="head"><h2>Glyphs</h2>
-      <p>Choose a glyph to see how it was really written, from the first page to the last. The names are EVA labels. They are not letters and not sounds.</p></div>
+      <p>Choose a glyph to see how it was really written, from the first page to the last. All examples are here. The names are EVA labels. They are not letters and not sounds.</p></div>
     <div id="types"></div>
-    <div id="gallery" hidden><h3 id="gname"></h3><p id="gsay"></p><div id="tiles"></div></div>
+    <div id="gallery" hidden><h3 id="gname"></h3><p id="gsay"></p>
+      <div class="gnav" hidden><span class="grp"><button type="button" class="gprev">‹ Previous</button><button type="button" class="gnext">Next ›</button></span><span class="gpos" role="status"></span><label id="gfroml">Start at page <select id="gfrom"></select></label></div>
+      <div id="tiles"></div>
+      <div class="gnav" hidden><span class="grp"><button type="button" class="gprev">‹ Previous</button><button type="button" class="gnext">Next ›</button></span><span class="gpos" role="status"></span></div></div>
   </section>
 
   <section id="trace" class="band">
@@ -73,6 +77,7 @@
 
 <main id="reader" hidden>
   <div class="bar" id="rbar">
+    <button type="button" id="gback" class="main" hidden></button>
     <a class="btn" href="#pages" aria-label="Back to all pages">All pages</a>
     <span class="grp"><button type="button" id="prev" aria-label="Previous page">‹</button><select id="page" aria-label="Page"></select><button type="button" id="next" aria-label="Next page">›</button></span>
     <span class="grp seg" role="group" aria-label="View"><button type="button" data-m="ink">Glyphs</button><button type="button" data-m="both">Compare</button><button type="button" data-m="grow" title="Start with the digitized glyphs and fade the whole page over to the original">Reveal</button><button type="button" data-m="photo">Photo</button></span>
@@ -121,7 +126,7 @@
 
 <dialog id="basket" aria-labelledby="btitle"><div class="bar"><h2 id="btitle">My corrections</h2><button type="button" id="bclose">Close</button></div><div id="blist"></div></dialog>
 <div id="toast" role="status"></div>
-<script src="app.js?v=e321b95f36"></script>
+<script src="app.js?v=c2ba142e9f"></script>
 <script src="trace.js?v=ea17bbd5c6"></script>
 </body>
 </html>
