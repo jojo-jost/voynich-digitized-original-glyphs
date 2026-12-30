@@ -49,7 +49,7 @@
     <div class="head"><h2>Help to improve a glyph</h2></div>
     <ol class="steps">
       <li><b>Open a page and click a glyph.</b> You see its ink on the photograph and its current shape next to it.</li>
-      <li><b>Trace it.</b> Paint over the ink with the pen. The pen sticks to dark ink, so you do not need a steady hand.</li>
+      <li><b>Trace it.</b> The current shape is already there in red. Add what is missing with the pen and take away what is wrong with the eraser.</li>
       <li><b>Send it.</b> The page prepares a GitHub issue for you. Every correction is looked at before it goes into the next version.</li>
     </ol>
   </section>
@@ -91,13 +91,13 @@
 
 <dialog id="tracer" aria-labelledby="ttitle">
   <div class="bar"><h2 id="ttitle">Trace a glyph</h2><span id="tword"></span><button type="button" id="tclose">Close</button></div>
-  <p id="thint">Paint over the ink of this one glyph. Leave out its neighbours. Where two glyphs share a stroke, the stroke may belong to both.</p>
+  <p id="thint">Red is the current shape. Paint what is missing, erase what does not belong to this glyph. Where two glyphs share a stroke, it may belong to both.<br><span class="mouse"><b>Mouse wheel:</b> pen size. <b>Right button:</b> erase. </span><b>Threshold 0:</b> paint anywhere. <b>Threshold 190:</b> only dark ink is painted.<span class="mouse"> <b>Q</b> switches between 0 and 190.</span></p>
   <div id="tarea"><canvas id="tcan" aria-label="Drawing area"></canvas></div>
   <div class="bar tools">
     <span class="grp seg" role="group" aria-label="Tool"><button type="button" id="tpen">Pen</button><button type="button" id="terase">Eraser</button></span>
     <label>Size <input type="range" id="tsize" min="1" max="24" step="1" value="8"></label>
-    <label class="tick"><input type="checkbox" id="tstick" checked> Stick to the ink</label>
-    <label id="tsensl">Faint ink <input type="range" id="tsens" min="-40" max="40" step="2" value="0"></label>
+    <label>Threshold <input type="range" id="tsens" min="0" max="255" step="1" value="0"> <output id="tlim" for="tsens">0</output></label>
+    <span class="grp seg" role="group" aria-label="Threshold presets"><button type="button" id="t0">0</button><button type="button" id="t190">190</button></span>
     <label class="tick"><input type="checkbox" id="tothers" checked> Show neighbours</label>
     <span class="grp"><button type="button" id="tundo">Undo</button><button type="button" id="tclear">Clear</button><button type="button" id="treset">Current shape</button></span>
   </div>
