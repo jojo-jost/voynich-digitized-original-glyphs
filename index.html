@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Voynich Digitized Original Glyphs</title>
+<meta name="claude:search" content="Every glyph of the Voynich manuscript, cut out of the Yale photographs as an exact ink shape. Slide between photograph and digitized ink, read the transliteration, trace a glyph again and submit the correction, and download everything as plain text. Plain layout for light and dark mode, whole manuscript pages faded to grey with the glyphs in black.">
+<meta name="description" content="Every glyph of the Voynich manuscript as an exact ink shape. Compare it with the photograph, trace it again, download everything as plain text. Preliminary beta.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#home">Voynich Digitized Original Glyphs</a>
+  <nav aria-label="Main">
+    <a href="#pages">Pages</a><a href="#glyphs">Glyphs</a><a href="#get-data">Download</a><a href="#about">About</a>
+  </nav>
+  <button type="button" id="theme">Dark mode</button>
+  <button type="button" id="tray">My corrections <b id="count">0</b></button>
+</header>
+<p id="beta"><b>Jost_WV_1a</b> Working version, preliminary beta. It still contains errors, and they are being corrected step by step.</p>
+
+<main id="home">
+  <section class="hero">
+    <div class="stage" id="herostage"></div>
+    <div class="say">
+      <h1>The glyphs of the Voynich manuscript, digitized</h1>
+      <p><span data-n="glyphs"></span> glyphs on <span data-n="pages"></span> pages, each stored as the exact shape of its ink. The glyphs stand in black on the faded page. Drag the handle to compare them with the photograph.</p>
+      <p class="acts"><a class="btn main" id="openhero" href="#f33v">Open this page</a><a class="btn" href="#get-data">Download the data</a></p>
+    </div>
+  </section>
+
+  <section id="pages" class="band">
+    <div class="head"><h2>Pages</h2>
+      <p>Every page as a whole: the digitized glyphs in black, everything else faded to grey. Choose a page to open it.</p>
+      <label for="find">Find a page or a word</label><input id="find" type="search" placeholder="f33v or qokedy" autocomplete="off" autocapitalize="off" spellcheck="false">
+    </div>
+    <p id="found" role="status"></p>
+    <div id="sheet"></div>
+  </section>
+
+  <section id="glyphs" class="band alt">
+    <div class="head"><h2>Glyphs</h2>
+      <p>Choose a glyph to see how it was really written, from the first page to the last. The names are EVA labels. They are not letters and not sounds.</p></div>
+    <div id="types"></div>
+    <div id="gallery" hidden><h3 id="gname"></h3><p id="gsay"></p><div id="tiles"></div></div>
+  </section>
+
+  <section id="trace" class="band">
+    <div class="head"><h2>Help to improve a glyph</h2></div>
+    <ol class="steps">
+      <li><b>Open a page and click a glyph.</b> You see its ink on the photograph and its current shape next to it.</li>
+      <li><b>Trace it.</b> Paint over the ink with the pen. The pen sticks to dark ink, so you do not need a steady hand.</li>
+      <li><b>Send it.</b> The page prepares a GitHub issue for you. Every correction is looked at before it goes into the next version.</li>
+    </ol>
+  </section>
+
+  <section id="get-data" class="band alt">
+    <div class="head"><h2>Download the transliterations</h2>
+      <p>Version <b data-v></b>, <b data-d></b>. Plain text, made for people, programs and AI. No sign-up.</p></div>
+    <div id="files"></div>
+    <p class="fine">You can also download the file of a single page while you view it. <a href="downloads/README.md">How the files are built</a></p>
+  </section>
+
+  <section id="about" class="band">
+    <div class="head"><h2>What this is, and what it is not</h2></div>
+    <div class="cols">
+      <div><h3>Not a decipherment</h3><p>This project records which ink belongs to which glyph, and how each word is read in EVA, the usual alphabet for transcribing the manuscript. It makes no claim about what the text means.</p></div>
+      <div><h3>Sources</h3><p>Photographs: Beinecke Rare Book and Manuscript Library, Yale University, <a href="https://collections.library.yale.edu/catalog/2002046">MS 408</a>. Readings: René Zandbergen, <a href="https://www.voynich.nu/transcr.html">ZL transliteration 3b</a>; <a href="https://www.voynichese.com/">Voynichese.com</a>; Takeshi Takahashi. Masks: Glyph Atlas by Edward Bozzard, with kind permission. <a href="licenses/SOURCES.md">All sources and licences</a></p></div>
+    </div>
+  </section>
+  <footer><span>Voynich Digitized Original Glyphs, <span data-v></span></span> <a href="https://github.com/jojo-jost/voynich-digitized-original-glyphs">Repository on GitHub</a></footer>
+</main>
+
+<main id="reader" hidden>
+  <div class="bar" id="rbar">
+    <a class="btn" href="#pages" aria-label="Back to all pages">All pages</a>
+    <span class="grp"><button type="button" id="prev" aria-label="Previous page">‹</button><select id="page" aria-label="Page"></select><button type="button" id="next" aria-label="Next page">›</button></span>
+    <span class="grp seg" role="group" aria-label="View"><button type="button" data-m="ink">Glyphs</button><button type="button" data-m="both">Compare</button><button type="button" data-m="grow" title="Start with the digitized glyphs and let the original appear">Reveal</button><button type="button" data-m="photo">Photo</button></span>
+    <label class="tick"><input type="checkbox" id="back" checked> Faded page behind</label>
+    <label class="tick"><input type="checkbox" id="colour"> Colour each glyph</label>
+    <span class="grp"><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zfit">Whole page</button></span>
+  </div>
+  <div class="work">
+    <div class="stage" id="stage"><div id="grow" hidden><button type="button" id="gplay">Play</button><input type="range" id="gpos" min="0" max="1000" value="0" aria-label="How much of the original is shown"></div></div>
+    <aside>
+      <section id="sel"></section>
+      <section id="text"></section>
+    </aside>
+  </div>
+</main>
+
+<dialog id="tracer" aria-labelledby="ttitle">
+  <div class="bar"><h2 id="ttitle">Trace a glyph</h2><span id="tword"></span><button type="button" id="tclose">Close</button></div>
+  <p id="thint">Paint over the ink of this one glyph. Leave out its neighbours. Where two glyphs share a stroke, the stroke may belong to both.</p>
+  <div id="tarea"><canvas id="tcan" aria-label="Drawing area"></canvas></div>
+  <div class="bar tools">
+    <span class="grp seg" role="group" aria-label="Tool"><button type="button" id="tpen">Pen</button><button type="button" id="terase">Eraser</button></span>
+    <label>Size <input type="range" id="tsize" min="1" max="24" step="1" value="8"></label>
+    <label class="tick"><input type="checkbox" id="tstick" checked> Stick to the ink</label>
+    <label id="tsensl">Faint ink <input type="range" id="tsens" min="-40" max="40" step="2" value="0"></label>
+    <label class="tick"><input type="checkbox" id="tothers" checked> Show neighbours</label>
+    <span class="grp"><button type="button" id="tundo">Undo</button><button type="button" id="tclear">Clear</button><button type="button" id="treset">Current shape</button></span>
+  </div>
+  <div class="bar"><label class="wide" for="tnote">Note, if you like</label><input id="tnote" type="text" maxlength="300"><button type="button" class="main" id="tsave">Save my tracing</button></div>
+  <p id="tmsg" role="status"></p>
+</dialog>
+
+<dialog id="misread" aria-labelledby="mtitle">
+  <form method="dialog" id="mform">
+    <h2 id="mtitle">Report a misread word</h2>
+    <canvas id="mcan"></canvas>
+    <p>It is read as <b class="eva" id="mold"></b>.</p>
+    <label for="mnew">I read it as (EVA)</label><input id="mnew" type="text" class="eva" maxlength="60" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <p class="fine">Undecided between two glyphs: [a:o]. Unreadable: ?. Several strokes that form one glyph: {ikh}</p>
+    <label for="mnote">Note, if you like</label><input id="mnote" type="text" maxlength="300">
+    <p id="mmsg" role="status"></p>
+    <p class="acts"><button type="button" class="main" id="msave">Save my reading</button><button type="button" id="mclose">Cancel</button></p>
+  </form>
+</dialog>
+
+<dialog id="basket" aria-labelledby="btitle"><div class="bar"><h2 id="btitle">My corrections</h2><button type="button" id="bclose">Close</button></div><div id="blist"></div></dialog>
+<div id="toast" role="status"></div>
+<script src="app.js"></script>
+<script src="trace.js"></script>
+</body>
+</html>

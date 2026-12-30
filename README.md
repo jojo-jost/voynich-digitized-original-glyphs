@@ -1,0 +1,38 @@
+# Voynich Digitized Original Glyphs
+
+**Version Jost_WV_1a (working version). PRELIMINARY BETA: it still contains errors, and they are being corrected step by step.**
+
+Glyphs of the Voynich manuscript (Beinecke MS 408) as the exact shape of their ink, together with their measurements and the transliteration. 226 pages, 37,719 words, 171,943 glyphs.
+
+**Website:** https://jojo-jost.github.io/voynich-digitized-original-glyphs/
+
+- Slide between the Yale photograph and the digitized ink.
+- Click any glyph to see its shape, its measurements and the reading of its word.
+- Trace a glyph again, or report a misread word, and send it as a GitHub issue.
+- Download everything as plain text.
+
+This is not a decipherment. EVA names are labels only, not letters and not sounds.
+
+## Downloads
+
+Status 30 December 2026.
+
+| File | Contents |
+|---|---|
+| [Everything](downloads/Jost_WV_1a_three_levels_complete.zip) | Reading, measurements and exact shapes, one text file per page |
+| [Reading and measurements](downloads/Jost_WV_1a_reading_and_measurements.zip) | The same without the exact shapes |
+| [Reading only](downloads/Jost_WV_1a_reading_all_pages.txt) | One text file for all pages |
+
+[How the files are built](downloads/README.md)
+
+## How a correction is written
+
+The website fills in the issue for you. The block in it has one line per correction:
+
+- `M id x y width height mask note` is a new shape. x and y are the top left corner in the raster of the page file (level 3). The mask is one bit per raster point, row by row, highest bit first, compressed with zlib and written in base64url.
+- `L id reading note` is a new reading of a word. Reading and note are UTF-8 in base64url, `-` means empty.
+- The first line gives the format, the version, the number of corrections and the CRC-32 of the lines between the first and the last line.
+
+## Sources and licences
+
+Photographs: Beinecke Rare Book and Manuscript Library, Yale University, MS 408. Readings: René Zandbergen, ZL transliteration 3b; Voynichese.com; Takeshi Takahashi. Masks: Glyph Atlas by Edward Bozzard, with kind permission. Details in [licenses/SOURCES.md](licenses/SOURCES.md).

@@ -1,0 +1,60 @@
+'use strict';
+/* Tracing a glyph, reporting a misread word, and handing both over as a GitHub issue. Kept only in this browser until sent. */
+const KEY='vdog.corrections',FORMAT='VDOG1',MAXURL=7000;var KO={};
+const b64=u=>{let s='';for(const b of u)s+=String.fromCharCode(b);return btoa(s).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'')},unb64=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0));
+const pipe=async(u,S)=>new Uint8Array(await new Response(new Blob([u]).stream().pipeThrough(S)).arrayBuffer());
+const pack=async(M,w,h)=>{const b=new Uint8Array(Math.ceil(w*h/8));for(let i=0;i<w*h;i++)if(M[i])b[i>>3]|=128>>(i&7);return b64(await pipe(b,new CompressionStream('deflate')))};
+const unpack=async o=>{const b=await pipe(unb64(o.d),new DecompressionStream('deflate')),M=new Uint8Array(o.w*o.h);for(let i=0;i<M.length;i++)M[i]=b[i>>3]>>(7-(i&7))&1;return M};
+const CRC=new Uint32Array(256).map((_,n)=>{for(let k=0;k<8;k++)n=n&1?0xedb88320^(n>>>1):n>>>1;return n}),crc=s=>{let c=~0;for(const b of new TextEncoder().encode(s))c=CRC[(c^b)&255]^(c>>>8);return((~c)>>>0).toString(16).padStart(8,'0')};
+let canStore=true;function keep(){try{localStorage.setItem(KEY,JSON.stringify({v:IX.version,k:KO}))}catch(e){canStore=false}$('count').textContent=Object.keys(KO).length}
+let old=null;function bootCorrections(){try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');if(o.k)KO=o.k;if(o.v&&o.v!==IX.version&&Object.keys(KO).length)old=o.v}catch(e){canStore=false}keep()}
+
+/* ---------- tracing ---------- */
+let E=null,tool=1;const TS=()=>+$('tsize').value/2;
+async function trace(g){const b0=g.r?[g.x,g.y,g.wd,g.h]:wordBox(g.w);if(!b0)return;const own=KO['M '+g.id];let[x0,y0,x1,y1]=[b0[0],b0[1],b0[0]+b0[2],b0[1]+b0[3]];if(own){x0=Math.min(x0,own.x);y0=Math.min(y0,own.y);x1=Math.max(x1,own.x+own.w);y1=Math.max(y1,own.y+own.h)}
+  const m=Math.round(CUR.d.U*2.2),X=x0-m,Y=y0-m,W=x1-x0+2*m,H=y1-y0+2*m,M=new Uint8Array(W*H),J=new Uint8Array(W*H),N=new Uint8Array(W*H);
+  const put=(A,q)=>{for(let i=0;i<q.r.length;i+=3){const y=q.y+q.r[i]-Y;if(y<0||y>=H)continue;const a=Math.max(0,q.x+q.r[i+1]-X),e=Math.min(W-1,q.x+q.r[i+2]-X);for(let x=a;x<=e;x++)A[y*W+x]=1}};
+  if(g.r)put(J,g);for(const q of CUR.G)if(q!==g&&q.r&&q.x<X+W&&q.y<Y+H&&q.x+q.wd>X&&q.y+q.h>Y)put(N,q);
+  if(own){const o=await unpack(own);for(let y=0;y<own.h;y++)for(let x=0;x<own.w;x++)if(o[y*own.w+x])M[(y+own.y-Y)*W+x+own.x-X]=1}
+  /* brightness of the photograph, and where ink ends and parchment begins */
+  const c=el('canvas');c.width=W;c.height=H;const x=c.getContext('2d',{willReadFrequently:true});x.fillStyle='#e6dcc4';x.fillRect(0,0,W,H);x.imageSmoothingQuality='high';for(const f of stage.F)x.drawImage(f.im,f.x-X,f.y-Y,f.w,f.h);const px=x.getImageData(0,0,W,H).data,L=new Uint8Array(W*H),ink=[],par=[];
+  for(let i=0;i<W*H;i++){L[i]=.3*px[4*i]+.59*px[4*i+1]+.11*px[4*i+2];(J[i]||N[i]?ink:par).push(L[i])}const med=a=>a.sort((p,q)=>p-q)[a.length>>1],pm=med(par),im=ink.length>30?med(ink):pm-60;
+  E={g,X,Y,W,H,M,J,N,L,cut:(pm+im)/2+4,undo:[],F:stage.F,start:M.slice()};$('ttitle').textContent=`Trace glyph ${g.n}`;$('tword').textContent=`in ${g.w.word}, ${g.id}`;$('tnote').value=own?own.b||'':'';$('tmsg').textContent='';tool=1;$('tsens').value=0;$('tracer').showModal();fit();setTool(1)}
+function fit(){if(!E)return;const a=$('tarea').getBoundingClientRect(),z=Math.max(1,Math.min(14,(a.width-8)/E.W,(a.height-8)/E.H)),d=Math.min(2,devicePixelRatio||1);E.z=z;E.d=d;const c=$('tcan');c.style.width=E.W*z+'px';c.style.height=E.H*z+'px';c.width=Math.round(E.W*z*d);c.height=Math.round(E.H*z*d);paintT()}
+const layer=(A,c,a)=>{const k=el('canvas');k.width=E.W;k.height=E.H;const x=k.getContext('2d'),im=x.createImageData(E.W,E.H),D=new Uint32Array(im.data.buffer),v=(a<<24|c[2]<<16|c[1]<<8|c[0])>>>0;for(let i=0;i<A.length;i++)if(A[i])D[i]=v;x.putImageData(im,0,0);return k};
+let tq=0,cur=null;function paintT(){if(tq||!E)return;tq=requestAnimationFrame(()=>{tq=0;if(!E)return;const c=$('tcan'),x=c.getContext('2d'),k=c.width/E.W;x.setTransform(k,0,0,k,0,0);x.imageSmoothingEnabled=true;x.imageSmoothingQuality='high';x.fillStyle='#e6dcc4';x.fillRect(0,0,E.W,E.H);for(const f of E.F)x.drawImage(f.im,f.x-E.X,f.y-E.Y,f.w,f.h);x.imageSmoothingEnabled=false;
+  if($('tothers').checked)x.drawImage(layer(E.N,[30,90,190],70),0,0);x.drawImage(layer(E.M,[226,60,35],165),0,0);
+  if(cur){x.beginPath();x.arc(cur[0],cur[1],Math.max(.7,TS()),0,7);x.lineWidth=2.4/E.z;x.strokeStyle='#fff';x.stroke();x.lineWidth=1.2/E.z;x.strokeStyle='#18150f';x.stroke()}})}
+function setTool(t){tool=t;$('tpen').setAttribute('aria-pressed',!!t);$('terase').setAttribute('aria-pressed',!t);paintT()}
+const mem=()=>{E.undo.push(E.M.slice());if(E.undo.length>40)E.undo.shift();$('tmsg').textContent=''};
+function dab(x,y,on){const{W,H,M,L}=E,r=TS(),lim=$('tstick').checked?E.cut+ +$('tsens').value:999;for(let j=Math.max(0,Math.floor(y-r));j<=Math.min(H-1,y+r);j++)for(let i=Math.max(0,Math.floor(x-r));i<=Math.min(W-1,x+r);i++)if((i+.5-x)**2+(j+.5-y)**2<=r*r+.3){const k=j*W+i;if(!on)M[k]=0;else if(L[k]<=lim)M[k]=1}}
+{const c=$('tcan');let on=false,l=null,pen=1;const at=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*E.W/r.width,(e.clientY-r.top)*E.H/r.height]};
+c.addEventListener('contextmenu',e=>e.preventDefault());c.addEventListener('pointerdown',e=>{if(!E||on)return;e.preventDefault();c.setPointerCapture(e.pointerId);on=e.pointerId;pen=e.button===2?0:tool;mem();l=cur=at(e);dab(...l,pen);paintT()});
+c.addEventListener('pointermove',e=>{if(!E)return;const p=at(e);if(on===false){cur=p;paintT();return}if(on!==e.pointerId)return;cur=p;const n=Math.ceil(Math.hypot(p[0]-l[0],p[1]-l[1])/Math.max(.5,TS()/2))||1;for(let s=1;s<=n;s++)dab(l[0]+(p[0]-l[0])*s/n,l[1]+(p[1]-l[1])*s/n,pen);l=p;paintT()});
+for(const n of['pointerup','pointercancel'])c.addEventListener(n,()=>on=false);c.addEventListener('pointerleave',()=>{if(on===false){cur=null;paintT()}});c.addEventListener('wheel',e=>{e.preventDefault();$('tsize').value=+$('tsize').value+(e.deltaY<0?1:-1);paintT()},{passive:false})}
+const undo=()=>{const u=E&&E.undo.pop();if(u){E.M=u;paintT()}};
+$('tpen').onclick=()=>setTool(1);$('terase').onclick=()=>setTool(0);$('tundo').onclick=undo;$('tclear').onclick=()=>{mem();E.M.fill(0);paintT()};$('treset').onclick=()=>{mem();E.M.set(E.J);paintT()};$('tothers').onchange=paintT;$('tsize').oninput=paintT;$('tstick').onchange=()=>$('tsensl').hidden=!$('tstick').checked;
+$('tclose').onclick=()=>$('tracer').close();$('tracer').addEventListener('close',()=>{E=null});addEventListener('resize',fit);addEventListener('keydown',e=>{if(E&&(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'&&e.target.id!=='tnote'){e.preventDefault();undo()}});
+$('tsave').onclick=async()=>{const{W,H,M,J,g,X,Y}=E;let a=W,b=H,c=-1,d=-1;for(let i=0;i<W*H;i++)if(M[i]){const x=i%W,y=(i-x)/W;a=Math.min(a,x);c=Math.max(c,x);b=Math.min(b,y);d=Math.max(d,y)}
+  if(c<0){$('tmsg').textContent='Nothing is painted yet. Paint over the ink first.';return}if(M.every((v,i)=>v===J[i])){$('tmsg').textContent='This is the same as the current shape, so there is nothing to save.';return}
+  const w=c-a+1,h=d-b+1,K=new Uint8Array(w*h);for(let y=0;y<h;y++)for(let x=0;x<w;x++)K[y*w+x]=M[(y+b)*W+x+a];const o={x:a+X,y:b+Y,w,h,d:await pack(K,w,h),b:$('tnote').value.trim(),n:g.n,wd:g.w.word};if(o.d.length>5000){$('tmsg').textContent='This tracing is too large to send. Please paint only this one glyph.';return}
+  KO['M '+g.id]=o;keep();$('tracer').close();choose(g);toast('Saved. Send it from “My corrections” when you are ready.')};
+
+/* ---------- misread word ---------- */
+let MW=null;function misread(w){MW=w;const o=KO['L '+w.id]||{},b=wordBox(w),c=$('mcan');$('mold').textContent=w.word;$('mnew').value=o.l||'';$('mnote').value=o.b||'';$('mmsg').textContent='';c.hidden=!b;if(b){const m=30,W=b[2]+2*m,H=b[3]+2*m,z=Math.min(1240/W,560/H);c.width=W*z;c.height=H*z;const x=c.getContext('2d');x.setTransform(z,0,0,z,-(b[0]-m)*z,-(b[1]-m)*z);x.imageSmoothingQuality='high';for(const f of stage.F)x.drawImage(f.im,f.x,f.y,f.w,f.h)}$('misread').showModal();$('mnew').focus()}
+const saveRead=()=>{const v=$('mnew').value.trim();if(!/^[A-Za-z0-9{}\[\]:?@;'*!,.]{1,60}$/.test(v)){$('mmsg').textContent='Please type your reading in EVA, without spaces.';return}if(v===MW.word){$('mmsg').textContent='This is the reading that is already there.';return}KO['L '+MW.id]={l:v,alt:MW.word,b:$('mnote').value.trim()};keep();$('misread').close();toast('Saved. Send it from “My corrections” when you are ready.')};
+$('msave').onclick=saveRead;$('mclose').onclick=()=>$('misread').close();$('mform').addEventListener('submit',e=>{e.preventDefault();saveRead()});
+
+/* ---------- handing over ---------- */
+const t64=s=>s?b64(new TextEncoder().encode(s)):'-',row=k=>{const o=KO[k];return k[0]==='M'?`${k} ${o.x} ${o.y} ${o.w} ${o.h} ${o.d} ${t64(o.b)}`:`${k} ${t64(o.l)} ${t64(o.b)}`};
+function issue(K){const r=K.map(row).join('\n'),pp=[...new Set(K.map(k=>k.slice(2).split('_')[0]))];return{t:`Correction: ${pp.slice(0,4).join(', ')}${pp.length>4?' and more':''} (${K.length})`,
+  b:`${K.map(k=>{const o=KO[k];return`- \`${k.slice(2)}\` `+(k[0]==='M'?`glyph ${o.n} in ${o.wd}, traced again`:`read as \`${o.l}\` instead of \`${o.alt}\``)+(o.b?`. Note: ${o.b}`:'')}).join('\n')}\n\nPlease leave the block below unchanged. It holds the exact shapes.\n\n\`\`\`text\n${FORMAT} ${IX.version} ${K.length} ${crc(r)}\n${r}\n${FORMAT}-END\n\`\`\`\n`}}
+const url=m=>`https://github.com/${IX.repo}/issues/new?title=${encodeURIComponent(m.t)}&body=${encodeURIComponent(m.b)}`;
+function split(){const A=[];let L=[];for(const k of Object.keys(KO).sort()){if(L.length&&url(issue([...L,k])).length>MAXURL){A.push(L);L=[]}L.push(k)}if(L.length)A.push(L);return A}
+async function basket(){const B=$('blist'),K=Object.keys(KO);B.replaceChildren();if(!$('basket').open)$('basket').showModal();if(!canStore)B.append(el('p',{text:'Your browser does not keep data for this page. Send your corrections before you close it.'}));if(old)B.append(el('p',{text:`Some corrections were made on version ${old}. Please check that they still fit.`}));
+  if(!K.length){B.append(el('p',{text:'Nothing here yet. Open a page, click a glyph and choose “Trace this glyph”.'}));return}
+  B.append(el('p',{text:'You need a free GitHub account. The button opens a filled-in issue; you only have to submit it. The issue is public and shows your GitHub name.'}));const S=split();
+  S.forEach((L,i)=>{const m=issue(L),big=url(m).length>MAXURL,ta=el('textarea',{readonly:true,'aria-label':'Text of the issue',hidden:!big});ta.value=m.b;B.append(el('p',{class:'acts'},el('a',{class:'btn main',target:'_blank',rel:'noopener',href:big?`https://github.com/${IX.repo}/issues/new`:url(m),text:S.length>1?`Send part ${i+1} of ${S.length} on GitHub`:'Send on GitHub'}),el('button',{type:'button',text:'Copy as text',onclick:async()=>{try{await navigator.clipboard.writeText(m.b);toast('Copied.')}catch(e){ta.hidden=false;ta.focus();ta.select();toast('Please copy the selected text.')}}})));if(big)B.append(el('p',{text:'This one is too long for a link. Copy the text and paste it into the new issue.'}));B.append(ta)});
+  for(const k of K){const o=KO[k],it=el('div',{class:'it'});if(k[0]==='M'){const M=await unpack(o),r=[];for(let y=0;y<o.h;y++)for(let x=0;x<o.w;x++)if(M[y*o.w+x])r.push(y,x,x);it.append(shape(r,o.w,o.h,[206,44,40]))}it.append(el('div',{},el('b',{class:'eva',text:k.slice(2)}),el('p',{text:k[0]==='M'?`Glyph ${o.n} in ${o.wd}`:`${o.alt} → ${o.l}`}),o.b?el('p',{class:'fine',text:o.b}):''),el('button',{type:'button',text:'Remove',onclick:()=>{delete KO[k];keep();basket()}}));B.append(it)}
+  let sure=false;B.append(el('p',{class:'acts'},el('button',{type:'button',text:'I have sent them, clear the list',onclick:e=>{if(!sure){sure=true;e.currentTarget.textContent='Click again to clear the list';return}KO={};old=null;keep();basket()}})))}
+$('tray').onclick=basket;$('bclose').onclick=()=>$('basket').close();
