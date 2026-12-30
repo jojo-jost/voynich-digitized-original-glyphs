@@ -10,7 +10,7 @@ let canStore=true;function keep(){try{localStorage.setItem(KEY,JSON.stringify({v
 let old=null;function bootCorrections(){try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');if(o.k)KO=o.k;if(o.v&&o.v!==IX.version&&Object.keys(KO).length)old=o.v}catch(e){canStore=false}keep()}
 
 /* ---------- tracing ---------- */
-let E=null,tool=1;const TS=()=>+$('tsize').value/2;
+let E=null,tool=1;const TS=()=>+$('tsize').value/2*Math.max(1,(CUR?CUR.d.U:18)/18);
 async function trace(g){const b0=g.r?[g.x,g.y,g.wd,g.h]:wordBox(g.w);if(!b0)return;const own=KO['M '+g.id];let[x0,y0,x1,y1]=[b0[0],b0[1],b0[0]+b0[2],b0[1]+b0[3]];if(own){x0=Math.min(x0,own.x);y0=Math.min(y0,own.y);x1=Math.max(x1,own.x+own.w);y1=Math.max(y1,own.y+own.h)}
   const m=Math.round(CUR.d.U*2.2),X=x0-m,Y=y0-m,W=x1-x0+2*m,H=y1-y0+2*m,M=new Uint8Array(W*H),J=new Uint8Array(W*H),N=new Uint8Array(W*H);
   const put=(A,q)=>{for(let i=0;i<q.r.length;i+=3){const y=q.y+q.r[i]-Y;if(y<0||y>=H)continue;const a=Math.max(0,q.x+q.r[i+1]-X),e=Math.min(W-1,q.x+q.r[i+2]-X);for(let x=a;x<=e;x++)A[y*W+x]=1}};
