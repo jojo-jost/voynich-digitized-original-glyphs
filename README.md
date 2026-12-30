@@ -4,7 +4,7 @@
 
 Glyphs of the Voynich manuscript (Beinecke MS 408) as the exact shape of their ink, together with their measurements and the transliteration. 226 pages, 37,717 words, 171,958 glyphs.
 
-**Website:** https://jojo-jost.github.io/voynich-digitized-original-glyphs/
+**[Open Main Site](https://jojo-jost.github.io/voynich-digitized-original-glyphs/)**
 
 - Slide between the Yale photograph and the digitized ink.
 - Click any glyph to see its shape, its measurements and the reading of its word.
