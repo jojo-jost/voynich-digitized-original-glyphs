@@ -20,7 +20,7 @@ function parse(p,t){
     for(const w of ws){const m=(T[j]||'').match(/^(.*?)(\^?)$/);if(m&&m[1]===w.word){w.mark=m[2];j++}}
     lines.push({no:h[2],ws,L,bad:L.includes('[illegible]')})}
   return{p,G,W,byId,lines}}
-async function getPage(p){let P=PAGES.get(p);if(P)return P;const r=await fetch(`data/pages/${p}.txt`);if(!r.ok)throw new Error('The file of this page could not be loaded ('+r.status+').');P=parse(p,await r.text());P.d=IX.pages.find(x=>x.p===p);while(PAGES.size>3)PAGES.delete(PAGES.keys().next().value);PAGES.set(p,P);return P}
+async function getPage(p){let P=PAGES.get(p);if(P)return P;const r=await fetch(`data/pages/${p}.txt`,{cache:'no-cache'});if(!r.ok)throw new Error('The file of this page could not be loaded ('+r.status+').');P=parse(p,await r.text());P.d=IX.pages.find(x=>x.p===p);while(PAGES.size>3)PAGES.delete(PAGES.keys().next().value);PAGES.set(p,P);return P}
 function photo(s){let q=PHOTOS.get(s);if(!q){q=new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>{PHOTOS.delete(s);no(new Error('The photograph could not be loaded.'))};i.src=`photos/${s}.webp`});PHOTOS.set(s,q);while(PHOTOS.size>4)PHOTOS.delete(PHOTOS.keys().next().value)}return q}
 const photosOf=d=>Promise.all(d.ph.map(async f=>({im:await photo(f[0]),x:f[1],y:f[2],w:f[4]/f[3],h:f[5]/f[3]})));
 /* a glyph (or run list) as a small coloured picture */
@@ -77,11 +77,11 @@ async function startHero(){if(hero)return;hero=new Stage($('herostage'),{calm:tr
 let ALL=null,findT;$('find').addEventListener('input',()=>{clearTimeout(findT);findT=setTimeout(find,220)});
 async function find(){const raw=$('find').value.trim(),A=[...$('sheet').children];let q=raw;A.forEach(a=>a.lastChild.lastChild.data='');if(!q){A.forEach(a=>a.hidden=false);$('found').textContent='';return}
   if(/^\d/.test(q))q='f'+q;if(/^f(\d|ros)/i.test(q)){let n=0;for(const a of A){a.hidden=!a.dataset.p.toLowerCase().startsWith(q.toLowerCase());n+=!a.hidden}$('found').textContent=n?`${n} ${n>1?'pages':'page'}`:'No page has this name.';return}
-  if(!ALL){$('found').textContent='Searching …';try{const r=await fetch(`downloads/${IX.version}_reading_all_pages.txt`);if(!r.ok)throw 0;ALL=new Map((await r.text()).split(/\n=== /).slice(1).map(b=>[b.slice(0,b.indexOf(' ')),b.split('\n').filter(l=>l.startsWith('L  ')).flatMap(l=>l.slice(3).split(' ')).map(w=>w.replace(/\^$/,''))]))}catch(e){$('found').textContent='The search file could not be loaded. Please try again.';return}if($('find').value.trim()!==raw)return find()}
+  if(!ALL){$('found').textContent='Searching …';try{const r=await fetch(`downloads/${IX.version}_reading_all_pages.txt`,{cache:'no-cache'});if(!r.ok)throw 0;ALL=new Map((await r.text()).split(/\n=== /).slice(1).map(b=>[b.slice(0,b.indexOf(' ')),b.split('\n').filter(l=>l.startsWith('L  ')).flatMap(l=>l.slice(3).split(' ')).map(w=>w.replace(/\^$/,''))]))}catch(e){$('found').textContent='The search file could not be loaded. Please try again.';return}if($('find').value.trim()!==raw)return find()}
   if(q!==q.toLowerCase()&&![...ALL.values()].some(L=>L.includes(q)))q=q.toLowerCase();
   let n=0,k=0;for(const a of A){const c=(ALL.get(a.dataset.p)||[]).filter(w=>w===q).length;a.hidden=!c;a.lastChild.lastChild.data=c?` ${c}×`:'';k+=!!c;n+=c}$('found').textContent=n?`The word ${q} is read ${num(n)} ${n>1?'times':'time'} on ${k} ${k>1?'pages':'page'}.`:`The word ${q} is not read anywhere in this version.`}
 let gjob=0;async function gallery(n){const T=IX.types.find(x=>x[0]===n);if(!T)return;const j=++gjob;document.querySelectorAll('#types button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===n));$('gallery').hidden=false;$('gname').textContent=n==='rare'?'Rare signs':n;$('gsay').textContent='Loading …';$('tiles').replaceChildren();
-  try{const r=await fetch(`data/glyphs/${n}.json`);if(!r.ok)throw 0;const L=await r.json();if(j!==gjob)return;
+  try{const r=await fetch(`data/glyphs/${n}.json`,{cache:'no-cache'});if(!r.ok)throw 0;const L=await r.json();if(j!==gjob)return;
   $('gsay').textContent=(n==='rare'?`${L.length} of ${num(T[1])} signs that occur fewer than 100 times each, rarest first.`:`${num(L.length)} of ${num(T[1])}, spread evenly over the manuscript, all at the same scale.`)+' Pages with circular text are left out here. Click one to see it on its page.';
   $('tiles').append(...L.map(([id,nm,w,h,s,U])=>{const z=22/U,c=shape(runs(s),w,h,INK);c.style.width=w*z+'px';c.style.height=h*z+'px';return el('a',{href:'#'+id,title:`${nm}, ${id}`},c,el('span',{text:n==='rare'?nm:id.split('_')[0]}))}))}catch(e){if(j===gjob)$('gsay').textContent='These glyphs could not be loaded. Please try again.'}}
 
@@ -116,9 +116,9 @@ function textList(){const T=$('text'),P=CUR;T.replaceChildren(el('h2',{text:'Rea
 $('page').addEventListener('change',e=>location.hash=e.target.value);const step=n=>{const i=IX.pages.findIndex(x=>x.p===$('page').value)+n;if(IX.pages[i])location.hash=IX.pages[i].p};
 $('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);document.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>setMode(b.dataset.m));$('zin').onclick=()=>stage.zoom(1.4);$('zout').onclick=()=>stage.zoom(1/1.4);$('zfit').onclick=()=>stage.refit();$('back').onchange=e=>{stage.back=e.target.checked;stage.draw()};$('colour').onchange=e=>{stage.colour=e.target.checked;if(stage.P){stage.bake();stage.draw()}};
 
-/* ---------- addresses: #home, #pages, #glyph-k, #f1v, #f1v_0001_01 ---------- */
-function route(){const h=decodeURIComponent(location.hash.slice(1)),p=h.split('_')[0],page=IX.pages.some(x=>x.p===p);document.querySelectorAll('dialog[open]').forEach(d=>d.close());$('home').hidden=page;$('reader').hidden=!page;
-  if(page){document.title=`${p} · Voynich Digitized Original Glyphs`;scrollTo(0,0);openPage(p,h.includes('_')?h:null);return}
+/* ---------- addresses: #home, #pages, #glyph-k, #f1v, #f1v_0001_01, #f1v_0001_01-trace ---------- */
+function route(){const h0=decodeURIComponent(location.hash.slice(1)),h=h0.replace(/-trace$/,''),p=h.split('_')[0],page=IX.pages.some(x=>x.p===p);document.querySelectorAll('dialog[open]').forEach(d=>d.close());$('home').hidden=page;$('reader').hidden=!page;
+  if(page){document.title=`${p} · Voynich Digitized Original Glyphs`;scrollTo(0,0);openPage(p,h.includes('_')?h:null).then(()=>{if(h!==h0&&CUR&&CUR.byId.has(h)&&stage.sel===CUR.byId.get(h)){choose(stage.sel);trace(stage.sel)}});return}
   document.title='Voynich Digitized Original Glyphs';startHero();if(/^f(\d|Ros)/.test(h))toast(`There is no page ${p} here.`);if(h.startsWith('glyph-')){gallery(h.slice(6));$('glyphs').scrollIntoView()}else if(h&&h!=='home'&&$(h))$(h).scrollIntoView();else scrollTo(0,0)}
-(async()=>{try{const r=await fetch('data/index.json');if(!r.ok)throw 0;IX=await r.json()}catch(e){$('herostage').append(el('div',{class:'wait',text:'The data could not be loaded. Please reload the page.'}));return}
+(async()=>{try{const r=await fetch('data/index.json',{cache:'no-cache'});if(!r.ok)throw 0;IX=await r.json()}catch(e){$('herostage').append(el('div',{class:'wait',text:'The data could not be loaded. Please reload the page.'}));return}
   $('page').append(...IX.pages.map(d=>el('option',{value:d.p,text:d.p})));home();bootCorrections();addEventListener('hashchange',route);route()})();
