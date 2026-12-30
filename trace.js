@@ -10,6 +10,9 @@ const CRC=new Uint32Array(256).map((_,n)=>{for(let k=0;k<8;k++)n=n&1?0xedb88320^
 let canStore=true;function keep(){try{localStorage.setItem(KEY,JSON.stringify({v:IX.version,k:KO}))}catch(e){canStore=false}$('count').textContent=Object.keys(KO).length}
 let old=null,KO1=null;function bootCorrections(){try{const o=JSON.parse(localStorage.getItem(KEY1)||'{}').k;if(o&&Object.keys(o).length)KO1=o}catch(e){}try{const o=JSON.parse(localStorage.getItem(KEY)||'{}');if(o.k)KO=o.k;if(o.v&&o.v!==IX.version&&Object.keys(KO).length)old=o.v}catch(e){canStore=false}keep()}
 
+/* a tracing kept from an earlier release whose glyph has another name now stays as it is, under id~old name, and is not shown for the new glyph */
+function settle(P){let n=0;for(const k of Object.keys(KO)){if(k[0]!=='M'||k.includes('~')||k.slice(2).split('_')[0]!==P.p)continue;const o=KO[k],g=P.byId.get(k.slice(2));if(g&&g.n===o.n)continue;let q=`${k}~${o.n}`;while(KO[q])q+='+';KO[q]=o;delete KO[k];n++}if(n)keep()}
+
 /* ---------- tracing ---------- */
 /* threshold on a scale from parchment (0) to dark ink (190 = halfway between parchment and full ink): 0 paints anywhere */
 let lim=0;function setLim(v){lim=Math.max(0,Math.min(255,v));$('tsens').value=lim;$('tlim').textContent=lim;$('t0').setAttribute('aria-pressed',lim===0);$('t190').setAttribute('aria-pressed',lim===190)}

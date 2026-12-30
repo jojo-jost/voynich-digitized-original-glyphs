@@ -104,7 +104,7 @@ document.querySelectorAll('#gallery .gnav').forEach((e,i)=>{e.querySelector('.gp
 let stage=null;
 async function openPage(p,gid){if(!stage){stage=new Stage($('stage'),{pick:choose});setMode('ink')}
   $('page').value=p;const i=$('page').selectedIndex;$('prev').disabled=i<=0;$('next').disabled=i>=IX.pages.length-1;
-  if(!CUR||CUR.p!==p){$('sel').replaceChildren(el('p',{text:'Loading …'}));$('text').replaceChildren();try{const P=await stage.show(p);if(!P)return;CUR=P;textList();nothing();if(stage.mode==='grow')grow(0,true)}catch(e){$('sel').replaceChildren(el('p',{text:e.message||'This page could not be loaded.'}));return}}
+  if(!CUR||CUR.p!==p){$('sel').replaceChildren(el('p',{text:'Loading …'}));$('text').replaceChildren();try{const P=await stage.show(p);if(!P)return;CUR=P;settle(P);textList();nothing();if(stage.mode==='grow')grow(0,true)}catch(e){$('sel').replaceChildren(el('p',{text:e.message||'This page could not be loaded.'}));return}}
   if(gid&&CUR.byId.has(gid)&&(!stage.sel||stage.sel.id!==gid))choose(CUR.byId.get(gid),true)}
 function setMode(m){stage.mode=m;document.querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));$('grow').hidden=m!=='grow';if(m==='grow'){if(stage.P)grow(0,true)}else gplay=false;stage.draw()}
 /* reveal: first the digitized glyphs on the faded page, then the whole page fades over to the original */

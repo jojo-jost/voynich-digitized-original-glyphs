@@ -29,7 +29,7 @@ Status 30 December 2026.
 
 The website fills in the issue for you. The block in it has one line per correction:
 
-- `M id x y width height mask note` is a new shape. x and y are the top left corner in the raster of the page file (level 3). The mask is one bit per raster point, row by row, highest bit first, compressed with zlib and written in base64url.
+- `M id x y width height mask note` is a new shape. x and y are the top left corner in the raster of the page file (level 3). The mask is one bit per raster point, row by row, highest bit first, compressed with zlib and written in base64url. An id with `~name` was traced on an earlier release, where the glyph had that name; its coordinates are valid all the same.
 - `L id reading note` is a new reading of a word. Reading and note are UTF-8 in base64url, `-` means empty.
 - The first line gives the format, the version, the number of corrections and the CRC-32 of the lines between the first and the last line.
 
