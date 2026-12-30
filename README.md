@@ -8,7 +8,7 @@ Glyphs of the Voynich manuscript (Beinecke MS 408) as the exact shape of their i
 
 - Slide between the Yale photograph and the digitized ink.
 - Click any glyph to see its shape, its measurements and the reading of its word.
-- Trace a glyph again, or report a misread word, and send it as a GitHub issue.
+- Trace a glyph again, or report a misread word, and send everything together as a GitHub issue.
 - Download everything as plain text.
 
 This is not a decipherment. EVA names are labels only, not letters and not sounds.

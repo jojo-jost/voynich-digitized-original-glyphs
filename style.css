@@ -64,7 +64,7 @@ footer{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;pa
 .grp{display:inline-flex}.grp>*{border-radius:0}.grp>*:first-child{border-radius:3px 0 0 4px}.grp>*:last-child{border-radius:0 4px 4px 0}.grp>*+*{margin-left:-1px}
 .seg [aria-pressed=true]{background:var(--ink);color:var(--deep);font-weight:700}
 .tick,.tools label{display:inline-flex;align-items:center;gap:8px;min-height:44px}
-.work{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:calc(100vh - 156px);height:calc(100dvh - 156px);min-height:460px}
+.work{display:grid;grid-template-columns:minmax(0,1fr) 400px;height:calc(100vh - 156px - var(--bar));height:calc(100dvh - 156px - var(--bar));min-height:460px}
 .work .stage{height:100%}
 aside{overflow:auto;background:var(--bg);border-left:1px solid var(--line)}
 #sel{padding:18px;background:var(--deep)}#sel h2{font:600 28px/1.2 var(--mono);margin-bottom:2px}
@@ -92,3 +92,7 @@ dialog h2{font-size:21px}
 #tmsg .ok{color:var(--ink)}
 @media(max-height:720px) and (min-width:521px){.tlong{display:none}#tracer .bar{padding-block:4px}#tracer .bar button{padding:4px 10px}#thint{font-size:14px;padding-bottom:4px}#tmsg{min-height:0;padding-bottom:4px}#tarea{min-height:150px}}
 @media(max-width:520px){#tstrip{order:3;flex:0 0 100%}#tracer>.bar:first-child{flex-wrap:wrap}}
+body{--bar:0px}body.waiting{--bar:60px;padding-bottom:60px}
+#unsent{position:fixed;left:0;right:0;bottom:0;z-index:6;min-height:60px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding:7px max(16px,3vw);background:var(--deep);border-top:2px solid var(--mark)}#unsent button{margin-left:auto}
+body.waiting #toast{bottom:74px}#blist .how{margin:0;padding-left:1.4em;display:grid;gap:6px}
+@media(max-width:520px){#unsent{font-size:15px;line-height:1.3}#unsent span{display:none}#unsent button{padding:6px 10px;font-size:15px}}
