@@ -91,12 +91,12 @@
 
 <dialog id="tracer" aria-labelledby="ttitle">
   <div class="bar"><h2 id="ttitle">Trace a glyph</h2><span id="tword"></span><button type="button" id="tclose">Close</button></div>
-  <p id="thint">Red is the current shape. Paint what is missing, erase what does not belong to this glyph. Where two glyphs share a stroke, it may belong to both. Click another glyph of the word to go on with it, your change is kept.<br><span class="mouse"><b>Mouse wheel:</b> pen size. <b>Right button:</b> erase. </span><b>Threshold 0:</b> paint anywhere. <b>Threshold 190:</b> only dark ink is painted.<span class="mouse"> <b>Q</b> switches between 0 and 190.</span></p>
+  <p id="thint">Red is the current shape. Paint what is missing, erase what does not belong to this glyph. Where two glyphs share a stroke, it may belong to both. Click another glyph of the word to go on with it, your change is kept.<br><span class="mouse"><b>Mouse wheel:</b> makes the pen larger or smaller. <b>Right button:</b> erase. </span><b>Threshold 0:</b> paint anywhere. <b>Threshold 190:</b> only dark ink is painted.<span class="mouse"> <b>Q</b> switches between 0 and 190.</span></p>
   <div id="tstrip"><canvas id="twcan" aria-hidden="true"></canvas><div class="chips"><button type="button" id="tprev" aria-label="Previous glyph">‹</button><span id="twbtn" role="group" aria-label="Glyphs of this word"></span><button type="button" id="tnext" aria-label="Next glyph">›</button></div></div>
   <div id="tarea"><canvas id="tcan" aria-label="Drawing area"></canvas></div>
   <div class="bar tools">
     <span class="grp seg" role="group" aria-label="Tool"><button type="button" id="tpen">Pen</button><button type="button" id="terase">Eraser</button></span>
-    <label>Size <input type="range" id="tsize" min="1" max="24" step="1" value="8"></label>
+    <label>Pen size <span class="mouse">(mouse wheel)</span> <input type="range" id="tsize" min="1" max="24" step="1" value="8"></label>
     <label>Threshold <input type="range" id="tsens" min="0" max="255" step="1" value="0"> <output id="tlim" for="tsens">0</output></label>
     <span class="grp seg" role="group" aria-label="Threshold presets"><button type="button" id="t0">0</button><button type="button" id="t190">190</button></span>
     <label class="tick"><input type="checkbox" id="tothers" checked> Show neighbours</label>
@@ -121,7 +121,7 @@
 
 <dialog id="basket" aria-labelledby="btitle"><div class="bar"><h2 id="btitle">My corrections</h2><button type="button" id="bclose">Close</button></div><div id="blist"></div></dialog>
 <div id="toast" role="status"></div>
-<script src="app.js?v=69052e90db"></script>
+<script src="app.js?v=e321b95f36"></script>
 <script src="trace.js?v=05cdb32836"></script>
 </body>
 </html>
