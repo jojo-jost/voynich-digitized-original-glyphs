@@ -98,3 +98,4 @@ body.waiting #toast{bottom:74px}#blist .how{margin:0;padding-left:1.4em;display:
 @media(max-width:520px){#unsent{font-size:15px;line-height:1.3}#unsent span{display:none}#unsent button{padding:6px 10px;font-size:15px}}
 #ttitle .eva{color:var(--mark);overflow-wrap:anywhere}
 #tclose{margin-left:auto}
+#blist .ok{font-weight:600;color:var(--mark)}
