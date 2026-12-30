@@ -1,6 +1,6 @@
 # Voynich Digitized Original Glyphs: the data
 
-**Version Jost_WV_1a (working version), 30 December 2026. Preliminary beta: it still contains errors.**
+**Version Jost_WV_1a (working version), 31 December 2026. Preliminary beta: it still contains errors.**
 
 Each page of the manuscript is one plain text file with three levels.
 
