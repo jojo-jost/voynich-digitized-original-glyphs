@@ -24,10 +24,10 @@ f1r.6
 L  ydaraishy
 
 f1r.7
-L  odar 2.25 c'y 1.33 shol 1.51 cphoy 1.95 oydar 2.42 sh 2.30 s 0.54 cfhoaiin 1.48 shodary
+L  odar 2.25 c'y 1.33 shol 1.51 cphoy 1.95 oydar 2.38 sh 2.30 s 0.54 cfhoaiin 1.48 shodary
 
 f1r.8
-L  yshey 1.91 shody 1.83 okchoy 1.50 otchol 1.70 chocthy 1.72 os 0.93 chy 1.58 dain 1.43 chor 1.54 kos
+L  yshey 1.91 shody 1.83 okchoy 1.50 otchol 1.70 choc[t:p]hy 1.72 os 0.93 chy 1.58 dain 1.43 chor 1.50 kos
 
 f1r.9
 L  daiin 1.50 shos 1.88 cfhol 1.57 shody
@@ -39,7 +39,7 @@ f1r.11
 L  ydain 1.50 cphesaiin 2.39 ols 0.83 cphey 2.29 ytain 1.72 shoshy 1.73 cphodal ? es
 
 f1r.12
-L  oksho 1.58 kshoy 1.42 otairin 1.60 oteol 2.24 okan 1.25 shodain 1.54 sckhey 1.43 daiin
+L  oksho 1.58 kshoy 1.42 otairin 1.60 otc[a:o]l 2.20 okan 1.25 shodain 1.54 sckhey 1.43 daiin
 
 f1r.13
 L  shoy 1.67 ckhey 1.96 kodaiin 1.63 cphy 1.21 cphodaiils 1.23 cthhy 1.57 sho 1.73 oldain 1.17 d
@@ -10004,7 +10004,7 @@ f85r1.17
 L  polky 1.75 shey 2.80 olkedaiin 2.45 shor 1.10 cphedy 2.85 dair 1.52 shcphhy 3.15 opchey 2.75 shtor 1.50 aiin 0.80 sham
 
 f85r1.18
-L  olkeey 1.76 otchey 1.75 qokedy 1.55 qodaiin 1.46 chcth[a:ei]hy 1.42 checphey 1.90 otshey 1.87 qokshey 1.59 schdy 1.25 dam
+L  olkeey 1.76 otchey 1.75 qokedy 1.55 qodaiin 1.46 chcthhhy 1.62 checphey 1.90 otshey 1.87 qokshey 1.59 schdy 1.25 dam
 
 f85r1.19
 L  okchy 1.70 okchdy 1.81 otchedy 1.31 dam 1.16 lam
