@@ -6,7 +6,7 @@
 <title>Voynich Digitized Original Glyphs</title>
 <meta name="claude:search" content="Every glyph of the Voynich manuscript, cut out of the Yale photographs as an exact ink shape. Slide between photograph and digitized ink, read the transliteration, trace a glyph again and submit the correction, and download everything as plain text. Plain layout for light and dark mode, whole manuscript pages faded to grey with the glyphs in black.">
 <meta name="description" content="Every glyph of the Voynich manuscript as an exact ink shape. Compare it with the photograph, trace it again, download everything as plain text. Preliminary beta.">
-<link rel="stylesheet" href="style.css?v=0b946e3d18">
+<link rel="stylesheet" href="style.css?v=f06e4ba536">
 </head>
 <body>
 <header id="top">
@@ -54,8 +54,8 @@
     <ol class="steps">
       <li><b>Open a page and click a glyph.</b> You see its ink on the photograph and its current shape next to it.</li>
       <li><b>Trace it.</b> The current shape is already there in red. Add what is missing with the pen and take away what is wrong with the eraser. The whole word is shown above, so you can go on with the next glyph.</li>
-      <li><b>Go on.</b> Saved corrections are collected in this browser. They are not sent automatically.</li>
-      <li><b>Send everything together.</b> Press “My corrections” at the top, then the blue button. On GitHub press the green “Create” button. Only then have we received it. Every correction is looked at before it goes into the next version.</li>
+      <li><b>Go on.</b> Saved corrections are collected in this browser. They are not sent automatically. After 20 corrections the website asks you to send them.</li>
+      <li><b>Send everything together.</b> Press “My corrections” at the top right, then the blue button. On GitHub press the green “Create” button. Only then have we received it. Every correction is looked at before it goes into the next version.</li>
     </ol>
   </section>
 
@@ -96,8 +96,8 @@
 </main>
 
 <dialog id="tracer" aria-labelledby="ttitle">
-  <div class="bar"><h2 id="ttitle">Trace a glyph</h2><span id="tword"></span><div id="tstrip"><canvas id="twcan" aria-hidden="true"></canvas><div class="chips"><button type="button" id="tprev" aria-label="Previous glyph">‹</button><span id="twbtn" role="group" aria-label="Glyphs of this word"></span><button type="button" id="tnext" aria-label="Next glyph">›</button></div></div><a class="guide" href="help.html" target="_blank" rel="noopener">How it works</a><button type="button" id="tclose">Close</button></div>
-  <p id="thint"><span class="tlong">Red is the current shape. Paint what is missing, erase what does not belong to this glyph. Where two glyphs share a stroke, it may belong to both. Click another glyph of the word to go on with it, your change is kept.<br></span><span class="mouse"><b>Mouse wheel:</b> makes the pen larger or smaller. <b>Ctrl + mouse wheel:</b> zoom. <b>Right button:</b> erase. </span><b>Move:</b> drag the picture to reach more of the page. <b>Threshold 0:</b> paint anywhere. <b>Threshold 190:</b> only dark ink is painted.<span class="mouse"> <b>Q</b> switches between 0 and 190.</span></p>
+  <div class="bar"><h2 id="ttitle">Trace a glyph</h2><span id="tword"></span><div id="tstrip"><canvas id="twcan" aria-hidden="true"></canvas><div class="chips"><button type="button" id="tprev" aria-label="Previous glyph">‹</button><span id="twbtn" role="group" aria-label="Glyphs of this word"></span><button type="button" id="tnext" aria-label="Next glyph">›</button></div><span class="grp"><button type="button" id="twprev">‹ Previous word</button><button type="button" id="twnext">Next word ›</button></span></div><span class="ends"><a class="guide" href="help.html" target="_blank" rel="noopener">How it works</a><button type="button" id="tclose">Close</button></span></div>
+  <p id="thint"><span class="tlong">Red is the current shape. Paint what is missing, erase what does not belong to this glyph. Where two glyphs share a stroke, it may belong to both. Click another glyph of the word, or “Next word”, to go on. Your change is kept.<br></span><span class="mouse"><b>Mouse wheel:</b> makes the pen larger or smaller. <b>Ctrl + mouse wheel:</b> zoom. <b>Right button:</b> erase. </span><b>Move:</b> drag the picture to reach more of the page. <b>Threshold 0:</b> paint anywhere. <b>Threshold 190:</b> only dark ink is painted.<span class="mouse"> <b>Q</b> switches between 0 and 190.</span></p>
   <div id="tarea"><canvas id="tcan" aria-label="Drawing area"></canvas></div>
   <div class="bar tools">
     <span class="grp seg" role="group" aria-label="Tool"><button type="button" id="tpen">Pen</button><button type="button" id="terase">Eraser</button><button type="button" id="tmove">Move</button></span>
@@ -108,7 +108,7 @@
     <label class="tick"><input type="checkbox" id="tothers" checked> Show neighbours</label>
     <span class="grp"><button type="button" id="tundo">Undo</button><button type="button" id="tclear">Clear</button><button type="button" id="treset">Current shape</button></span>
   </div>
-  <div class="bar"><label class="wide" for="tnote">Note, if you like</label><input id="tnote" type="text" maxlength="300"><button type="button" class="main" id="tsave">Save my tracing</button></div>
+  <div class="bar"><label class="wide" for="tnote">Note, if you like</label><input id="tnote" type="text" maxlength="300"><button type="button" class="main" id="tsave">Save my tracing</button><button type="button" id="tsend">Send my corrections <b id="tsendn">0</b></button></div>
   <p id="tmsg" role="status"></p>
 </dialog>
 
@@ -129,6 +129,6 @@
 <div id="unsent" hidden><b id="unsentn"></b><span>When you are done, send them all together. <a href="help.html" target="_blank" rel="noopener">How to send</a></span><button type="button" class="main" id="unsentgo">Send all</button></div>
 <div id="toast" role="status"></div>
 <script src="app.js?v=9be8e69591"></script>
-<script src="trace.js?v=7cc3aa955a"></script>
+<script src="trace.js?v=f930436824"></script>
 </body>
 </html>

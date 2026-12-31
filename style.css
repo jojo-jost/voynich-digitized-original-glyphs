@@ -24,7 +24,7 @@ input[type=range],input[type=checkbox]{accent-color:var(--mark)}input[type=check
 #top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:8px 22px;padding:8px max(16px,3vw);background:var(--deep);min-height:60px}
 .brand{font:600 18px/1.2 var(--disp);color:var(--ink);text-decoration:none;margin-right:auto}
 #top nav{display:flex;gap:4px}#top nav a{color:var(--ink);text-decoration:none;padding:10px}#top nav a:hover{text-decoration:underline;text-underline-offset:5px}
-#tray b{background:var(--ink);color:var(--deep);border-radius:9px;padding:0 7px;font-size:15px}
+#tray b,#tsend b{background:var(--ink);color:var(--deep);border-radius:9px;padding:0 7px;font-size:15px}
 #beta{background:var(--deep);border-bottom:1px solid var(--line);padding:7px max(16px,3vw);font-size:16px;line-height:1.35}
 .stage{position:relative;overflow:hidden;background:var(--desk);touch-action:none;user-select:none;-webkit-user-select:none}
 .stage canvas{display:block;width:100%;height:100%;cursor:crosshair}
@@ -97,10 +97,11 @@ body{--bar:0px}body.waiting{--bar:60px;padding-bottom:60px}
 body.waiting #toast{bottom:74px}#blist .how{margin:0;padding-left:1.4em;display:grid;gap:6px}
 @media(max-width:520px){#unsent{font-size:15px;line-height:1.3}#unsent span{display:none}#unsent button{padding:6px 10px;font-size:15px}}
 #ttitle .eva{color:var(--mark);overflow-wrap:anywhere}
-#tracer .guide{margin-left:auto}
+#tracer .ends{margin-left:auto;display:flex;align-items:center;gap:14px}
 #blist .ok{font-weight:600;color:var(--mark)}
 #guide{max-width:860px;margin:0 auto;padding:34px 20px 70px;display:grid;gap:14px}#guide h2{margin-top:26px}#guide h3{margin-top:8px}#guide>img{width:100%;height:auto;border:1px solid var(--line)}#guide>img.small{max-width:620px}
 #guide ol{margin:0;padding-left:1.5em;display:grid;gap:8px}#guide .short{border:1px solid var(--line);background:var(--deep);padding:14px 18px;display:grid;gap:8px}
 #guide table{border-collapse:collapse;width:100%}#guide th,#guide td{border-top:1px solid var(--line);padding:9px 12px 9px 0;text-align:left;vertical-align:top}#guide th{font-weight:600;width:38%}
 .bar .guide{white-space:nowrap}
 @media(max-width:520px){#tracer #ttitle{flex:0 0 100%}#tracer .guide{font-size:15px}}
+#unsent.full{border-top-color:var(--red)}#unsent.full #unsentn{color:var(--red)}
