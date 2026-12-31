@@ -377,7 +377,7 @@ f5r.1
 L  kshody 1.86 fchoy 2.18 chkoy 2.61 oaiin 2.47 oar 0.81 olsy 1.40 chody 1.28 dkshy 0.88 dy
 
 f5r.2
-L  ochey 0.92 okey 1.52 qokaiin 2.01 sho 1.24 ckhoy 1.28 cthey 1.21 chey 1.94 oka{@131;o}r 1.28 otol
+L  ochey 0.92 okey 1.52 qokaiin 2.01 sho 1.24 ckhoy 1.28 cthey 1.42 chey 1.94 oka{@131;o}r 1.28 otol
 
 f5r.3
 L  qoaiin 1.33 otan 1.08 chy 1.96 daiin 1.69 oteeeb 1.00 cho 0.60 cthy 1.44 otchy 0.72 qotcho 0.49 dy
@@ -6759,7 +6759,7 @@ f72r3.19
 L  ochey,fydy
 
 f72r3.20
-L  of??? 0.62 o 0.71 eeesaly
+L  of??? ? o 0.71 eeesaly
 
 f72r3.21
 L  ykairaiin 3.33 airal
@@ -7896,7 +7896,7 @@ f76v.28
 L  saiin 1.73 sheckhy 2.45 cheol 0.73 chey 2.33 qokeedy 1.55 sair 2.68 sheckhy 1.05 lkeedy 1.33 lchedy
 
 f76v.29
-L  sar 0.96 sheedy 1.19 qokeedy 1.87 qolkey 1.61 lchdy 1.35 schee[r:s] 1.79 shees 1.11 al 0.78 ches 2.26 okaiin 1.00 alaldy
+L  sar 0.96 sheedy 1.19 qokeedy 1.87 qolkey 1.59 lchdy 1.35 schee[r:s] 1.79 shees 1.11 al 0.78 ches 2.26 okaiin 1.00 alaldy
 
 f76v.30
 L  tchedy 1.05 lshees 0.87 aiin 2.18 chees 2.05 tchy 2.00 rshed 1.38 chkaiin 1.32 sheky 1.95 shtal 0.64 cheedy 1.02 lsan
@@ -8410,7 +8410,7 @@ f78v.20
 L  qofcheol 1.83 opchedy 1.01 qokain 2.57 opchedy 0.19 lchey 2.02 cphar 1.45 ol 0.77 okalor
 
 f78v.21
-L  chedy 1.54 lshedy 1.87 olshedy 2.14 otaiin 2.00 ol 0.76 qokar 2.48 shedy 2.38 yteedy
+L  chedy 1.28 lshedy 1.87 olshedy 2.14 otaiin 2.00 ol 0.76 qokar 2.48 shedy 2.38 yteedy
 
 f78v.22
 L  [o:y]kol 1.27 shey 1.14 ol 1.68 shedy 2.77 okal 1.96 okchey 2.14 okeol 2.27 olchedy 0.94 qol
@@ -9224,7 +9224,7 @@ f82r.21
 L  daiin 2.15 cheoky 2.00 lkedy 2.28 [ro:sa]lshey 2.38 daiin 1.52 chey 1.60 qol 2.55 chedy 1.65 qokeey 1.40 dal
 
 f82r.22
-L  qokaiin 2.85 cheor 2.09 sheey 1.71 qokaiin 2.31 shckhey 1.45 qol 0.80 keeedy 1.85 qokeeey 1.30 rary
+L  qokaiin 2.53 cheor 2.09 sheey 1.71 qokaiin 2.31 shckhey 1.45 qol 0.80 keeedy 1.85 qokeeey 1.30 rary
 
 f82r.23
 L  cheey 1.32 qcthey 1.60 qokeey 1.80 lcheey 1.90 daiin 2.43 chey 2.25 qokeeedy 0.76 lchedy 2.12 lar
@@ -10782,7 +10782,7 @@ f89r1.9
 L  yshor 1.52 s 6.03 oiiin 2.87 daiin 2.55 qokeey 2.91 daiin 2.07 ckhol 1.92 qokain 1.61 cheamy
 
 f89r1.10
-L  tdain 1.18 s 7.21 chol 1.39 cheoky 2.79 cheody 2.52 qokar 2.10 dal 2.20 chor 1.91 ckhhy 1.57 daiin
+L  tdain 0.97 s 7.21 chol 1.39 cheoky 2.79 cheody 2.52 qokar 2.10 dal 2.20 chor 1.91 ckhhy 1.57 daiin
 
 f89r1.r7
 L  ykyd 6.21 chol 1.09 ches 11.31 otorain 16.83 okaiin 0.89 dan
@@ -11580,7 +11580,7 @@ f99r.r7
 L  otalam 10.09 otaldy
 
 f99r.15
-L  pcheody 1.26 oteody 7.63 daiin 1.40 cpheey 2.06 tshol 1.76 dal 1.42 cfheol 1.68 olaiin 1.53 sar
+L  pcheody 1.26 oteody 7.63 daiin 0.00 cpheey 2.06 tshol 1.76 dal 1.42 cfheol 1.68 olaiin 1.53 sar
 
 f99r.16
 L  saroshy 1.38 shor 1.88 sshor 2.74 sheol 1.12 kol 0.54 sheol 1.09 qoeol 1.98 shol 0.79 kol 1.51 ckhol 1.42 ckhory
@@ -12232,7 +12232,7 @@ f103r.17
 L  sar 1.30 shey 2.06 qokey 0.49 keedy 1.95 qokeey 2.88 chckhy 1.37 qokal 1.28 oty 1.44 or 1.16 ain
 
 f103r.18
-L  polchedy 1.32 qokeol 2.32 okain 1.33 checthy 1.63 oteey 0.32 lshedy 2.58 okain 1.02 qokain 1.21 qokalshedy 2.32 oteys
+L  polchedy 1.32 qokeol 2.32 okain 1.33 checthy 1.63 oteey 0.19 lshedy 2.58 okain 1.02 qokain 1.21 qokalshedy 2.32 oteys
 
 f103r.19
 L  okaiin 1.57 chey 1.39 qoy 0.96 shey 2.42 qokaiin 2.05 chedy 1.58 qokain 2.16 oteal 0.89 lkar 1.63 okaral 1.34 lkldy 0.75 lr
@@ -12431,7 +12431,7 @@ f103v.29
 L  olcheey 1.71 chey 1.11 lkeedy 2.47 sho 1.86 chcthy 1.64 sal 0.94 araiin 1.48 qokeey
 
 f103v.30
-L  pchear 1.24 okain 2.05 opchedy 0.95 pchol 0.47 fchedy 1.64 otedy 1.63 poly 1.06 lchedy 0.71 fchedey 1.54 rar
+L  pchear 1.24 okain 2.05 opchedy 0.95 pchol 0.24 fchedy 1.64 otedy 1.63 poly 1.06 lchedy 0.71 fchedey 1.54 rar
 
 f103v.31
 L  okeey 0.96 l 1.62 chey 1.29 qokeey 2.19 oqokeey 1.78 chedy 0.96 qckhhy 1.43 daiin 1.01 chckhy 1.27 sar 1.16 olainy
@@ -13099,7 +13099,7 @@ f106r.38
 L  pshodaiin 1.52 opchy 1.41 shoteeody 2.23 shotchey 1.99 yteey 1.14 sholfaiin 1.83 opchdy 0.73 lchdy 0.86 dol
 
 f106r.39
-L  ycheool 1.64 cheeey 2.44 ol 1.09 aiin 1.86 cheody 1.29 laiiin 1.97 chekol 0.91 cheey 1.73 okchar 1.66 aiin 0.66 aloal
+L  ycheool 1.64 cheeey 2.44 ol 1.09 aiin 1.86 cheody 0.71 laiiin 1.97 chekol 0.91 cheey 1.73 okchar 1.66 aiin 0.66 aloal
 
 f106r.40
 L  shaiin 1.42 ar 1.50 aiin 1.57 sheey 1.22 lkaiin 1.68 sheedy 2.23 shedy 1.12 qokal 1.32 chey 2.09 okaiin 1.03 chdaldy
