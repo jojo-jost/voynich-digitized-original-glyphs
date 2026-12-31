@@ -6,7 +6,7 @@
 <title>Voynich Digitized Original Glyphs</title>
 <meta name="claude:search" content="Every glyph of the Voynich manuscript, cut out of the Yale photographs as an exact ink shape. Slide between photograph and digitized ink, read the transliteration, trace a glyph again and submit the correction, and download everything as plain text. Plain layout for light and dark mode, whole manuscript pages faded to grey with the glyphs in black.">
 <meta name="description" content="Every glyph of the Voynich manuscript as an exact ink shape. Compare it with the photograph, trace it again, download everything as plain text. Preliminary beta.">
-<link rel="stylesheet" href="style.css?v=50a990cd30">
+<link rel="stylesheet" href="style.css?v=0b946e3d18">
 </head>
 <body>
 <header id="top">
@@ -50,7 +50,7 @@
   </section>
 
   <section id="trace" class="band">
-    <div class="head"><h2>Help to improve a glyph</h2></div>
+    <div class="head"><h2>Help to improve a glyph</h2><p><a href="help.html">Step-by-step guide with pictures</a></p></div>
     <ol class="steps">
       <li><b>Open a page and click a glyph.</b> You see its ink on the photograph and its current shape next to it.</li>
       <li><b>Trace it.</b> The current shape is already there in red. Add what is missing with the pen and take away what is wrong with the eraser. The whole word is shown above, so you can go on with the next glyph.</li>
@@ -96,7 +96,7 @@
 </main>
 
 <dialog id="tracer" aria-labelledby="ttitle">
-  <div class="bar"><h2 id="ttitle">Trace a glyph</h2><span id="tword"></span><div id="tstrip"><canvas id="twcan" aria-hidden="true"></canvas><div class="chips"><button type="button" id="tprev" aria-label="Previous glyph">‹</button><span id="twbtn" role="group" aria-label="Glyphs of this word"></span><button type="button" id="tnext" aria-label="Next glyph">›</button></div></div><button type="button" id="tclose">Close</button></div>
+  <div class="bar"><h2 id="ttitle">Trace a glyph</h2><span id="tword"></span><div id="tstrip"><canvas id="twcan" aria-hidden="true"></canvas><div class="chips"><button type="button" id="tprev" aria-label="Previous glyph">‹</button><span id="twbtn" role="group" aria-label="Glyphs of this word"></span><button type="button" id="tnext" aria-label="Next glyph">›</button></div></div><a class="guide" href="help.html" target="_blank" rel="noopener">How it works</a><button type="button" id="tclose">Close</button></div>
   <p id="thint"><span class="tlong">Red is the current shape. Paint what is missing, erase what does not belong to this glyph. Where two glyphs share a stroke, it may belong to both. Click another glyph of the word to go on with it, your change is kept.<br></span><span class="mouse"><b>Mouse wheel:</b> makes the pen larger or smaller. <b>Ctrl + mouse wheel:</b> zoom. <b>Right button:</b> erase. </span><b>Move:</b> drag the picture to reach more of the page. <b>Threshold 0:</b> paint anywhere. <b>Threshold 190:</b> only dark ink is painted.<span class="mouse"> <b>Q</b> switches between 0 and 190.</span></p>
   <div id="tarea"><canvas id="tcan" aria-label="Drawing area"></canvas></div>
   <div class="bar tools">
@@ -121,12 +121,12 @@
     <p class="fine">Undecided between two glyphs: [a:o]. Unreadable: ?. Several strokes that form one glyph: {ikh}</p>
     <label for="mnote">Note, if you like</label><input id="mnote" type="text" maxlength="300">
     <p id="mmsg" role="status"></p>
-    <p class="acts"><button type="button" class="main" id="msave">Save my reading</button><button type="button" id="mclose">Cancel</button></p>
+    <p class="acts"><button type="button" class="main" id="msave">Save my reading</button><button type="button" id="mclose">Cancel</button><a class="btn" href="help.html" target="_blank" rel="noopener">How it works</a></p>
   </form>
 </dialog>
 
-<dialog id="basket" aria-labelledby="btitle"><div class="bar"><h2 id="btitle">My corrections</h2><button type="button" id="bclose">Close</button></div><div id="blist"></div></dialog>
-<div id="unsent" hidden><b id="unsentn"></b><span>When you are done, send them all together.</span><button type="button" class="main" id="unsentgo">Send all</button></div>
+<dialog id="basket" aria-labelledby="btitle"><div class="bar"><h2 id="btitle">My corrections</h2><a class="guide" href="help.html" target="_blank" rel="noopener">Step-by-step guide</a><button type="button" id="bclose">Close</button></div><div id="blist"></div></dialog>
+<div id="unsent" hidden><b id="unsentn"></b><span>When you are done, send them all together. <a href="help.html" target="_blank" rel="noopener">How to send</a></span><button type="button" class="main" id="unsentgo">Send all</button></div>
 <div id="toast" role="status"></div>
 <script src="app.js?v=9be8e69591"></script>
 <script src="trace.js?v=7cc3aa955a"></script>
