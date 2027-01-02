@@ -1,10 +1,10 @@
 # Voynich Digitized Original Glyphs: the data
 
-**Version Jost_WV_1b (working version), 1 January 2027. Preliminary beta: it still contains errors.**
+**Version Jost_WV_1c (working version), 2 January 2027. Preliminary beta: it still contains errors.**
 
 Each page of the manuscript is one plain text file with three levels.
 
-**Level 1, reading.** `L` reading. Numbers between words are measured gaps; 1.00 = height of o and a on that page; `?` = not measurable. `^` rotated word, `[a:o]` either is possible, `{..}` one glyph, comma = uncertain word break, `[illegible]` not readable.
+**Level 1, reading.** `L` reading. Numbers between words are measured gaps; 1.00 = height of o and a on that page; `?` = not measurable. `^` rotated word, `[a:o]` either is possible, `{..}` one glyph, comma = uncertain word break, `[illegible]` not readable. `o'` is one glyph, a letter with a hook above it; a `'` on its own is a separate glyph.
 
 **Level 2, one line per glyph.** glyph = id, line, word, name = EVA label, width, height, above / below = extent above / below the baseline, slant in degrees (+ right), stroke = stroke width, distance to the previous glyph (0.00 = touching), dark = percent darker than the nearby parchment, left / right = the same for the left / right half, direction = reading direction in degrees (0 right, 90 down; circular pages only).
 

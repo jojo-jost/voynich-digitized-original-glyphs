@@ -1,4 +1,4 @@
-# VOYNICH MANUSCRIPT, READING OF ALL PAGES (level 1). Version Jost_WV_1b, 1 January 2027. Preliminary working version, still contains errors.
+# VOYNICH MANUSCRIPT, READING OF ALL PAGES (level 1). Version Jost_WV_1c, 2 January 2027. Preliminary working version, still contains errors.
 # Photographs: Beinecke Library, Yale. Masks: Glyph Atlas by Edward Bozzard, with kind permission.
 # Glyph names (EVA) are labels only, not letters and not sounds.
 # L = reading; number between words = measured gap, 1.00 = height of o and a on the page; ? between words = not measurable
@@ -109,7 +109,7 @@ f1v.6
 L  choky 1.92 chol 1.74 cthol 1.01 shol 1.61 okal 6.81 dolchey 2.27 chodo 1.70 lol 2.00 chy 1.61 cthy
 
 f1v.7
-L  qo 2.17 ol 1.03 choees 2.41 cheol 1.45 dol 1.83 cthey 5.63 ykol 1.74 dol 1.58 dolo 1.94 ykol 1.53 do 0.98 lchiody
+L  qo 2.17 ol 1.03 choees 2.41 cheol 1.45 dol 1.83 cthey 5.63 ykol 1.74 dol 1.58 dolo 1.94 ykol 1.53 do 0.98 lchody
 
 f1v.8
 L  okol 0.70 shol 2.31 kol 1.18 kechy 1.61 chol 1.17 ky 5.26 chol 2.22 cthol 1.33 chody 2.00 chol 1.38 daiin
@@ -149,7 +149,7 @@ f2r.9
 L  dlssho 1.87 kol 1.68 sheey 2.04 qokey 2.82 ykody 1.50 so 9.92 chol 1.04 yky 2.03 dain 1.50 daiirol
 
 f2r.10
-L  qoky 2.64 cholaiin 3.18 shol 2.64 sheky 1.68 daiin 9.68 cthey 1.18 keol 1.84 saiin 1.18 eaiin
+L  qo'ky 2.64 cholaiin 3.18 shol 2.64 sheky 1.68 daiin 9.68 cthey 1.18 keol 1.84 saiin 1.18 ea'iin
 
 f2r.11
 L  ychain 2.09 dal 0.91 chy 2.05 dalor 2.09 shan 1.76 dan 7.82 olsaiin 2.19 sheey 2.32 ckhor
@@ -257,7 +257,7 @@ f3v.2
 L  daiidy 1.26 qoteeol 1.40 okchor 1.78 okor 1.43 olytol 1.36 dol 0.76 dar
 
 f3v.3
-L  okom 1.81 chol 1.80 shol 1.37 seees 1.99 chom 1.72 cheeykam 1.64 okai
+L  okom 1.81 chol 1.80 shol 1.49 seees 1.99 chom 1.72 cheeykam 1.64 okai
 
 f3v.4
 L  qodar 1.79 chs 1.67 chy 1.84 kcheol 2.19 okal 1.59 do 0.91 r 1.93 chear 0.54 een
@@ -405,7 +405,7 @@ f5v.2
 L  dchol 2.04 {c'y} 1.59 chol 1.33 otaiin 1.71 dain 1.71 cthor 1.94 chots 1.62 ychopordg
 
 f5v.3
-L  qotcho 1.38 ytor 1.49 daiin 1.88 daiin 1.42 otchor 1.59 daii[r:n] 0.88 qo 1.42 darchor 1.13 do
+L  qotcho 1.38 ytor 1.49 daiin 1.88 daiin 1.42 otchor 1.59 daii[r:n] 0.88 q'o 1.42 darchor 1.13 do
 
 f5v.4
 L  qotor 1.34 shees 1.45 otol 2.01 ykoiin 1.15 shol 1.05 daiin 1.88 cthor 1.51 okchy 0.64 taiin
@@ -1240,7 +1240,7 @@ f17v.14
 L  olo 1.02 r 1.77 okeeol 1.65 chodaiin 1.54 okeol 1.38 tchory
 
 f17v.15
-L  ychor 2.04 cthy 1.38 cheeky 2.02 cheo 1.69 otor 1.65 oteol
+L  ychor 2.04 cthy 1.38 che'eky 2.02 cheo 1.69 otor 1.65 oteol
 
 f17v.16
 L  okcheol 1.66 chol 1.79 okeol 1.93 cthol 1.80 otcheolom
@@ -1360,7 +1360,7 @@ f19r.6
 L  y 0.70 shor 1.52 shy 1.48 daiin 1.31 otytchy 1.13 daiin
 
 f19r.7
-L  qokcho 0.96 ky 1.57 cthar 1.62 dor 0.99 chan 1.00 dar
+L  qo'kcho 0.96 ky 1.57 cthar 1.62 dor 0.99 chan 1.00 dar
 
 f19r.8
 L  or 1.21 chor 1.62 daky 1.24 dal 1.09 chor 1.29 dorl 1.20 shy
@@ -1601,7 +1601,7 @@ L  dchor 1.76 dydain 1.38 qockhy 2.08 ykolokain
 
 === f22v ===
 f22v.1
-L  pysaiinor 1.78 ofchar 1.87 oky 1.12 tchy 1.08 otdy 20.38 sor 0.83 shy 0.50 qod
+L  pysaiinor 1.78 ofchar 1.87 oky 1.12 tchy 1.08 otdy 20.38 sor 0.83 shy 0.50 qo'd
 
 f22v.2
 L  daiin 1.17 ykaiin 1.61 qotchy 0.96 kchy 1.83 ytchyd 20.79 dshor 1.23 ychy
@@ -1650,7 +1650,7 @@ L  saiinchy 1.54 daldalol
 
 === f23r ===
 f23r.1
-L  pydchdom 1.21 chy 1.20 fcholdy 1.17 oty 2.10 otchol 0.58 shy 1.35 opyaiin 1.17 y 0.53 yfchy 1.29 daiin 0.92 ololdy 0.92 dal
+L  pydchdom 1.21 chy 1.20 fcholdy 1.17 oty 2.10 otchol 0.58 shy 1.35 opyaiin 1.17 y' 0.53 yfchy 1.29 daiin 0.92 ololdy 0.92 dal
 
 f23r.2
 L  to 0.63 ar 0.75 chor 2.00 daiin 1.10 chkdain 1.46 otchy 1.29 lolchor 1.48 daiin 1.74 dam 1.58 okchol 1.54 daing
@@ -2067,7 +2067,7 @@ f29r.4
 L  chocthy 1.45 qoos 1.61 chos
 
 f29r.5
-L  kcheol 1.19 cheor 1.91 sheos 1.74 sheey 1.08 teey 1.42 do 8.92 shos 1.33 octy
+L  kcheol 1.19 cheor 1.91 sheos 1.74 sheey 1.08 teey 1.42 doi 8.29 shos 1.33 octy
 
 f29r.6
 L  chokshy 1.88 shocthy 2.29 shor 1.89 shor 1.38 daiin 6.08 qokaiiin
@@ -2412,7 +2412,7 @@ f33v.7
 L  tshdy 2.22 shefchdy 2.04 shckhdy 2.09 oltedy 1.42 daiin 1.07 oky 3.07 cheol 1.08 orain 3.08 chdyshdy 1.47 porar
 
 f33v.8
-L  darar 1.81 sheey 2.58 keedy 1.41 okchy 2.58 okar 1.15 okedy 1.38 chy 2.98 daiin 1.07 dy 0.49 dy 3.91 dar 1.14 aiin 1.47 okary
+L  darar 1.81 sheey 2.58 keedy 1.41 okchy 2.58 okar 1.15 okedy 1.38 chy 2.98 daiin 1.07 dy' 0.49 dy 3.91 dar 1.14 aiin 1.47 okary
 
 f33v.9
 L  sar 1.45 or 0.85 aiin 1.60 chor 1.61 or 1.01 shkair 2.24 shol 2.61 or 0.92 chckhy 3.64 ar 0.74 aiin 11.07 okain 1.09 dal 0.67 dy
@@ -2639,7 +2639,7 @@ f36r.3
 L  qotchy 1.08 tchy 1.68 daiin 1.35 @152;aiin 1.44 dolsain
 
 f36r.4
-L  podaiir 0.72 cphy 1.66 qoypchol 0.86 som 4.04 cy 4.04 chy 1.13 dchy 0.48 fchom 0.60 dar
+L  podaiir 0.72 cphy 1.66 qoypchol 0.86 som 4.04 [c:sh]y 4.04 chy 1.13 dchy 0.48 fchom 0.60 dar
 
 f36r.5
 L  daiin 0.94 qor 1.03 chol 1.24 ctholy 1.28 s 4.57 o 2.17 r 1.99 chy 1.13 sy 4.21 chytaroiin
@@ -2962,7 +2962,7 @@ f40r.6
 L  tor 0.96 or 0.67 ar 1.83 shokor 0.67 am 16.32 olshedy 1.54 qokam 1.32 chdy 0.83 kar 0.91 oraiin
 
 f40r.7
-L  yaiin 1.03 chekaiin 0.82 oky 16.85 ycheey
+L  yai'in 1.03 chekaiin 0.82 oky 16.85 ycheey
 
 f40r.8
 L  ksheo 0.86 kchey 1.25 dar 1.29 aim 15.36 kcheo 1.49 cfhdy 2.04 orain 1.52 chefal 0.79 daiin 0.92 dm
@@ -3679,7 +3679,7 @@ f49r.1
 L  p[o:y]shol 1.51 dy 1.88 shor 1.00 shol 1.56 shtchy 1.44 shorpchor 1.81 opchor 2.16 shorkchy
 
 f49r.2
-L  qotor 1.35 sho 1.52 chotchy 1.11 choshy 1.68 qopchar 1.35 qo 1.60 dor 1.72 daiin
+L  qotor 1.35 sho 1.52 chotchy 1.11 choshy 1.68 qopchar 1.35 q'o 1.60 dor 1.72 daiin
 
 f49r.3
 L  dsho 12.06 dchor 1.88 dchor 2.38 daiin 2.45 dor 1.12 cheo 0.44 raiin
@@ -3715,13 +3715,13 @@ f49r.13
 L  [sh:co]d 2.12 chol 0.92 y 1.28 tcheol 1.85 daiin 1.37 cthodd
 
 f49r.14
-L  qo 1.92 shoqoky 1.60 shor 1.79 sheor 1.30 otol 0.88 daiin
+L  q'o 1.92 shoqoky 1.60 shor 1.79 sheor 1.30 otol 0.88 daiin
 
 f49r.15
-L  ochol 1.14 chol 1.72 chody 1.84 dchodaiin 1.16 daiin
+L  ochol 1.14 chol 1.72 chody 1.84 dchodaiin 1.16 da'iin
 
 f49r.16
-L  qocho 1.44 cheey 2.08 dchey 1.80 qotchody
+L  q'ocho 1.44 cheey 2.08 dchey 1.80 qotchody
 
 f49r.17
 L  olol 1.19 olchey 1.84 chey 1.33 kchy 1.23 qotchol 2.41 chosory
@@ -3800,82 +3800,82 @@ f49v.r20
 L  y
 
 f49v.2
-L  kshor 1.00 shol 1.51 cphokchol 0.93 chcfhhy
+L  kshor 1.02 shol 1.54 cphokchol 0.94 chcfhhy
 
 f49v.4
-L  qokchy 1.32 qokchod 1.27 sho 1.25 ckhy
+L  qokchy 1.35 qokchod 1.29 sho 1.27 ckhy
 
 f49v.6
-L  chotchy 1.36 chcthy 1.21 cthey 1.13 koddy
+L  chotchy 1.38 chcthy 1.23 cthey 1.15 koddy
 
 f49v.8
-L  okeod 0.34 sho 1.28 chotshol 1.28 dam
+L  okeod 0.35 sho 1.31 chotshol 1.30 dam
 
 f49v.10
-L  shol 1.02 shodaiin 1.50 qotchar
+L  shol 1.04 shodaiin 1.53 qotchar
 
 f49v.12
-L  qotchy 1.36 chokchy 1.21 choky
+L  qotchy 1.38 chokchy 1.23 choky
 
 f49v.14
-L  chotchy 1.26 chodaiin 1.19 dan
+L  chotchy 1.28 chodaiin 1.22 dan
 
 f49v.16
-L  qoteees 1.37 cheo 1.11 daiin 0.74 dol
+L  qoteees 1.40 cheo 1.13 daiin 0.76 dol
 
 f49v.18
-L  ochor 1.90 sheeod 1.21 ksheodl
+L  ochor 1.93 sheeod 1.23 ksheodl
 
 f49v.20
-L  qo 0.76 kshodaiin 1.86 shckhy 1.08 dar
+L  qo' 0.77 kshodaiin 1.89 shckhy 1.10 dar
 
 f49v.22
-L  dchol 1.67 cthol 1.62 daiin 1.72 choky
+L  dchol 1.71 cthol 1.65 daiin 1.75 choky
 
 f49v.24
-L  ochokeey 1.70 ckhey 1.40 daiin 1.77 dain 2.63 chokam
+L  ochokeey 1.73 ckhey 1.43 daiin 1.81 dain 2.68 chokam
 
 f49v.26
-L  qokeol 0.95 chokeeody 1.58 otol 1.57 kchos 1.67 chol 1.29 daiin
+L  qokeol 0.97 chokeeody 1.62 otol 1.60 kchos 1.70 chol 1.31 daiin
 
 f49v.28
-L  fchochor 1.81 shol 1.45 tchol 2.01 opcheodal 1.45 dchsy 7.10 chotchy
+L  fchochor 1.84 shol 1.48 tchol 2.04 opcheodal 1.48 dchsy 7.23 chotchy
 
 f49v.30
-L  dcho 1.25 d 0.91 chol 2.03 chokchodaiin 1.40 chokchy 1.41 tchol 4.42 okchokol
+L  dcho 1.27 d 0.92 chol 2.07 chokchodaiin 1.43 chokchy 1.44 tchol 4.51 okchokol
 
 f49v.32
-L  tchotchey 1.51 chokeeodol 2.17 rcheey 1.24 otchodar 3.27 dcho 0.94 dchog
+L  tchotchey 1.54 chokeeodol 2.21 rcheey 1.27 otchodar 3.33 dcho 0.96 dchog
 
 f49v.34
-L  shocho 1.66 oaiin 1.28 sheo 1.66 choty
+L  shocho 1.69 oaiin 1.31 sheo 1.70 choty
 
 f49v.36
-L  qotcho 1.17 cheol 1.38 chol 0.88 s 1.62 cho 0.87 chcthey 1.76 dcheol 3.92 chotchody
+L  qotcho 1.19 cheol 1.41 chol 0.89 s 1.65 cho 0.88 chcthey 1.79 dcheol 3.99 chotchody
 
 f49v.38
-L  chokeo 1.17 sho 2.00 cheor 1.52 cheokchet 1.33 chor 1.57 d 0.91 aiin 0.72 dy 2.38 daiin 0.65 qok[g:d]
+L  chokeo 1.19 sho 2.04 cheor 1.55 cheokchet 1.35 chor 1.60 d 0.92 aiin 0.73 dy 2.43 daiin 0.66 qok[g:d]
 
 f49v.40
-L  oaiin 1.21 chy 1.81 daiin 1.70 chol 1.40 chaiin 2.32 kshardy 5.14 chokchy
+L  oaiin 1.24 chy 1.85 daiin 1.73 chol 1.42 chaiin 2.36 kshardy 5.24 chokchy
 
 f49v.42
-L  qokeaiin 1.90 cheo 0.79 chor 1.80 choteey 1.77 kcheol 1.70 dain 3.06 cho 2.08 dairin
+L  qokeaiin 1.94 cheo 0.81 chor 1.84 choteey 1.81 kcheol 1.73 dain 3.12 cho 2.12 dairin
 
 f49v.44
-L  chokaiin 1.86 cho 1.92 dls 1.23 chariin 1.19 daiin 1.66 chain 1.14 dy 2.70 chetcho 1.36 dy
+L  chokaiin 1.90 cho 1.96 dls 1.26 chariin 1.22 daiin 1.69 chain 1.16 dy 2.75 chetcho 1.38 dy
 
 f49v.46
-L  oaiin 1.62 cheky 2.08 @243; 1.77 cho 1.92 rchseesy 1.32 kchor 1.92 sol 3.61 chctho 1.11 s
+L  oaiin 1.66 cheky 2.12 @243; 1.81 cho 1.96 rchseesy 1.35 kchor 1.96 sol 3.68 chctho 1.13 s
 
 f49v.48
-L  qotcheol 2.72 chey 1.77 chor 2.66 chokaly 1.77 chor 0.95 dal 4.03 chaiind
+L  qotcheol 2.77 chey 1.81 chor 2.71 chokaly 1.81 chor 0.97 dal 4.11 chaiind
 
 f49v.50
-L  chol 1.36 chor 3.32 ches 2.38 chkalchy 1.74 chokeeoky 4.05 chokoran
+L  chol 1.39 chor 3.39 ches 2.42 chkalchy 1.77 chokeeoky 4.13 chokoran
 
 f49v.52
-L  ykchokeo 1.06 r 1.02 cheey 2.23 daiin
+L  ykchokeo 1.08 r 1.04 cheey 2.28 daiin
 
 f49v.11
 L  @140;
@@ -3949,7 +3949,7 @@ f50v.7
 L  tedaiin 1.57 odaiin 2.30 or 1.37 okaiin 1.81 ykor 1.61 daiin 2.01 choky 2.64 qotchdy 0.91 key 1.82 dairam
 
 f50v.8
-L  ykar 1.88 okair 1.99 otar 2.26 qokedy 1.95 ykchol 1.25 kar 1.43 chckhy 2.68 olkaiin 1.66 okain 1.21 qod
+L  ykar 1.88 okair 1.99 otar 2.26 qokedy 1.95 ykchol 1.25 kar 1.43 chckhy 2.68 olkaiin 1.66 okain 1.21 qo'd
 
 f50v.9
 L  ytsheod 1.36 ain 2.09 sheshy 2.50 echedy 1.18 kchdy 17.91 otaiin 1.91 okaiin 1.27 oky
@@ -3998,7 +3998,7 @@ f51r.12
 L  yoees 1.87 ckheey 1.96 kol 1.19 cheeal 2.04 okeor 1.98 qockhey 0.62 pchodal
 
 f51r.13
-L  oaiin 2.40 ckhol 1.58 ykeeol 1.48 otchey 1.56 cpheodaiin 1.72 ykeoldy
+L  oaiin 2.40 ckhol 1.58 ykeeol 1.48 otchey 1.79 cpheodaiin 1.72 ykeoldy
 
 f51r.14
 L  daiiithy 1.78 qodaiin 2.62 kaiiidal 2.12 cphodal 2.99 s 1.47 al 2.13 dam
@@ -4109,7 +4109,7 @@ f52v.12
 L  qoekar 1.68 ckhol 2.66 ykchody 1.21 ckhy
 
 f52v.13
-L  ykor 1.38 okaiiin 1.88 ckheeey 1.04 daiig
+L  ykor 1.38 okaiiin 1.80 ckheeey 1.04 daiig
 
 f52v.14
 L  odar 2.68 cheokor 1.57 ckheey
@@ -4251,7 +4251,7 @@ f54v.9
 L  ydaiin 1.69 qockhey 1.67 qodal 2.53 ytam 2.12 okal 0.67 dy
 
 f54v.10
-L  kol 1.37 ckaiin 1.93 chckhy 1.29 qokal 1.69 dal 1.21 qocthy
+L  kol 1.37 ckaiin 1.93 shckhy 1.29 qokal 1.69 dal 1.21 qocthy
 
 f54v.11
 L  oaiin 1.15 qockhy 1.08 qokam
@@ -4377,7 +4377,7 @@ f56r.9
 L  tchoky 1.37 kchol 1.15 shol 1.81 chotcheytchol
 
 f56r.10
-L  ytchor 0.98 otchy 1.49 chokyt 1.25 chey 1.11 r 0.90 okaiin
+L  ytchor 0.98 otchy 1.49 chokyt 1.25 shey 1.11 r 0.90 okaiin
 
 f56r.11
 L  shy 0.78 kcheey 1.74 daiin 1.26 cthol 1.37 chor 1.18 chokor
@@ -4588,7 +4588,7 @@ f58r.19
 L  todal 1.67 qotey 1.50 chaly 1.97 dal 1.72 qokaldy 2.01 otary 1.75 okalal 1.57 shees 1.92 chal 0.95 ochaly
 
 f58r.20
-L  ysheockhy 1.91 oleeey 3.35 oleshey 2.40 alaiin 1.70 olkeal 1.61 daldy 2.06 otalar 1.27 ar 1.26 arodaim
+L  ysheockhy 1.91 oleeey 3.35 olee[sh:se]y 2.40 alaiin 1.70 olkeal 1.61 daldy 2.06 otalar 1.27 ar 1.26 arodaim
 
 f58r.21
 L  tcheos 1.75 ycheor 0.89 sheain 1.65 okey 1.35 qotaily 1.40 daiin 1.08 chy 2.70 cholkor 1.68 olkeol 1.52 oty
@@ -5083,25 +5083,25 @@ L  ydees 1.17 shey 1.83 daiin 1.27 dalkal 6.90 ykedaiin 1.77 shedar 1.00 okchdy 
 
 === f67r1 ===
 f67r1.1
-L  teeodaiin 2.38 shey 1.61 epairody 2.96 osaiin 3.63 yteeoey 2.36 shey 1.41 epaiin 1.47 o 0.59 aiin
+L  teeodaiin 2.38 shey 1.61 epairody 2.97 osaiin 3.64 yteeoey 2.37 shey 1.41 epaiin 1.47 o 0.59 aiin
 
 f67r1.2
-L  daiir 2.02 okeody 2.37 qoekeey 2.38 sar 1.62 oeteody 2.18 oteey 2.00 keey 2.01 keo 1.00 keeoda[l:?]
+L  daiir 2.02 okeody 2.38 qoekeey 2.39 sar 1.63 oeteody 2.19 oteey 2.01 keey 2.02 keo 1.00 keeoda[l:?]
 
 f67r1.3
-L  ycheo 0.94 s 1.38 o,iim 3.00 [che:eee]os 2.24 aiin 2.55 okesoe 1.56 ar 1.16 am 2.00 shees 1.94 dalaiin 0.94 dam
+L  ycheo 0.94 s 1.39 o,iim 3.01 [che:eee]os 2.24 aiin 2.56 okesoe 1.56 ar 1.17 am 2.01 shees 1.95 dalaiin 0.94 dam
 
 f67r1.4
-L  cheodaiin 2.32 [ch:a]ekeey 2.39 s 0.85 ar 1.46 air 3.19 s,o,ar 1.87 cheey 1.05 dair 2.55 cthey
+L  cheodaiin 2.33 [ch:a]ekeey 2.40 s 0.85 ar 1.47 air 3.20 s,o,ar 1.88 cheey 1.05 dair 2.56 cthey
 
 f67r1.5
-L  soairol 1.50 shdy 1.52 chokeody 1.75 ykeedal 1.10 ol 2.35 oteodaiin 1.81 cho{ikh}edy 1.31 ot 1.77 chteokaiin 2.06 choteedy 1.36 otor 1.90 epchy 1.99 chpar 1.18 ar 1.35 sheees 0.98 d[a:ee]dy 1.70 soeteed 1.24 octhchy 2.21 s 0.84 o 0.73 eokeot 1.43 y 1.14 choteoky 1.96 chockhy 2.06 okees 2.18 sor 1.41 aiin 2.21 daram 1.49 schder 1.44 chdar 0.85 dar 1.14 deeschdy 1.52 dar 0.87 dar 1.11 ar 1.77 otardar 1.34 ykaros (9.51 ring closes)
+L  soairol 1.51 shdy 1.53 chokeody 1.76 ykeedal 1.10 ol 2.35 oteodaiin 1.82 cho{ikh}edy 1.32 ot 1.78 chteokaiin 2.07 choteedy 1.37 otor 1.90 epchy 2.00 chpar 1.18 ar 1.35 sheees 0.98 d[a:ee]dy 1.70 soeteed 1.24 octhchy 2.22 s 0.84 o 0.74 eokeot 1.43 y 1.14 choteoky 1.97 chockhy 2.06 okees 2.19 sor 1.41 aiin 2.22 daram 1.49 schder 1.44 chdar 0.85 dar 1.14 deeschdy 1.53 dar 0.88 dar 1.11 ar 1.77 otardar 1.34 ykaros (9.54 ring closes)
 
 f67r1.6
-L  dair 1.05 al 1.59 cheol 2.19 dal 1.63 oekaiin 1.54 sol 1.93 daiin 1.77 eetees 1.54 sain? 1.68 ykeos 0.87 l 0.96 chy 1.18 otodaiin 1.55 chetejy 1.82 otar 0.92 dair 0.63 ar 0.89 chedar 1.82 okeedy 1.96 ot[e:i]odaiin 1.29 ychsy 1.18 cheteey 2.11 ot 1.77 dol 0.81 al 0.96 cheor 1.31 okeo,r 2.39 oiiin 1.82 cheeky 1.20 ary 1.73 okeo,kedr 1.18 oshey 1.65 shchey 1.66 chol 1.42 daiir 1.14 dain 1.32 cho 1.59 dar 0.91 aldy (6.57 ring closes)
+L  dair 1.05 al 1.59 cheol 2.20 dal 1.63 oekaiin 1.55 sol 1.94 daiin 1.78 eetees 1.54 sain? 1.69 ykeos 0.87 l 0.96 chy 1.19 otodaiin 1.55 chetejy 1.83 otar 0.92 dair 0.64 ar 0.90 chedar 1.82 okeedy 1.97 ot[e:i]odaiin 1.30 ychsy 1.19 cheteey 2.12 ot 1.77 dol 0.82 al 0.96 cheor 1.31 okeo,r 2.39 oiiin 1.83 cheeky 1.20 ary 1.74 okeo,kedr 1.18 oshey 1.65 shchey 1.67 chol 1.42 daiir 1.14 dain 1.33 cho 1.59 dar 0.91 aldy (6.59 ring closes)
 
 f67r1.7
-L  archeo,r 0.89 qoikeey 2.44 oteeos 1.79 cheockhey 2.25 oteochedy 2.30 okechdar 1.36 dararal 1.71 okeosar 1.39 sotey 1.25 dair 1.19 yteey 1.85 oteo 0.50 s 0.76 oteees 1.35 oteo 2.09 otesey 1.52 sheokeey 2.18 oteodal 2.01 chokeed 2.07 sar 2.18 ain 0.27 y 1.64 oto 0.65 keedair 0.98 deeety 0.91 okeey 0.91 teodain 2.19 chekchy 1.51 dair 1.42 chparam (7.52 ring closes)
+L  archeo,r 0.90 qoikeey 2.45 oteeos 1.80 cheockhey 2.25 oteochedy 2.31 okechdar 1.37 dararal 1.71 okeosar 1.40 sotey 1.26 dair 1.20 yteey 1.86 oteo 0.50 s 0.76 oteees 1.36 oteo 2.10 otesey 1.53 sheokeey 2.18 oteodal 2.02 chokeed 2.08 sar 2.19 ain 0.27 y 1.64 oto 0.65 keedair 0.98 deeety 0.91 okeey 0.91 teodain 2.19 chekchy 1.52 dair 1.43 chparam (7.55 ring closes)
 
 f67r1.8
 L  otaldy
@@ -5119,7 +5119,7 @@ f67r1.12
 L  sosaiir
 
 f67r1.13
-L  oteey 1.37 dar
+L  oteey 1.38 dar
 
 f67r1.14
 L  yto,daiir
@@ -5464,7 +5464,7 @@ f67v2.4
 L  daiin 1.19 [t:k]aedaiin 1.60 ar 1.17 okor
 
 f67v2.5
-L  okeey 1.35 keoy 1.10 salal
+L  okeey 1.35 keoy 1.10 [s:r]alal
 
 f67v2.6
 L  ykaralam 1.51 olalade 1.38 odam
@@ -5479,7 +5479,7 @@ f67v2.9
 L  okeal 1.12 o?ol 2.05 ar 2.64 okaldam
 
 f67v2.10
-L  koain 1.95 opal 1.45 ol 1.70 of[o:y]laiin 0.74 oar
+L  koain 1.95 opal 1.45 ol 1.70 ofolaiin 0.74 oar
 
 f67v2.11
 L  dcheeor 1.35 ochepalain
@@ -5494,7 +5494,7 @@ f67v2.14
 L  o?r 2.03 ykaly 0.76 char
 
 f67v2.15
-L  o 1.05 chekais 1.85 okolaim
+L  o 1.06 chekais 1.85 okolaim
 
 f67v2.16
 L  okar 0.55 alet 0.95 olkao
@@ -5506,7 +5506,7 @@ f67v2.18
 L  okeeey 1.31 oekchdy
 
 f67v2.19
-L  soaiin 2.82 dalam
+L  soaiin 2.83 dalam
 
 f67v2.20
 L  sary 2.77 okora[l:n]
@@ -5933,37 +5933,37 @@ L  ykeol 1.89 ctheep[ch:oe]y 0.73 dar
 
 === f69r ===
 f69r.1
-L  tcheeos 1.21 shey 2.94 opaiin 1.26 chey 2.10 shey 3.60 qokeeyshdy 2.67 ol 1.65 ot 2.24 otal 1.17 sar
+L  tcheeos 1.21 shey 2.95 opaiin 1.26 chey 2.10 shey 3.61 qokeeyshdy 2.67 ol 1.66 ot 2.24 otal 1.17 sar
 
 f69r.2
-L  daiin 2.06 shey 2.85 okaiin 1.56 shkechy 3.08 sheey 1.62 tey 1.27 chy 2.05 cthy 2.47 otol 1.15 cham
+L  daiin 2.07 shey 2.85 okaiin 1.57 shkechy 3.09 sheey 1.63 tey 1.27 chy 2.06 cthy 2.48 otol 1.15 cham
 
 f69r.3
-L  sheos,aiin 2.66 {c@178;}ar 2.15 choetey 3.37 okal 1.85 chy 2.47 ykar 2.46 ytchey 1.82 cheotam
+L  sheos,aiin 2.66 {c@178;}ar 2.15 choetey 3.38 okal 1.85 chy 2.48 ykar 2.47 ytchey 1.82 cheotam
 
 f69r.4
-L  ycheoraiin 1.77 ychey 2.80 otaiin 3.67 okchor 1.23 yty 2.95 chkal 1.63 shol
+L  ycheoraiin 1.78 ychey 2.80 otaiin 3.67 okchor 1.23 yty 2.95 chkal 1.64 shol
 
 f69r.5
-L  oteos 1.29 [ch:sh][o:?]p 1.42 otaike
+L  oteos 1.29 [ch:sh][o:?]p 1.42 otak?
 
 f69r.6
-L  ar 1.54 odair 1.09 chtaly
+L  ar 1.55 odair 1.09 chtaly
 
 f69r.7
 L  oto 0.98 dar 0.78 archol
 
 f69r.8
-L  okeey 1.56 chey,dy
+L  okeey 1.57 chey,dy
 
 f69r.9
 L  dcho,char,ar
 
 f69r.10
-L  ytal 0.56 air 0.71 al
+L  ytal 0.56 air 0.72 al
 
 f69r.11
-L  shy 0.81 chtairy
+L  shy 0.82 chtairy
 
 f69r.12
 L  yt 0.89 oetear
@@ -5972,13 +5972,13 @@ f69r.13
 L  ytey 1.41 cholam
 
 f69r.14
-L  dair 0.67 ar 1.36 yteey 1.35 chdy
+L  dair 0.67 ar 1.36 yteey 1.36 chdy
 
 f69r.15
 L  okair 1.12 os,air
 
 f69r.16
-L  chytos 0.94 [o:a]ly
+L  chytos 0.95 [o:a]ly
 
 f69r.17
 L  chetar 1.63 araly
@@ -5993,7 +5993,7 @@ f69r.20
 L  ytcheodytor
 
 f69r.21
-L  chodchy 1.57 chotal
+L  chodchy 1.58 chotal
 
 f69r.22
 L  okeo 0.80 sho 0.86 qotam
@@ -6002,10 +6002,10 @@ f69r.23
 L  okeodar 1.44 oteody
 
 f69r.24
-L  ykeeos 1.21 al,dair,dar
+L  ykeeos 1.22 al,dair,dar
 
 f69r.25
-L  ykeey 1.17 dal 1.82 oky
+L  ykeey 1.18 dal 1.82 oky
 
 f69r.26
 L  doly 1.28 dal 1.26 dar 1.06 chyky
@@ -6017,13 +6017,13 @@ f69r.28
 L  ykechody 1.65 otar
 
 f69r.29
-L  dary 2.16 dar 1.17 aloly
+L  dary 2.17 dar 1.17 aloly
 
 f69r.30
-L  okeeocthy 1.57 okar 1.15 ar
+L  okeeocthy 1.57 okar 1.16 ar
 
 f69r.31
-L  chey 1.63 ar 1.31 [ith:cth]orary
+L  chey 1.64 ar 1.32 [ith:cth]orary
 
 f69r.32
 L  sair 0.84 chekey 1.30 [d:s]airam
@@ -6044,10 +6044,10 @@ f69r.37
 L  dchokey 1.29 shkchodyal
 
 f69r.38
-L  chor 1.76 al 1.86 alcho 1.50 ral
+L  chor 1.76 al 1.86 alcho 1.51 ral
 
 f69r.39
-L  sair,al 0.96 okody 1.79 otedy
+L  sair,al 0.96 okody 1.80 otedy
 
 f69r.40
 L  okody 1.13 cheody 1.65 sar
@@ -6059,7 +6059,7 @@ f69r.42
 L  dkochy 1.87 cthody 1.17 dy
 
 f69r.43
-L  okoeese 0.76 daiikey 1.00 oees 0.91 cheor,yteey 1.33 otcheodar 0.84 ch[y:o] 1.22 okeeos 0.81 alaiin (3.05 ring closes)
+L  okoeese 0.76 daiikey 1.00 oees 0.91 cheor,yteey 1.34 otcheodar 0.84 ch[y:o] 1.22 okeeos 0.82 alaiin (3.06 ring closes)
 
 f69r.44
 L  y
@@ -6175,13 +6175,13 @@ L  oar 1.16 alys
 
 === f70r1 ===
 f70r1.1
-L  ???ooooooooolar 6.39 sasa
+L  ???ooooooooolar 6.48 [s:r]asa
 
 f70r1.2
-L  oteody 1.88 choekeeos 1.26 alair,dy 1.42 okol 0.80 okeey 1.13 dary 2.04 ot[a:o]rsheod 1.99 okchody 1.93 oteos 1.45 okes 1.82 oke[o:y]s 1.28 [e:i]y 2.11 okchol 0.91 sairody 1.77 o 1.20 chopcheopchy 1.85 chol,air 0.95 shekchy 1.84 choteody 1.54 oteeshs 1.56 opcheody 1.97 otol 1.08 choky 1.46 chody 1.73 chotey 1.05 sheal,ar 2.33 ykeody 2.85 oteey 1.38 chedaiin 1.56 chotar 1.39 soly (3.02 ring closes)
+L  oteody 1.89 choekeeos 1.26 alair,dy 1.43 okol 0.80 okeey 1.13 dary 2.04 ot[a:o]rsheod 2.00 okchody 1.93 oteos 1.46 okes 1.83 oke[o:y]s 1.28 [e:i]y 2.12 okchol 0.91 sairody 1.78 o 1.20 chopcheopchy 1.85 chol,air 0.95 shekchy 1.84 choteody 1.54 oteeshs 1.56 opcheody 1.97 otol 1.08 choky 1.47 chody 1.74 chotey 1.05 sheal,ar 2.34 ykeody 2.85 oteey 1.38 chedaiin 1.56 chotar 1.39 soly (3.03 ring closes)
 
 f70r1.3
-L  okeodar 1.35 chy 1.99 oteody 2.19 tochady 1.91 okchody 1.87 ytar 1.72 ytory 1.62 okeol 1.34 choly 1.66 yk,y 2.00 okchedy 1.43 chkal 2.03 ofchon 2.33 qokal 1.72 opolaiin 2.22 okeos 1.60 oty 1.20 dal 2.18 choekeey,dal 1.35 cheo 0.79 al 2.57 oteeoky 1.06 chety 1.87 chodalar 1.73 okal 0.73 chear 0.86 aly 1.60 oteos,ar 1.20 os,al 1.78 okolair 1.04 dy (2.29 ring closes)
+L  okeodar 1.35 chy 1.99 oteody 2.19 tochady 1.91 okchody 1.88 ytar 1.73 ytory 1.62 okeol 1.34 choly 1.66 yk,y 2.01 okchedy 1.43 chkal 2.04 ofchon 2.34 qokal 1.72 opolaiin 2.22 okeos 1.60 oty 1.20 dal 2.18 choekeey,dal 1.36 cheo 0.79 al 2.57 oteeoky 1.06 chety 1.87 chodalar 1.73 okal 0.73 chear 0.86 aly 1.60 oteos,ar 1.20 os,al 1.78 okolair 1.04 dy (2.29 ring closes)
 
 f70r1.4
 L  yfcheodly
@@ -6190,10 +6190,10 @@ f70r1.5
 L  ytcheos,aly
 
 f70r1.6
-L  otchy 1.40 dar 0.78 yky
+L  otchy 1.41 dar 0.78 yky
 
 f70r1.7
-L  opar 1.21 ykchy
+L  opar 1.22 ykchy
 
 f70r1.8
 L  y,saikchy 0.91 dam
@@ -6211,7 +6211,7 @@ f70r1.12
 L  okchy,daldy
 
 f70r1.13
-L  tshey 1.12 ol 1.18 oteey 1.01 ched,ar 1.12 oteos 0.91 cheor 0.89 alal 1.15 otar 0.83 ar,y 0.91 oteodchey 0.96 keody 0.91 oteos,al 1.40 [a:o]teee[g:d] (1.79 ring closes)
+L  tshey 1.12 ol 1.18 oteey 1.01 ched,ar 1.12 oteos 0.92 cheor 0.89 alal 1.15 otar 0.83 ar,y 0.91 oteodchey 0.96 keody 0.91 oteos,al 1.40 [a:o]teee[g:d] (1.80 ring closes)
 
 f70r1.14
 L  ykeal
@@ -6233,7 +6233,7 @@ L  okasd
 
 === f70r2 ===
 f70r2.1
-L  otchey 1.73 sheol 1.32 [ch:e]key 1.92 shep 1.45 al 1.27 r 1.37 ar 1.19 chly 1.93 sheteal 1.44 aram
+L  otchey 1.73 sheol 1.32 [ch:e]key 1.92 shep 1.45 al 1.27 r 1.37 ar 1.19 chly 1.93 sheteal 1.45 aram
 
 f70r2.2
 L  dair,cheey 2.18 s,cheotey 3.06 dshy 1.53 dam 2.46 chchet 1.03 al 1.82 ykezy
@@ -6245,10 +6245,10 @@ f70r2.4
 L  daiin 1.80 okeey 1.53 shoaiin 2.39 {ckhh}ey 3.14 otal 2.05 shshy 1.22 tal 0.72 dam
 
 f70r2.5
-L  tal 1.09 cheeog 2.77 dal 1.70 chcthy 2.44 qetal 1.49 ddl[a:o]r 2.57 chal 0.99 dal
+L  tal 1.09 cheeog 2.78 dal 1.70 chcthy 2.44 qetal 1.49 ddl[a:o]r 2.57 chal 1.00 dal
 
 f70r2.6
-L  ytar 1.57 arl 1.98 yol 2.69 al 1.83 aloees 2.12 ytaiir 2.51 otaldal
+L  ytar 1.57 arl 1.98 yol 2.69 al 1.83 aloees 2.13 ytaiir 2.51 otaldal
 
 f70r2.7
 L  daiin 1.13 daiin 2.51 she 1.44 tal 2.03 qokal 1.56 chol{ckhh}y 0.92 dy
@@ -6260,34 +6260,34 @@ f70r2.9
 L  dolshol 1.83 shol 1.89 shol 2.14 sho{cthh}y 1.80 dalal,y
 
 f70r2.10
-L  shokal 1.71 chol,kshody 1.97 tol 1.09 cheey 1.92 okal
+L  shokal 1.71 chol,kshody 1.98 tol 1.09 cheey 1.92 okal
 
 f70r2.11
-L  daiin 1.99 chotal 1.74 qokal 1.39 chol 2.62 chotals
+L  daiin 1.99 chotal 1.75 qokal 1.39 chol 2.62 chotals
 
 f70r2.12
-L  qokal 2.31 shkal 2.79 dal 1.62 shy 1.52 qokal 1.26 chdy
+L  qokal 2.31 shkal 2.80 dal 1.62 shy 1.52 qokal 1.27 chdy
 
 f70r2.13
 L  qotal,che,y 1.01 key 2.53 okechy 1.96 chdy 1.96 cham
 
 f70r2.14
-L  okaiin 1.86 ch{cthh}y 1.87 s 1.89 or 1.22 ary
+L  okaiin 1.87 ch{cthh}y 1.88 s 1.89 or 1.22 ary
 
 f70r2.15
-L  sal 0.88 air 1.22 am 1.50 shedy 2.19 chokal 1.58 cho{ikh}y 2.37 shokeey 2.12 choky 1.41 chol 1.85 dy 2.08 okeeal 1.76 o,teedy 2.31 dgr 1.62 dair,aiin 1.74 okees 2.57 okeear 2.02 ar,alekeey 2.01 ar,kam 2.98 oteoodalry 1.77 chekeoar 1.87 chokey 1.45 dar 2.05 dcheoky 1.83 otai 1.00 do{ith}y 1.39 dair 2.06 otchetchar 1.54 okear 1.68 okeeo 0.86 lal 0.96 kch[g:?] 3.25 okar 0.96 ar,dar (2.91 ring closes)
+L  sal 0.88 air 1.22 am 1.50 shedy 2.19 chokal 1.58 cho{ikh}y 2.37 shokeey 2.13 choky 1.41 chol 1.85 dy 2.09 okeeal 1.76 o,teedy 2.31 dgr 1.62 dair,aiin 1.75 okees 2.49 okeear 2.02 ar,alekeey 2.01 ar,kam 2.98 oteoodalry 1.78 chekeoar 1.88 chokey 1.45 dar 2.05 dcheoky 1.84 otai 1.29 do{ith}y 1.39 dair 2.06 otchetchar 1.54 okear 1.69 okeeo 0.86 lal 0.96 kch[g:?] 3.25 okar 0.96 ar,dar (2.92 ring closes)
 
 f70r2.16
-L  otar 0.86 ar 0.98 chedal 3.09 oaral 1.41 aldaiin 2.77 ykeeeedaiir 1.76 sheo 1.02 l,dar 2.51 chal 1.27 ykees 0.70 aiir,dl 0.68 cheey 1.63 [s:r]keeod 1.78 oteeodar 1.03 aiin 1.46 aral 1.76 daiir 0.84 sheedal 1.49 sheodaiin 1.42 choar 1.55 chol 1.58 chot[e:i]oly 1.63 cho 1.70 oteey 2.50 chotey 1.96 choeky 1.35 chedy 1.86 choteosam 3.10 oteodar 1.10 o{ckhh} (3.11 ring closes)
+L  otar 0.86 ar 0.98 chedal 3.10 oaral 1.41 aldaiin 2.78 ykeeeedaiir 1.76 sheo 1.02 l,dar 2.51 chal 1.27 ykees 0.70 aiir,dl 0.68 cheey 1.63 [s:r]keeod 1.78 oteeodar 1.03 aiin 1.46 aral 1.76 daiir 0.84 sheedal 1.49 sheodaiin 1.42 choar 1.55 chol 1.58 chot[e:i]oly 1.63 cho 1.70 oteey 2.50 chotey 1.96 choeky 1.36 chedy 1.86 choteosam 3.10 oteodar 1.10 o{ckhh} (3.12 ring closes)
 
 f70r2.17
-L  oches,air 1.35 chese 1.13 ctheey 1.46 sheeody 1.37 shopcho 1.13 yteody 1.11 ykaldy 1.35 oteeos 0.94 aiin 1.42 sh[e:?]y 0.91 shee 1.22 farar 0.95 aim 2.08 cheoteeodal 1.55 sho 1.53 choetchaldy 1.48 dal 0.84 aiir,ches 1.77 otesar 1.49 dalol 1.18 chtam 2.98 opaiir 0.96 ch[e:o]keo 1.74 oteedy 1.76 oteeo 1.02 okol 1.97 chotal 3.69 otol,al 1.28 dl (2.83 ring closes)
+L  oches,air 1.36 chese 1.13 ctheey 1.46 sheeody 1.37 shopcho 1.13 yteody 1.11 ykaldy 1.35 oteeos 0.94 aiin 1.42 sh[e:?]y 0.91 shee 1.22 farar 0.95 aim 2.09 cheoteeodal 1.55 sho 1.53 choetchaldy 1.48 dal 0.84 aiir,ches 1.78 otesar 1.49 dalol 1.18 chtam 2.98 opaiir 0.96 ch[e:o]keo 1.74 oteedy 1.76 oteeo 1.02 okol 1.97 chotal 3.69 otol,al 1.28 dl (2.84 ring closes)
 
 f70r2.18
-L  otoy 0.65 ar,arodchedy 1.55 cheecpheey 1.12 oteeos 0.83 ees 0.95 cheal 1.58 sheeey 1.61 okeedaly 1.55 cheeoekey 0.99 yk[ee:ei]d[{cr}:ar] 1.72 oteey 1.16 s 1.08 al 0.92 s 1.20 air 1.52 oteody 1.62 oteody 1.21 dar 0.93 aiir 0.76 ody 1.49 cheeos,chey 1.66 daiin 1.86 otoeeseor 1.74 air 1.83 chedy 1.68 okodar 0.88 al 1.22 sho 1.81 chotol 1.72 dal,dy (2.61 ring closes)
+L  otoy 0.65 ar,arodchedy 1.55 cheecpheey 1.12 oteeos 0.83 ees 0.95 cheal 1.58 sheeey 1.61 okeedaly 1.55 cheeoekey 0.99 yk[ee:ei]d[{cr}:ar] 1.72 oteey 1.16 s 1.08 al 0.92 s 1.20 air 1.52 oteody 1.62 oteody 1.21 dar 0.93 aiir 0.76 ody 1.49 cheeos,chey 1.66 daiin 1.86 otoeeseor 1.74 air 1.83 chedy 1.68 okodar 0.88 al 1.22 sho 1.82 chotol 1.73 dal,dy (2.62 ring closes)
 
 f70r2.19
-L  oteesy 1.23 ol,shy 1.26 oteo 0.82 sal 0.92 ol 1.05 keey 0.86 oteol 0.83 choky 0.65 otchoshy (1.22 ring closes)
+L  oteesy 1.24 ol,shy 1.27 oteo 0.82 sal 0.92 ol 1.05 keey 0.86 oteol 0.83 choky 0.65 otchoshy (1.22 ring closes)
 
 === f70v1 ===
 f70v1.1
@@ -6324,7 +6324,7 @@ f70v1.11
 L  otal ? ypsharal
 
 f70v1.12
-L  daiin 1.07 okey 2.29 otodal 2.41 cheokeeo 3.07 okeodal 2.58 shol 1.83 olaiin 2.69 saiin 2.30 sheo 1.27 qokeeol 2.38 oteeykey 1.87 chekeal 3.50 oteosaiin 2.40 chekey 2.45 okeolol 1.22 chees 2.86 o?eey 2.13 opotey 2.13 dal,al,s 2.13 otecheo 1.65 dal (3.40 ring closes)
+L  daiin 2.49 okey 2.29 otodal 2.41 cheokeeo 3.07 okeodal 2.58 shol 1.83 olaiin 2.69 saiin 2.30 sheo 1.27 qokeeol 2.38 oteeykey 1.87 chekeal 3.50 oteosaiin 2.40 chekey 2.45 okeolol 1.22 chees 2.86 o?eey 2.20 opotey 2.13 dal,al,s 2.13 otecheo 1.65 dal (3.40 ring closes)
 
 f70v1.13
 L  okoly
@@ -6343,7 +6343,7 @@ L  otear ? araydy
 
 === f70v2 ===
 f70v2.1
-L  okcheo 0.82 dar 1.42 otey 1.26 ykeey 1.21 tchy 2.22 otsheo 3.26 oteotey 1.82 she[y:o] 2.58 sheckh 0.99 opcheoldair 1.51 dateey 1.36 sal 2.31 ody 1.88 choteey 1.66 choeteedy 2.70 oteoteotsho 2.91 yteos 2.83 alain 2.58 sheodaly 2.53 {c@162;h}o 1.64 aiin 1.55 cholkal 3.08 chokear 1.96 oteody 1.81 cholaiin 2.71 oteeeoal 1.65 al 1.26 sheeor 3.00 okey 2.47 chol,dy 2.39 otees 1.32 cho 1.06 s 1.88 ola[r:n] 1.77 otoaiin 1.71 oteeody 2.17 sos 1.83 todaiin 2.40 chokain 1.85 otalal 1.15 otcham (4.23 ring closes)
+L  okcheo 0.82 dar 1.42 otey 1.27 ykeey 1.21 tchy 2.22 otsheo 3.26 oteotey 1.82 she[y:o] 2.58 sheckh 0.99 opcheoldair 1.51 dateey 1.36 sal 2.31 ody 1.88 choteey 1.66 choeteedy 2.70 oteoteotsho 2.92 yteos 2.83 alain 2.58 sheodaly 2.53 {c@162;h}o 1.64 aiin 1.55 cholkal 3.08 chokear 1.96 oteody 1.81 cholaiin 2.71 oteeeoal 1.65 al 1.26 sheeor 3.00 okey 2.47 chol,dy 2.39 otees 1.33 cho 1.06 s 1.88 ola[r:n] 1.77 otoaiin 1.71 oteeody 2.17 sos 1.83 todaiin 2.40 chokain 1.85 otalal 1.15 otcham (4.23 ring closes)
 
 f70v2.2
 L  otalalg
@@ -6403,7 +6403,7 @@ f70v2.20
 L  okee[s:r]
 
 f70v2.21
-L  daii@197;amdy 1.19 otar 1.00 am 1.03 aral 1.85 otair,chedaiin 2.21 oteey 2.81 dair 1.57 shchey 2.16 daiin 2.12 chalaly 1.96 oteody 2.88 chotol 0.90 chedy 2.02 oteotey 2.23 oteeeor,ar 1.22 alody 1.23 daiir 1.98 oteedar 2.29 oteey 0.75 teey 2.17 dalal 1.62 cheoltey 1.72 oteedy 1.45 sheeteey 1.78 ?okeeol 0.93 ykeeos 1.35 shey 1.50 ykair 1.03 arar 0.47 alos (2.40 ring closes)
+L  daii@197;amdy 1.19 otar 1.00 am 1.03 aral 1.85 otair,chedaiin 2.21 oteey 2.81 dair 1.57 shchey 2.16 daiin 2.12 chalaly 1.97 oteody 2.88 chotol 0.90 chedy 2.02 oteotey 2.24 oteeeor,ar 1.22 alody 1.23 daiir 1.98 oteedar 2.29 oteey 0.75 teey 2.17 dalal 1.62 cheoltey 1.72 oteedy 1.45 sheeteey 1.80 seokeeol 0.93 ykeeos 1.35 shey 1.50 ykair 1.03 arar 0.47 alos (2.40 ring closes)
 
 f70v2.22
 L  otar 1.31 am
@@ -6436,7 +6436,7 @@ f70v2.31
 L  ykolaiin
 
 f70v2.32
-L  otal 0.52 daly 1.00 oteoal 1.89 dal,aildy 1.38 otaiin 1.43 ar 1.02 oteey 1.83 shal 1.19 o 0.65 qoteeal 2.23 ar 1.14 al 1.75 otaiin 1.91 al 1.21 teodaiin 2.05 oteeo,cthey 1.94 otchos 1.89 oteos 1.79 aiin 2.00 daim (4.48 ring closes)
+L  otal 0.52 daly 1.00 oteoal 1.90 dal,aildy 1.38 otaiin 1.43 ar 1.02 oteey 1.84 shal 1.19 o 0.65 qoteeal 2.24 ar 1.14 al 1.75 otaiin 1.91 al 1.21 teodaiin 2.05 oteeo,cthey 1.95 otchos 1.90 oteos 1.79 aiin 2.00 daim (4.48 ring closes)
 
 f70v2.33
 L  otolal
@@ -6476,7 +6476,7 @@ f71r.11
 L  otalaly
 
 f71r.12
-L  oteody 1.95 oteos 0.88 o{ckhh}y 1.80 otees[a:ch]ey 1.38 lsheotey 1.80 okalody 2.00 shs 1.66 shey 2.48 oteey 2.79 otechar 1.28 chek[a:?]l 5.01 okody 1.79 eeedy 3.14 oteodal 3.00 okol 1.37 lkchol 1.43 daiin 2.74 okeeees 1.61 ykees 0.82 al 0.90 ok[ee:a]y 1.95 otey 2.32 oteo,shaly 4.21 o (8.07 ring closes)
+L  oteody 1.95 oteos 0.88 o{ckhh}y 1.80 otees[a:ch]ey 1.38 lsheotey 1.80 okalody 2.00 shs 1.66 shey 2.48 oteey 2.79 otechar 1.28 chek[a:?]l 1.64 okody 1.79 eeedy 3.14 oteodal 3.00 okol 1.37 lkchol 1.43 daiin 2.74 okeeees 1.61 ykees 0.82 al 0.90 ok[ee:a]y 1.95 otey 2.32 oteo,shaly 4.21 o (8.07 ring closes)
 
 f71r.13
 L  otolchdy
@@ -6498,10 +6498,10 @@ L  oteeol 2.71 otal,chs 1.30 char 1.23 cheky 1.91 chetshy 2.06 okeeody 2.40 otee
 
 === f71v ===
 f71v.1
-L  osheo 1.55 parar 2.34 oteeodaiin 3.07 she 1.75 ateey 2.12 daiin 1.97 oteokeey 2.43 dal 1.35 al 3.00 oteey 1.71 teey,dy 2.40 otchy 1.33 keey 1.76 sheeo 2.13 ochey ? [illegible] ? otcheodal 2.75 sheealody 2.09 cheol 3.35 otar 2.15 okam 2.99 oteodar 3.40 chpchy 2.80 {cp}ar 1.89 al 1.58 aiin 3.37 oteoshar 2.53 okeodaly 3.11 oteey 1.44 teeey 2.47 o[k:t]eey 2.07 kchir 1.81 or 1.82 arol 2.43 cheols 3.54 okaikaly (7.05 ring closes)
+L  osheo 1.55 parar 2.35 oteeodaiin 3.08 she 1.75 ateey 2.13 daiin 1.98 oteokeey 2.44 dal 1.35 al 3.02 oteey 1.71 teey,dy 2.41 otchy 1.33 keey 1.76 sheeo 2.14 ochey ? [illegible] ? [o:?][t:?]cheodal 2.76 sheealody 2.10 cheol 3.37 otar 2.16 okam 3.00 oteodar 3.41 chpchy 2.81 {cp}ar 1.90 al 1.59 aiin 3.38 oteoshar 2.54 okeodaly 3.12 oteey 1.45 teeey 2.48 o[k:t]eey 2.08 kchir 1.81 or 1.82 arol 2.44 cheols 3.55 okaikaly (7.07 ring closes)
 
 f71v.2
-L  char 1.35 arom
+L  char 1.36 arom
 
 f71v.3
 L  chfaly
@@ -6522,16 +6522,16 @@ f71v.8
 L  okaraiin
 
 f71v.9
-L  otar 0.99 ar,aly
+L  otar 1.00 ar,aly
 
 f71v.10
-L  opalar 0.91 am 0.70 dan
+L  opalar 0.92 am 0.71 dan
 
 f71v.11
 L  opalor 1.12 ar
 
 f71v.12
-L  chal 1.91 oteeos 1.28 al 1.35 sheky 1.85 okalar,ar,okeo,dar 1.11 oty 1.95 oto,kaiin 1.23 chey 1.17 t[o:a]l 1.85 otchr 1.66 chtos 2.24 cheor 1.89 shepchol 2.68 otor 1.60 sheo 1.83 shopcho 1.44 ar 0.98 aly 2.73 okeo 1.22 cheey 2.21 okal 1.34 al 1.04 shldy 1.29 otaly 2.71 okol 1.57 sheeor (4.14 ring closes)
+L  chal 1.92 oteeos 1.28 al 1.35 sheky 1.86 okalar,ar,okeo,dar 1.12 oty 1.95 oto,kaiin 1.23 chey 1.17 t[o:a]l 1.86 otchr 1.66 chtos 2.24 cheor 1.90 shepchol 2.69 otor 1.60 sheo 1.84 shopcho 1.45 ar 0.99 aly 2.74 okeo 1.22 cheey 2.22 okal 1.34 al 1.04 shldy 1.29 otaly 2.72 okol 1.58 sheeor (4.15 ring closes)
 
 f71v.13
 L  ofa{if}om
@@ -6549,7 +6549,7 @@ f71v.17
 L  sholshdy
 
 f71v.18
-L  okeey 2.17 okeosar 2.36 otaiin 2.34 chkeeal 1.55 okal 1.47 cheekaiin 3.38 okaiin 2.46 okchor 1.58 dar 1.59 oteey 1.23 kal (2.02 ring closes)
+L  okeey 2.17 okeosar 2.37 otaiin 2.35 chkeeal 1.56 okal 1.48 cheekaiin 3.39 okaiin 2.47 okchor 1.59 dar 1.60 oteey 1.24 kal (2.03 ring closes)
 
 === f72r1 ===
 f72r1.1
@@ -6623,7 +6623,7 @@ f72r2.5
 L  okealar
 
 f72r2.6
-L  oteos 1.46 aiin 1.52 okeo,daiin 2.33 okeey 2.03 cheo 0.98 keodal 0.84 chol 2.57 okeol 2.21 ol{ckhh}y 2.02 oteeykeey 0.67 tey 2.76 okalaiin 2.75 okalchal,chey 0.87 al 37.13 o 1.33 keey 0.91 daiin 2.23 otar 0.84 al 1.05 chotaiin 2.02 otchey 1.77 qo[o:e]ee[l:os] 1.88 [ckh:?]al 1.15 chekaiin 1.85 otaiin 1.06 chy 1.55 d 0.88 r 1.60 aiin 1.30 al 0.86 y 1.29 sho 2.58 chekaiin 1.44 otedal 3.62 qokeodal 1.76 saiin 4.14 otois 0.77 otees (1.81 ring closes)
+L  oteos 1.46 aiin 1.52 okeo,daiin 2.34 okeey 2.04 cheo 0.98 keodal 0.85 chol 2.57 okeol 2.22 ol{ckhh}y 2.02 oteeykeey 0.67 tey 2.76 okalaiin 2.75 okalchal,chey 0.88 al 37.21 o 1.33 keey 0.91 daiin 2.23 otar 0.85 al 1.05 chotaiin 2.02 otchey 1.77 qo[o:e]ee[l:os] 1.88 [ckh:?]al 1.15 chekaiin 1.86 otaiin 1.06 chy 1.56 d 0.88 r 1.61 aiin 1.30 al 0.86 y 1.29 sho 2.58 chekaiin 1.44 otedal 3.63 qokeodal 1.77 saiin 4.17 ot[a:?]i[s:?] 1.14 otees (1.81 ring closes)
 
 f72r2.7
 L  otaraldy
@@ -6656,7 +6656,7 @@ f72r2.16
 L  okeal
 
 f72r2.17
-L  otar[er:ar]
+L  otarer
 
 f72r2.18
 L  okaly
@@ -6671,7 +6671,7 @@ f72r2.21
 L  otolam
 
 f72r2.22
-L  oteey 1.55 tey 0.98 teodal 1.76 chokaly 2.28 ol 1.24 cheol 0.91 ol 0.85 aiin 2.62 oteo,daiin 1.96 shokal 2.02 otey 2.24 otaiin 0.98 otaly,dal 2.52 okaly 1.07 dalchdy 2.19 sheteeey 2.43 okal 1.63 shey 1.48 qoteeody 1.43 sheycthy 2.26 chotal,ch[ee:a]s 3.24 otoees 0.87 aiin (1.93 ring closes)
+L  oteey 1.55 tey 0.98 teodal 1.77 chokaly 2.29 ol 1.24 cheol 0.91 ol 0.85 aiin 2.62 oteo,daiin 1.96 shokal 2.03 otey 2.25 otaiin 0.98 otaly,dal 2.53 okaly 1.08 dalchdy 2.20 sheteeey 2.43 okal 1.63 shey 1.48 qoteeody 1.43 sheycthy 2.27 chotal,ch[ee:a]s 3.24 otoees 0.87 aiin (1.93 ring closes)
 
 f72r2.23
 L  otal
@@ -6701,11 +6701,11 @@ f72r2.31
 L  okarcham
 
 f72r2.32
-L  otoar 0.95 air,aloy 1.86 oka[iin:ii?] 2.19 otees 0.56 chs 1.80 chchs,ar 0.77 aly 1.25 kaly 1.20 dar 1.03 otchey 2.30 okaiin 1.96 olaiin 1.27 @211;y (1.58 ring closes)
+L  otoar 0.95 air,aloy 1.86 oka[iin:ii?] 2.19 otees 0.56 chs 1.81 chchs,ar 0.77 aly 1.25 kaly 1.21 dar 1.03 otchey 2.30 okaiin 1.96 olaiin 1.28 @211;y (1.58 ring closes)
 
 === f72r3 ===
 f72r3.1
-L  okeey 1.45 chekoy 2.17 oteo 2.01 ykeey 1.11 chedaiin 1.55 okeeol 1.77 cheeor 2.48 chocthar 1.35 ar 1.22 oteody 1.73 oteedy 2.24 okeolaiin 1.72 oteey 1.58 okarar ? [illegible] ? ???teo 2.61 sheol 0.94 al 1.29 alaiiin 1.96 okeos 2.00 alaiin 1.82 okor 1.95 o,keodar 1.53 okee 2.25 s,ar,aiin 1.35 chekackhy 1.54 chokees 1.88 oteedy 1.20 chekar 1.40 okar,choly 1.79 ches,os 2.00 oiin 1.41 okeeey 1.95 cheey 1.58 ches 1.97 oteody 1.76 chealdy 1.78 shocthy 2.31 choteey 1.50 sheoly 2.44 cheol 1.07 sheey 2.16 chorain (52.77 ring closes)
+L  okeey 1.45 chekoy 2.18 oteo 2.02 ykeey 1.12 chedaiin 1.56 okeeol 1.77 cheeor 2.49 chocthar 1.35 ar 1.22 oteody 1.74 oteedy 2.25 okeolaiin 1.72 oteey 1.58 okarar ? [illegible] ? ???teo 2.62 sheol 0.94 al 1.29 alaiiin 1.96 okeos 2.00 alaiin 1.82 okor 1.96 o,keodar 1.54 okee 2.26 s,ar,aiin 1.36 chekackhy 1.55 chokees 1.88 oteedy 1.20 chekar 1.40 okar,choly 1.79 ches,os 2.00 oiin 1.42 okeeey 1.96 cheey 1.58 ches 1.97 oteody 1.77 chealdy 1.79 shocthy 2.31 choteey 1.50 sheoly 2.45 cheol 1.07 sheey 2.16 chorain (52.86 ring closes)
 
 f72r3.2
 L  olkalaiin
@@ -6720,13 +6720,13 @@ f72r3.5
 L  osarsheoe
 
 f72r3.6
-L  oto@192;aiin
+L  otoshaiin
 
 f72r3.7
-L  opoiiin[o:?]in 0.89 al,[ch:a]es
+L  opoiiin[o:?]in 0.90 al,[ch:a]es
 
 f72r3.8
-L  ypaiin 0.99 alaly
+L  ypaiin 1.00 alaly
 
 f72r3.9
 L  oteey,daiin
@@ -6738,13 +6738,13 @@ f72r3.11
 L  ofsholdy
 
 f72r3.12
-L  opoeey 2.72 okaiin
+L  opoeey 2.73 okaiin
 
 f72r3.13
 L  ykalairol
 
 f72r3.14
-L  otochedy 1.90 otey 2.08 o,koey 0.82 sheedy 1.94 oteodar 1.47 ykeolal 1.32 y,air 2.13 oteos 1.58 cheo,l,aiin 1.21 ykeeoly 1.55 otaiin 1.07 shear 1.38 aiiin 2.17 oral 2.85 o,tealy 2.21 sheokeor 2.12 oteody 2.24 o{ck}es 1.01 otees,chteos,doteey 1.55 sos[o:?]r 1.19 oteol 1.59 shol 1.44 cheeg 2.30 okeody 1.76 sheol 1.82 shey 2.31 sheysy 1.82 shoteey 1.33 cheor 1.58 yoeteey 2.14 okeeo[y:l] 0.92 chy 2.47 okeeo 1.15 ykoly (11.45 ring closes)
+L  otochedy 1.90 otey 2.09 o,koey 0.82 sheedy 1.94 oteodar 1.47 ykeolal 1.33 y,air 2.13 oteos 1.58 cheo,l,aiin 1.21 ykeeoly 1.55 otaiin 1.07 shear 1.39 aiiin 2.17 oral 2.85 o,tealy 2.21 sheokeor 2.12 oteody 2.25 o{ck}es 1.01 otees,chteor,doteey 1.55 sos[o:?]r 1.20 oteol 1.59 shol 1.44 cheeg 2.31 okeody 1.76 sheol 1.82 shey 2.31 sheysy 1.83 shoteey 1.33 cheor 1.58 yoeteey 2.14 okeeo[y:l] 0.92 chy 2.47 okeeo 1.15 ykoly (11.47 ring closes)
 
 f72r3.15
 L  oralkam
@@ -6762,10 +6762,10 @@ f72r3.19
 L  ochey,fydy
 
 f72r3.20
-L  of 3.56 o 0.71 eeesaly
+L  of 3.85 o 0.71 eeesaly
 
 f72r3.21
-L  ykairaiin 3.33 airal
+L  ykairaiin 3.34 airal
 
 f72r3.22
 L  okalar
@@ -6780,7 +6780,7 @@ f72r3.25
 L  olfsheoral
 
 f72r3.26
-L  oteey 1.16 [a:?]rary 1.09 eee[r:s],che@212;shees 2.33 opcholalaiin 2.18 oteeor 1.53 am 1.13 sheal 2.05 o[k:t]aipchy 1.93 oteees,ar 1.09 am 1.41 olaiin 1.69 otedar 1.20 olol 1.54 choty 1.51 oteol 1.53 sheshdy 1.82 chedy 1.64 chedy 1.39 dy 1.86 shes 1.14 eedy 1.85 sheol 2.28 shy,ckhol (6.97 ring closes)
+L  oteey 1.16 [a:?]rary 1.09 eee[r:s],che@212;shees 2.33 opcholalaiin 2.19 oteeor 1.53 am 1.13 sheal 2.05 o[k:t]aipchy 1.94 oteees,ar 1.09 am 1.41 olaiin 1.69 otedar 1.20 olol 1.55 choty 1.52 oteol 1.53 sheshdy 1.82 chedy 1.64 chedy 1.40 dy 1.86 shes 1.14 eedy 1.85 sheol 2.28 shy,ckhol (6.98 ring closes)
 
 f72r3.27
 L  opalal
@@ -6792,7 +6792,7 @@ f72r3.29
 L  oraiiral
 
 f72r3.30
-L  ytoar 1.11 shar
+L  ytoar 1.12 shar
 
 f72r3.31
 L  octho
@@ -6804,11 +6804,11 @@ f72r3.33
 L  oletal
 
 f72r3.34
-L  okeos 1.52 aiin,olaiin 1.57 oraiin 1.19 octheolarl 1.85 okeeody 1.38 oteos 1.46 aiin,koly (2.08 ring closes)
+L  okeos 1.52 aiin,olaiin 1.58 oraiin 1.20 octheolarl 1.86 okeeody 1.38 oteos 1.47 aiin,koly (2.09 ring closes)
 
 === f72v1 ===
 f72v1.1
-L  oteos 0.46 alar 1.52 otar 1.05 air 1.05 chpaly 2.03 oteody 1.97 okchesal 2.39 otear 1.62 alshey 1.79 oleealy 2.65 sh?tey 2.29 oteos 2.29 alal 2.52 dals,alchol 2.82 ytolaiin 3.43 ydaiin 2.49 chotar 1.58 y,tal 3.48 oto 2.44 shoty 1.64 otey 2.76 okchedyly 2.56 shdar,y 3.26 s,ar,otedy 2.45 otorar 1.70 shedy 2.80 opsheytey 3.22 opairaly 2.29 choshydy 2.89 otar 1.10 cheedy 2.86 otaraiin 2.28 cheeky 3.24 okolar 1.09 ychey 4.82 otechety (1.46 ring closes)
+L  oteos 0.46 alar 1.52 otar 1.05 air 1.05 chpaly 2.03 oteody 1.97 okchesal 2.39 otear 1.62 alshey 1.79 oleealy 2.66 sh[e:?]tey 2.30 oteos 2.30 alal 2.52 dals,alchol 2.82 ytolaiin 3.43 ydaiin 2.49 chotar 1.59 y,tal 3.49 oto 2.44 shoty 1.64 otey 2.76 okchedyly 2.56 shdar,y 3.26 s,ar,otedy 2.45 otorar 1.70 shedy 2.80 opsheytey 3.22 opairaly 2.29 choshydy 2.90 otar 1.10 cheedy 2.86 otaraiin 2.29 cheeky 3.25 okolar 0.86 ychey 4.82 otechety (1.46 ring closes)
 
 f72v1.2
 L  oeeoty
@@ -6871,7 +6871,7 @@ f72v1.21
 L  ykeedy
 
 f72v1.22
-L  otar,ar 1.61 otol,topar 1.71 oteolaiin 1.62 ofa[r:s]al 1.58 otshedy 1.66 ofalar 1.39 alshdy 1.51 chpar,aiin 2.16 okaly 2.14 oka? 13.45 yaly 2.57 opcheolfy 2.60 opar 2.02 cheo{ck}ey 1.97 otolopaiin 2.19 shaldy 2.43 chepchy 2.16 [a:o]tey 1.24 tea[n:r] (2.74 ring closes)
+L  otar,ar 1.61 otol,topar 1.71 oteolaiin 1.62 ofa[r:s]al 1.58 otshedy 1.66 ofalar 1.39 alshdy 1.51 chpar,aiin 2.16 okaly 2.15 oka? 13.60 yaly 2.57 opcheolfy 2.60 opar 2.02 cheo[e:c]key 1.97 otolopaiin 2.20 shaldy 2.44 chepchy 2.16 [a:o]tey 1.24 tea[n:r] (2.75 ring closes)
 
 f72v1.23
 L  oeeoly
@@ -6908,7 +6908,7 @@ L  otalal 1.36 dalal 1.97 ykeols 2.25 oteo,r,aiin 2.00 yotoam 1.99 oteey 1.24 sa
 
 === f72v2 ===
 f72v2.1
-L  otoshchc 1.18 oty 1.63 oteos 1.35 oty 2.02 chotey 1.62 dchy 2.12 chopchy 2.07 otychal 2.07 ctheo,l,shey 1.30 tchol,s 1.52 choraiin 0.92 cheka{iph}y 2.02 oteeos,aly 2.26 okeedy 2.32 cheockhy ? [illegible] ? che?? 2.10 okedl 2.00 okedy 1.58 sheos 2.40 okeeor 1.10 cheey 2.61 okeey 1.44 teey 1.79 cheeey 3.59 okeolol 1.65 sheeoekey 1.98 oekeeo,r,aiin 3.09 olalkair 4.25 okolraiin (41.79 ring closes)
+L  otoshchc 1.18 oty 1.61 oteos 1.35 oty 2.03 chotey 1.62 dchy 2.13 chopchy 2.08 otychal 2.08 ctheo,l,shey 1.31 tchol,s 1.52 choraiin 0.92 cheka{iph}y 2.03 oteeos,aly 2.26 okeedy 2.32 cheockhy ? [illegible] ? che?? 2.10 okedl 2.00 okedy 1.59 sheos 2.40 okeeor 1.11 cheey 2.61 okeey 1.44 teey 1.80 cheeey 3.60 okeolol 1.78 sheeoekey 1.99 oekeeo,r,aiin 3.10 olalkair 4.26 okolraiin (41.86 ring closes)
 
 f72v2.2
 L  oeedey
@@ -6965,7 +6965,7 @@ f72v2.19
 L  cheoldy
 
 f72v2.20
-L  oteesody 2.23 otey 1.83 otchos 0.94 sheoty 1.20 yteeg 2.44 dchsaiin 1.96 shol 2.27 okeees 1.27 air,am,shey 2.05 qokeodal 1.95 oteotey 1.87 oteoldy 1.87 oteal,chedy 2.69 chotalal 2.64 okal,cheol 1.91 sar,aiin 2.19 cheokealy 3.28 sardy 2.66 otol 1.07 chekar 1.31 alteol 3.05 oltar,ar (8.38 ring closes)
+L  oteesody 2.23 otey 1.84 otchos 0.94 sheoty 1.20 yteeg 2.45 dchsaiin 1.97 shol 2.28 okeees 1.27 air,am,shey 2.06 qokeodal 1.95 oteotey 1.88 oteoldy 1.87 oteal,chedy 2.69 chotalal 2.64 okal,cheol 1.91 sar,aiin 2.19 cheokealy 3.29 sardy 2.66 otol 1.07 chekar 1.31 alteol 3.05 oltar,ar (8.39 ring closes)
 
 f72v2.21
 L  okaiin[y:?]
@@ -7004,11 +7004,11 @@ f72v2.32
 L  okeorar
 
 f72v2.33
-L  otaiin 2.13 otshedy 1.71 chokeedy 1.52 otes,al,al,ar 1.69 chetolain 2.43 sheodaly 2.59 sheokey 1.86 okealy 1.16 rary (4.13 ring closes)
+L  otaiin 2.13 otshedy 1.71 chokeedy 1.52 otes,al,al,ar 1.70 chetolain 2.43 sheodaly 2.59 sheokey 1.86 okealy 1.16 rary (4.14 ring closes)
 
 === f72v3 ===
 f72v3.1
-L  soees,otchs 1.00 otedar 1.43 oteody 1.18 oteodal 1.45 oteos 1.46 oteokch? 1.49 oteody 1.64 sheok[a:ee]y 2.30 sheody 1.85 shedykeyl 2.04 ckhodys 2.35 okoleeolar 2.07 okeey 1.62 shedy 2.30 otey,sho 1.56 shol 2.24 teody 2.30 okolshey 1.72 ykeed?y 0.57 y 2.83 o????y 3.94 olaiin 2.04 shokeedy 1.16 chol 2.35 choepchey 1.76 teey,teody 1.47 cher 2.09 okechedy 1.95 otechol 2.81 cheor 1.13 cheey 1.73 daiin 1.78 oyte[i:e]edar 0.79 ??? 3.58 shecthy 1.90 otycheedy 2.28 oteeoly 2.09 chok[o:a]ry (5.71 ring closes)
+L  soees,otchs 1.00 otedar 1.43 oteody 1.18 oteodal 1.45 oteos 1.46 oteokch? 1.49 oteody 1.64 sheok[a:ee]y 2.30 sheody 1.85 shedykeyl 2.22 [ckh:?]odys 2.30 okoleeolar 2.07 okeey 1.62 shedy 2.30 otey,sho 1.56 shol 2.24 teody 2.30 okolshey 1.72 ykeed?y 0.57 y 2.83 o????y 3.94 olaiin 2.04 shokeedy 1.16 chol 2.35 choepchey 1.76 teey,teody 1.47 cher 2.09 okechedy 1.95 otechol 2.81 cheor 1.13 cheey 1.73 daiin 1.78 oyte[i:e]edar 0.79 ??? 3.58 sh[e:?]cthy 1.90 otycheedy 2.28 oteeoly 2.09 chok[o:a]ry (5.71 ring closes)
 
 f72v3.2
 L  ocham
@@ -8253,7 +8253,7 @@ f78r.16
 L  qokol 1.74 oted 2.46 okain 2.13 ched 1.65 or 1.43 alory
 
 f78r.17
-L  soiin 1.55 kar 1.80 kedy 0.20 pchey 1.65 tchdoltdy
+L  soiin 1.55 kar 1.80 kedy 0.20 pche'y 1.65 tchdoltdy
 
 f78r.18
 L  ol 0.80 chedy 1.78 qokain 2.05 dar 1.54 ar 1.62 okain
@@ -9115,7 +9115,7 @@ f81v.12
 L  qol 2.03 ol 2.17 chdy 2.00 shedy 1.64 qokedy 2.30 ytedy 2.67 chetedy 1.33 lkedey 2.05 ytedy
 
 f81v.13
-L  ykeshey 1.58 dshed 0.94 ytedy 2.20 ytedy 1.52 dar 1.57 ykeda 0.26 iphy 1.13 qoty 1.56 ykedy 1.17 okal
+L  ykeshey 1.58 dch[':?]ed 0.94 ytedy 2.20 ytedy 1.52 dar 1.57 ykeda 0.26 iphy 1.13 qoty 1.56 ykedy 1.17 okal
 
 f81v.14
 L  dshedy 1.72 ykeedy 1.82 sheeky 2.48 daiin 2.00 okedy 1.81 qokeed 1.82 qokedy 0.43 lchpchdy
@@ -9133,7 +9133,7 @@ f81v.18
 L  qokchdy 1.57 chey 0.47 ol 0.78 cheky 1.95 ol 0.84 shedy 1.22 qokedy 1.22 qokedy 1.76 chckhy 0.82 qoky
 
 f81v.19
-L  solkeey 1.59 ol 1.30 shedy 1.30 qokar 1.36 shckhy 2.38 shsedy 1.29 qokar 0.88 qokal 1.68 dol 0.88 chy
+L  solkeey 1.59 ol 1.30 shedy 1.30 qokar 1.36 shckhy 2.38 dshsedy 1.29 qokar 0.88 qokal 1.68 dol 0.88 chy
 
 f81v.20
 L  qocthey 1.90 chekal 1.16 chedy 1.27 qokedy 0.00 lshety 1.20 qoldy 1.05 ltedy 1.12 qotain
@@ -9502,7 +9502,7 @@ f83r.28
 L  saiin 1.20 cheeky 2.74 sheey 1.27 qokedy 1.61 shedy 1.17 oldy
 
 f83r.29
-L  salchedy 1.78 cheey 1.83 qody 1.48 kesd 1.09 oldy
+L  salche'dy 1.78 cheey 1.83 qody 1.48 kesd 1.09 oldy
 
 f83r.30
 L  sokeedy 1.87 qokeedy 1.50 qoky 1.22 saii@208;
@@ -10007,7 +10007,7 @@ f85r1.17
 L  polky 1.75 shey 2.80 olkedaiin 2.45 shor 1.10 cphedy 2.85 dair 1.52 shcphhy 3.15 opchey 2.75 shtor 1.50 aiin 0.80 sham
 
 f85r1.18
-L  olkeey 1.76 otchey 1.75 qokedy 1.55 qodaiin 1.46 chcthhhy 1.62 checphey 1.90 otshey 1.87 qokshey 1.59 schdy 1.25 dam
+L  olkeey 1.76 otchey 1.75 qokedy 1.55 qodaiin 1.46 chcthhhy 1.72 checphey 1.90 otshey 1.87 qokshey 1.59 schdy 1.25 dam
 
 f85r1.19
 L  okchy 1.70 okchdy 1.81 otchedy 1.31 dam 1.16 lam
@@ -10062,43 +10062,43 @@ L  sar 1.19 chedar 1.57 olpchdy 2.10 otol 2.50 otchedy
 
 === f85r2 ===
 f85r2.1
-L  odeedy 1.56 otedy 1.56 opaees 1.12 ar 1.74 chcthy 2.22 otchdy 2.56 otedy 1.58 otar 2.37 chepaiin 1.66 otadar 2.37 otodaiin 2.43 opaiin 1.74 otaiin 1.81 qopchas 1.91 otchedy 2.01 olkaiin 3.03 odar 2.54 aloees 1.82 otchedy 1.73 qotedaiin 1.81 odar 2.45 octhody 2.45 shedaiin 2.65 olaiin 2.10 olfor 2.87 daiin 2.65 ol 3.20 lkechch 1.70 os 1.98 aiin 2.36 ot[ch:ee]dy 1.85 dar 1.47 otees 1.42 o[f:p]aiin 1.50 chcphdar (6.51 ring closes)
+L  odeedy 1.57 otedy 1.57 opaees 1.12 ar 1.74 chcthy 2.22 otchdy 2.57 otedy 1.58 otar 2.37 chepaiin 1.66 otadar 2.37 otodaiin 2.44 opaiin 1.74 otaiin 1.81 qopchas 1.91 otchedy 2.02 olkaiin 3.04 odar 2.55 aloees 1.83 otchedy 1.74 qotedaiin 1.81 odar 2.45 octhody 2.45 shedaiin 2.65 olaiin 2.11 olfor 2.88 daiin 2.66 ol 3.21 lkech[o:?] 1.70 os 1.99 aiin 2.36 ot[ch:ee]dy 1.86 dar 1.48 otees 1.42 o[f:p]aiin 1.50 chcphdar (6.52 ring closes)
 
 f85r2.2
-L  sain 1.71 or 2.15 or,aiin 3.23 opchdy
+L  sain 1.72 or 2.16 or,aiin 3.24 opchdy
 
 f85r2.3
-L  qotor 1.41 sheedy 1.94 shodaiin 1.93 olfar,ary
+L  qotor 1.42 sheedy 1.94 shodaiin 1.93 olfar,ary
 
 f85r2.4
-L  dair 0.88 sheo 1.27 oraiin 2.35 chol,daiin
+L  dair 0.88 sheo 1.28 oraiin 2.36 chol,daiin
 
 f85r2.5
-L  ockhdar 3.00 olkar 1.66 shoral
+L  ockhdar 3.01 olkar 1.67 shoral
 
 f85r2.6
 L  roseer
 
 f85r2.7
-L  pchedeey 2.02 olkey 2.15 qokedy 2.71 sheos 2.18 fcheey
+L  pchedeey 2.02 olkey 2.16 qokedy 2.72 sheos 2.19 fcheey
 
 f85r2.8
-L  otchedy 1.73 chotey 1.50 qocthey 2.03 oteey 2.01 ol 1.87 oloqorain
+L  otchedy 1.74 chotey 1.50 qocthey 2.03 oteey 2.01 ol 1.88 oloqorain
 
 f85r2.9
-L  daiin 1.71 qotaiin 1.22 tchedy 1.57 otedy 1.81 qotchdy 1.86 chckhey
+L  daiin 1.72 qotaiin 1.23 tchedy 1.58 otedy 1.82 qotchdy 1.87 chckhey
 
 f85r2.10
-L  ytchedy,qodar 1.95 qotedar 1.78 qokar 1.84 qotchd 1.86 qotom
+L  ytchedy,qodar 1.95 qotedar 1.79 qokar 1.84 qotchd 1.87 qotom
 
 f85r2.11
 L  soiis,aiin 2.02 shedaiin 1.57 chok{co}m
 
 f85r2.12
-L  otchs 1.47 shedor 2.41 chey,sorain
+L  otchs 1.48 shedor 2.42 chey,sorain
 
 f85r2.13
-L  or 1.33 shedy 1.25 tedy 1.39 sodaiiin 1.41 chy
+L  or 1.34 shedy 1.25 tedy 1.40 sodaiiin 1.42 chy
 
 f85r2.14
 L  ytedar 2.02 chz[s:r] 1.30 aiin 2.45 arody
@@ -10107,31 +10107,520 @@ f85r2.15
 L  ypshedy 1.76 dar 0.79 chedy 2.07 or,am
 
 f85r2.16
-L  oteey 1.08 qodain 2.10 odain 1.13 an 1.66 chey
+L  oteey 1.09 qodain 2.11 odain 1.13 an 1.67 chey
 
 f85r2.17
-L  orar 2.17 oldar 1.60 ain
+L  orar 2.17 oldar 1.61 ain
 
 f85r2.18
-L  okees 1.21 olaiin 1.86 qokal 1.62 chdy 1.86 sary
+L  okees 1.21 olaiin 1.87 qokal 1.63 chdy 1.87 sary
 
 f85r2.19
-L  qokshedy 2.23 qodain 2.55 chckhy 2.71 ykeedy 2.53 chedy
+L  qokshedy 2.24 qodain 2.55 chckhy 2.72 ykeedy 2.53 chedy
 
 f85r2.20
-L  or,aiin 2.41 ckhed[a:y] 2.55 or 1.21 ain 1.52 olchey 1.52 qokal 1.58 shedy
+L  or,aiin 2.41 ckhed[a:y] 2.56 or 1.21 ain 1.53 olchey 1.52 qokal 1.58 shedy
 
 f85r2.21
-L  qokeody 2.41 qoekedy 3.57 dody 3.33 shedy 2.30 qodaiin
+L  qokeody 2.41 qoekedy 3.58 dody 3.34 shedy 2.31 qodaiin
 
 f85r2.22
-L  los,ar 2.45 shedy 2.25 qokshey 2.58 qose?y 3.00 or 1.56 aiin,og
+L  los,ar 2.45 shedy 2.26 qokshey 2.59 qose?y 3.00 or 1.57 aiin,og
 
 f85r2.23
-L  ol 1.81 lcheol 2.11 chol 2.01 ol 1.57 sheoly
+L  ol 1.82 lcheol 2.11 chol 2.01 ol 1.57 sheoly
 
 f85r2.24
-L  okees 1.45 ochar 2.41 otedor 1.25 ochedy 1.46 otody 1.72 olchedy 1.82 oteedo 1.16 ar 1.42 or 1.18 airol 2.04 otees 0.71 ar 1.33 aram (3.77 ring closes)
+L  okees 1.46 ochar 2.42 otedor 1.26 ochedy 1.46 otody 1.72 olchedy 1.82 oteedo 1.16 ar 1.42 or 1.18 airol 2.05 otees 0.71 ar 1.33 aram (3.78 ring closes)
+
+=== fRos ===
+fRos.1
+L  sa?
+
+fRos.2
+L  oto 1.53 tosaes 1.73 adar 1.13 otar 1.64 otes,okaiin 2.15 dal,al,chdar 1.68 otdar 1.87 chefchs 2.04 okor 2.24 ol 1.10 om 2.13 olkeeodaiin 2.68 shol 2.20 okal 2.66 orshees 1.72 qoeey 2.41 okalol 2.36 otodr 1.89 ochs 1.41 ar,ol 2.38 oqokam 3.27 oteed 0.95 oteedy 1.74 okedy 1.68 lraiin 1.42 or,aiin 1.90 okor 2.46 okeedy (15.45 ring closes)
+
+fRos.3
+L  ofain,ain
+
+fRos.4
+L  y[ch:ee]?ais
+
+fRos.5
+L  ydekam
+
+fRos.6
+L  darchedy
+
+fRos.7
+L  otochedy,sy
+
+fRos.8
+L  soeedoy ? olal
+
+fRos.9
+L  dchor ? orary
+
+fRos.10
+L  sairo[j:d]am
+
+fRos.11
+L  okchdarar
+
+fRos.12
+L  soiindy
+
+fRos.13
+L  ytedar
+
+fRos.17
+L  orarol
+
+
+fRos.14
+L  [d:?]dsschx
+
+fRos.15
+L  daldar
+
+fRos.16
+L  ofardy
+
+fRos.47
+L  osar 1.12 otar 1.53 otodeedy 2.43 oty,daiin 1.87 sheor 2.60 oar 1.16 otedy,qotedy 2.84 oteey 1.62 otoraiin 2.20 chekad?r 1.19 ol 1.64 aiin 2.65 okedal 1.88 olor 2.09 op[o:a]iiral 2.19 eeealky 1.59 [y:?]tar 1.92 qokeo,l 1.43 tshed 2.49 aiin 1.82 oteedaiin 2.36 odal 1.45 cheky 2.56 otchdor 1.69 or 1.18 olkoaiin 2.37 ok[a:o]l,o,laiin (7.45 ring closes)
+
+fRos.48
+L  otedal
+
+fRos.49
+L  opaiin,o
+
+fRos.50
+L  otchdy
+
+fRos.51
+L  okchy
+
+fRos.52
+L  chkeedy
+
+fRos.53
+L  opairar
+
+fRos.54
+L  odee[z:?]y
+
+fRos.55
+L  okody
+
+fRos.56
+L  depcheky
+
+fRos.57
+L  ot[ch:a]
+
+fRos.59
+L  [o:a]dl
+
+fRos.61
+L  oteey
+
+
+fRos.58
+L  osy
+
+fRos.60
+L  d,dy
+
+fRos.94
+L  otchdaiin 2.41 otodar 1.85 otedar 1.66 otar,odaiin 2.42 olkaiin 1.45 otl 2.35 xasashe 1.46 ol 1.23 ar 1.08 a{ikh}e 2.00 chedaiin 1.61 ockhedy 1.68 shed[a:y] 2.41 otody 2.18 okedal,d 2.22 or,aiin 2.05 otody 0.97 toor 1.76 chepar 1.23 ol 0.82 chckhy 1.97 opchdar 2.07 o,r 1.29 a,r 1.38 al 1.21 xar 1.64 opor 1.13 olchedy 2.43 okalm 1.81 or 1.56 afalairidy (7.02 ring closes)
+
+fRos.95
+L  okaramal
+
+fRos.96
+L  opchdy
+
+fRos.97
+L  opdaram
+
+fRos.98
+L  oda
+
+fRos.99
+L  ofchdar
+
+fRos.100
+L  [o:a]tedam
+
+fRos.101
+L  lokedshs
+
+fRos.102
+L  otodar
+
+fRos.103
+L  otedaiin
+
+fRos.104
+L  okedy
+
+fRos.105
+L  xoltedy
+
+fRos.106
+L  op[ch:a]dam
+
+fRos.107
+L  otedy,oporam
+
+fRos.108
+L  ot[ch:?]dy
+
+fRos.109
+L  otody
+
+fRos.110
+L  chdain
+
+fRos.111
+L  oted[y:?]
+
+fRos.112
+L  opa{i'h}efchdy
+
+fRos.113
+L  sar ? odaiin,or
+
+fRos.114
+L  o ? dar ? [aiird:???]
+
+fRos.115
+L  oteoly
+
+fRos.116
+L  ofod[a:y]dy
+
+fRos.117
+L  opd[a:y]dy
+
+fRos.118
+L  otodey
+
+fRos.119
+L  otodedy
+
+
+fRos.18
+L  daldal
+
+fRos.19
+L  da[r:s]aldy
+
+fRos.20
+L  sais,od,r,ar 1.99 or 0.88 okal 2.51 okal 1.39 or 1.16 alal 1.41 ykal 1.01 ol 1.99 ar 2.09 ol 1.16 al 1.53 ol 1.51 al,lor 1.29 okan 0.96 okod 1.24 oked 0.77 okeo 0.95 ldy 3.53 opashs 1.66 otedy 1.83 chedchs 1.40 sheekedy 2.25 odal 1.59 shd 1.14 olkeedy 1.34 yky,kaiir 1.02 okchdy 1.70 otol,ar,y 5.17 aiin 1.18 aiir 1.48 oeal 1.76 okchdy 1.30 oly 5.01 okain 1.85 olkaiin 2.47 ody (5.34 ring closes)
+
+fRos.21
+L  oko
+
+fRos.22
+L  daiiny
+
+fRos.23
+L  do{cfhh}y
+
+fRos.24
+L  okedy
+
+fRos.25
+L  o[k:p]ary
+
+fRos.26
+L  opain
+
+fRos.27
+L  opar
+
+fRos.28
+L  adairy
+
+fRos.29
+L  dxar
+
+fRos.30
+L  okory
+
+fRos.31
+L  opo[k:t]chosody
+
+
+fRos.62
+L  otor 1.36 os 1.33 om 1.21 araiin 2.27 okeody 1.52 okar 1.48 odsheedy 2.16 odaiin 1.60 okchdy 1.97 okar 1.65 shor 1.99 okaiin 2.25 daiin 2.68 ofair 1.38 oly 1.88 olkair,odal 1.69 olkalor 0.82 olor 6.28 s 0.82 y 1.33 o 0.60 d 1.05 esha,x 2.20 k 0.82 r 1.10 olar 2.08 oteedaiin 1.93 otes,ar 2.38 yqos 2.10 aiiin 2.56 ol 1.64 qotod[y:?] 2.64 ol 1.79 oir 1.41 or 2.62 oroa 1.09 oteeedy 2.00 okal 2.23 okodar 1.59 otshe 2.95 okody 1.97 otedy 1.64 chdar 1.29 o' (9.30 ring closes)
+
+fRos.63
+L  oteedy
+
+fRos.64
+L  opy
+
+fRos.65
+L  odal
+
+fRos.66
+L  shdy
+
+fRos.67
+L  opchees
+
+fRos.68
+L  opar
+
+fRos.69
+L  daral
+
+fRos.70
+L  otdodar ? oedy
+
+fRos.71
+L  soshxor ? arar
+
+fRos.72
+L  otedaiin ? otedy
+
+fRos.73
+L  ytedar ? ary
+
+fRos.74
+L  opchadaiin
+
+fRos.75
+L  ols
+
+fRos.76
+L  ypal
+
+fRos.77
+L  opydsh
+
+fRos.78
+L  rshy
+
+fRos.79
+L  odl
+
+fRos.80
+L  dtedg
+
+fRos.81
+L  opy
+
+fRos.82
+L  ofdaj
+
+fRos.83
+L  ddary
+
+fRos.84
+L  ot[o:e]dy
+
+fRos.85
+L  dairdy
+
+fRos.86
+L  rody
+
+
+fRos.120
+L  opchdain
+
+fRos.121
+L  atdar ? shed
+
+fRos.122
+L  okedar 1.67 okody 1.89 okair 1.48 ched[y:o] 1.45 opar 0.83 ol 0.86 keeedy 2.07 s,ar,olkchedy 1.79 otedaiin 1.88 olky 1.99 or 2.26 aiin 1.83 ody 1.96 osain 2.03 xdar 1.69 odaiin 2.20 okedal 1.35 ol 1.20 ar 1.23 oekaiin 1.42 al,o 2.53 saldan 2.15 oteedy 1.69 otchdaiin 2.35 otedy 1.68 o[t:k]ar 0.96 aiin 2.56 yky 2.16 odaiin 2.44 okal 2.00 okalar (15.92 ring closes)
+
+fRos.123
+L  ofaraiin
+
+fRos.124
+L  okalar
+
+fRos.125
+L  okchdy
+
+fRos.126
+L  okedy
+
+fRos.127
+L  oteedy
+
+fRos.128
+L  otosaiin
+
+fRos.129
+L  otchdam
+
+fRos.130
+L  [o:?]tedy
+
+fRos.131
+L  okar
+
+fRos.132
+L  lashalg
+
+
+fRos.33
+L  [a:o]fair ? o?al?y
+
+fRos.34
+L  okody
+
+fRos.35
+L  okos 0.94 cpor 0.94 air,u 1.11 oteoteedy 1.53 otos 2.27 otedar 1.28 ches 1.33 okodainol 2.00 ykedy 1.62 eedor 2.06 tchdaiin 1.67 sy 2.78 sarald 1.22 todar 1.63 chkar 2.22 odair 1.62 or 1.95 oal 2.21 okchdy 1.56 seedy 2.53 oteedy 2.51 ykchda 2.06 cheky 1.74 o 0.97 aiin 1.96 okees 1.23 olar 1.30 or 1.38 ykeedy 2.24 okeo,lodaiin 1.70 or 2.46 olaiiin 1.48 olar (5.34 ring closes)
+
+fRos.36
+L  o?ochs 0.89 octhhy 1.13 osar,aram 1.53 arkeeody 1.26 ochdoral 1.02 oekairy 0.44 ytodaro 0.92 opalshy 0.56 or,arodar 1.23 ykodar 0.67 ykodar 1.02 ykary 1.14 opalxy
+
+fRos.37
+L  opoor,daly
+
+fRos.38
+L  okas ? oedady
+
+fRos.39
+L  kechy ? qolchedar,ar
+
+fRos.40
+L  otedy ? chdaiin ? oty
+
+fRos.41
+L  o[s:r]al
+
+fRos.42
+L  {cp}eey
+
+fRos.43
+L  okor
+
+
+fRos.32
+L  adashgasain
+
+fRos.44
+L  saschcphdy
+
+fRos.45
+L  otchdy ? otoldy
+
+fRos.46
+L  ofshedaiin
+
+fRos.87
+L  yke 1.72 okees 1.64 olchedy 1.56 okal,y 2.10 ol 1.13 otodar 1.02 shekal 6.03 olkar 1.70 cheykar 1.85 shal 3.13 qokal 2.01 okchr 1.11 otar 1.66 otody 1.70 otody 1.97 otody 1.93 otas 2.25 chfol 2.33 okshy 1.56 okem 2.10 okar 1.42 ar 1.56 okedy 1.43 okedy 1.60 okchedy 1.22 eeekchedy 1.99 ofchdor 1.08 qotchdy 1.38 kar 1.92 chdar,chekolko{iph} (4.38 ring closes)
+
+fRos.88
+L  ofairy
+
+fRos.89
+L  okady
+
+fRos.90
+L  okchdy ? kary
+
+fRos.91
+L  oraiinchy
+
+fRos.93
+L  dar[ch:ee]dy
+
+
+fRos.92
+L  opodchd[a:?]l
+
+fRos.133
+L  ok,ar,ar 0.47 okary 1.65 otodeed 1.82 odar 1.14 chekaiin 1.56 oe ? [illegible] ? [a:o]iin 1.92 okees 1.58 oiir 2.23 odaiin 1.88 okalol 2.72 aiiin 2.25 okal,ol 2.19 otar 1.45 chchdam 2.13 chetey 1.71 otodches 1.69 oteesey 1.84 chckhy 1.74 otody 1.64 otal 1.18 chedal 1.30 opal 1.42 olkar 2.27 okedaiin 1.97 oror (9.60 ring closes)
+
+fRos.134
+L  o@214;alda
+
+fRos.135
+L  osar?m
+
+fRos.136
+L  oparodam
+
+fRos.137
+L  otam ? opchody ? oteey
+
+fRos.138
+L  ?opar ? chepchey ? oteedy ? olaiin ? osshy
+
+fRos.139
+L  tol ? ofar ? chefaiin ? ol
+
+fRos.140
+L  okchy ? qokedy ? qokedy
+
+fRos.141
+L  tol ? teoor ? o,l,chekor
+
+fRos.142
+L  okar ? olche[t:k]y ? daiin
+
+fRos.143
+L  ok[?:ee]dy ? qokchy ? chfady ? or[o:y]
+
+fRos.144
+L  [o:?]keechy ? okol ? shee[o:y] ? tolf[ch:a]d
+
+fRos.145
+L  saiir ? shodaiin
+
+fRos.146
+L  dor
+
+fRos.147
+L  oky
+
+fRos.148
+L  roo
+
+fRos.149
+L  otol
+
+fRos.150
+L  ardas
+
+fRos.151
+L  l,chdy
+
+fRos.152
+L  oparod
+
+fRos.153
+L  shckhdy
+
+fRos.154
+L  tshdy
+
+fRos.155
+L  opchd
+
+fRos.156
+L  opchdy
+
+fRos.157
+L  qokal
+
+fRos.158
+L  shet[?:a]
+
+fRos.159
+L  opchsy
+
+fRos.160
+L  cheyky
 
 === f86v3 ===
 f86v3.1
@@ -10147,7 +10636,7 @@ f86v3.4
 L  ykaiin 1.15 qoeedy 2.43 q[a:o]r 1.65 aiin 2.64 yteeey 3.27 ar 1.19 aiin 1.41 ar 0.60 am
 
 f86v3.5
-L  ysheey 2.07 qotaiin 2.09 chdy 2.49 ypsheor 1.56 ytain 1.42 otain 1.52 ytam
+L  ysheey 2.07 qotaiin 2.09 chdy 2.49 ypshear 1.56 ytain 1.42 otain 1.52 ytam
 
 f86v3.6
 L  daiinls,aiin 1.06 chcthy 2.67 ykaiin 1.90 ykaiin 2.44 chdar 1.69 ar,aiin
@@ -10529,7 +11018,7 @@ L  paiin 2.20 otar 2.10 otolkshy 1.67 qokshey 1.91 ar 1.29 otalky 1.86 chear 1.4
 
 === f87r ===
 f87r.1
-L  poalshsal 1.74 shocphor 2.29 ypchocpheosaiin 1.69 oteodal 1.14 saiin
+L  poalshsal 1.74 sho'cphor 2.29 ypchocpheosaiin 1.69 oteodal 1.14 saiin
 
 f87r.2
 L  dcheeckhos 2.35 chety 1.73 cthodal 1.73 yteodam 0.00 cphe[ckh:cth]y 1.40 syty
@@ -10571,7 +11060,7 @@ f87r.14
 L  daiin 1.83 shol 1.70 cthey 1.77 okeol 1.82 cheor 2.01 okeeo 0.73 daiim
 
 f87r.15
-L  shos 1.94 cheol 1.33 cheos 2.39 ckhey 1.27 saiin 1.73 qockheol 0.33 daiin
+L  shos 1.94 cheol 1.33 cheos 2.39 ckhey 1.27 saiin 1.73 qo'ckheol 0.33 daiin
 
 f87r.16
 L  yteeos 1.78 cheol 1.68 dcheeol
@@ -10906,7 +11395,7 @@ f89r2.27/1
 L  o 0.96 cheol 1.21 soiiin 1.76 dair 1.74 chey 1.12 daiin
 
 f89r2.28
-L  o 0.76 r 1.17 ain 1.96 ar 1.06 ain 2.08 ol 0.98 daiin 1.42 qoaiin 1.90 ol 1.96 chkaiin 2.14 daiin 2.49 okar ? dair
+L  o 0.76 r 1.17 ain 1.96 ar 1.06 ain 2.08 ol 0.98 daiin 1.42 qoaiin 1.90 ol 1.96 chkaiin 2.14 daiin 2.49 okar 1.92 dair
 
 f89r2.28/1
 L  y? 0.67 dairl
@@ -11007,7 +11496,7 @@ f89v2.10
 L  dair 1.26 or 2.38 cheol 1.64 chom 1.57 qol 3.18 cheo 1.06 lcho 1.12 lor 1.09 cheo 0.81 daiin 1.81 chkam
 
 f89v2.r10
-L  okory 8.65 otair 0.81 chody 24.88 dyzar[a:ii]n 24.12 opcheedoy
+L  okory 8.65 otair 0.81 chody 24.88 dyzar[a:ii]n 24.12 opcheed[e:o]y
 
 f89v2.15
 L  sor 1.29 oairar 1.26 sheety 4.47 chod 1.51 s 0.92 kory 2.69 oeear 1.51 eair 1.00 sheotain 0.65 ytodaiin
@@ -11131,7 +11620,7 @@ L  deeocthey 2.05 keeeol 1.00 sheol 1.92 [c:s:?]tsheol 1.69 daiin
 
 === f90v2 ===
 f90v2.1
-L  {c@181;h}da{i@133;h}y 1.04 qocfhey 2.49 opol 0.84 raiin 1.57 ofchedal 1.13 s? 3.00 shese 1.01 shodaiin 1.59 sheos
+L  cphda[ip:?h]y 1.04 qocfhey 2.49 opol 0.84 raiin 1.57 ofchedal 1.13 s? 3.00 shese 1.01 shodaiin 1.59 sheos
 
 f90v2.2
 L  podchey 2.06 ctheod 1.78 [ikh:ckh]eeos 1.25 cheey 1.82 ykeey 1.82 s 1.34 oes 2.52 qok[ee:ch]ar 1.48 s 0.96 ain 1.15 sam
@@ -11186,7 +11675,7 @@ f93r.8
 L  lor 1.18 sheeody 2.09 chodaiin 1.01 [s:r]odar
 
 f93r.9
-L  shodam 2.19 okcheody 1.95 ctho 0.50 ckhol
+L  shodam 2.19 okcheody 1.95 ctho 0.50 ckho'l
 
 f93r.10
 L  ychor 1.47 chey 1.36 keol 1.89 cheol 1.64 ckhody
@@ -11586,7 +12075,7 @@ f99r.15
 L  pcheody 1.26 oteody 7.63 daiin 0.00 cpheey 2.06 tshol 1.76 dal 1.42 cfheol 1.68 olaiin 1.53 sar
 
 f99r.16
-L  saroshy 1.38 shor 1.88 sshor 2.74 sheol 1.12 kol 0.54 sheol 1.09 qoeol 1.98 shol 0.79 kol 1.51 ckhol 1.42 ckhory
+L  saroshy 1.38 shor 1.88 sshor 2.74 sheol 1.12 kol 0.54 sheol 1.09 q'oeol 1.98 shol 0.79 kol 1.51 ckhol 1.42 ckhory
 
 f99r.17
 L  dcheor 2.42 ch[s:r] 1.58 al 2.42 yckhy 1.92 okeol 1.50 ckhor 2.01 oraiin 1.85 chor 1.38 qokeeor 1.39 chory
@@ -11683,7 +12172,7 @@ f99v.13
 L  okoraiin 1.04 okol 1.55 shocthy 1.42 qokor 1.32 oloiram
 
 f99v.14
-L  okoldody
+L  ok[a:o]ldody
 
 f99v.r10
 L  oeeesary 4.92 daiiine 4.35 sary 8.37 saiino 11.39 otolsar 2.55 osary
@@ -11903,7 +12392,7 @@ L  ysho 1.12 qykeeol 1.69 chol 1.96 sho 1.52 odor 2.29 dor 1.01 chees 2.15 ykeeo
 
 === f101v ===
 f101v.r1
-L  sairaly 6.55 otaldy 16.17 otal 17.52 yta ? dokor 16.74 orar 20.43 otarar 9.88 otoly 22.21 soraly
+L  sairaly 6.55 otaldy 16.17 otal 17.52 yta ? dokor 16.74 orar 20.43 otarar 9.88 otoly 21.87 soraly
 
 f101v.r2
 L  okol 12.75 arom 11.31 orar 0.75 am 20.87 or ? dytoly 16.78 olkor 13.43 dolary 15.05 odor 15.64 olaran
@@ -11936,7 +12425,7 @@ f101v.27
 L  sal 1.45 chol 1.90 choly 2.21 okeeey 1.42 dal 1.63 qol 2.21 shckheol 3.80 chol 2.45 cthear 2.00 keey ? sheeo 2.96 ol 1.00 chs 2.14 oraiin 1.96 qokeeey 2.29 saiir 2.31 qodaiin 2.26 cheol 1.67 qokeey 1.88 daiin 1.28 cheodam
 
 f101v.28
-L  teol 1.27 cheol 2.36 etchey ? or 1.29 cheol 1.70 cthol 1.95 cholaiin 1.88 chol 0.88 qkar
+L  teol 1.27 cheol 2.36 etche? ? or 1.29 cheol 1.70 cthol 1.95 cholaiin 1.88 chol 0.88 qkar
 
 === f102r1 ===
 f102r1.r1
@@ -12031,7 +12520,7 @@ f102r2.18
 L  okol 1.00 shey 2.38 qockhey 2.39 dol 1.98 shey 2.43 dol 1.38 sheey 2.15 qokol 1.62 daiin 0.40 oky 1.38 oky
 
 f102r2.19
-L  qokeod 1.77 okeal 1.66 okeol 1.20 ycheo 1.04 ckhey 1.85 qkeody 1.64 qokey 1.73 ody 0.97 keeody 0.96 chody
+L  qokeod 1.77 okeal 1.66 okeol 1.20 ycheo 1.04 ckhey 1.85 qkeody 1.64 qokey 1.73 ody 0.97 keeo[d:?]y 0.96 chody
 
 f102r2.20
 L  ykeey 1.04 keeol 1.81 cheor 1.38 ydeeal 2.14 cheody 2.10 qkeead 1.04 olchey
@@ -12558,7 +13047,7 @@ f104r.22
 L  tshedar 1.32 chllo 1.48 rl 2.26 shed 1.87 kchedy 2.12 chokor 2.15 cheedy 2.57 opchar 1.17 cheor 2.11 chckhey 1.00 taiin 0.81 dam
 
 f104r.23
-L  ol 1.29 sheo 0.57 ckhey 2.19 chol 0.95 kechdy 1.81 okeedal 0.71 lkain 2.65 chol 0.95 keeody 2.16 otchor 1.93 aiir 1.22 chol 1.42 kar 0.63 alol
+L  ol 1.29 sheo 0.57 ckhey 2.19 chol 0.95 kechdy 1.81 okeedal 0.71 lkain 2.65 [sh:ch]ol 0.95 keeody 2.16 otchor 1.93 aiir 1.22 chol 1.42 kar 0.63 alol
 
 f104r.24
 L  daiin 1.95 char 2.08 qotal 2.67 okechol 1.58 olkeeor 2.39 olkeeodal 1.43 lkaiin 2.29 chalkeeedy 1.66 qokam
@@ -12764,7 +13253,7 @@ L  daiin 2.10 ycheeo 0.75 chey 2.93 okeeey 1.44 qokeeey 3.25 okeey 1.90 okeey
 
 === f105r ===
 f105r.1
-L  @199;aiin 0.83 dar 2.48 chcphy 2.38 qokeey 2.33 qopaiin 2.25 ypcheeey 3.16 saraisl 1.84 aiin 2.10 cheedy 1.90 kaiin 1.98 arody
+L  paiin 0.83 dar 2.48 chcphy 2.38 qokeey 2.33 qopaiin 2.25 ypcheeey 3.16 saraisl 1.84 aiin 2.10 cheedy 1.90 kaiin 1.98 arody
 
 f105r.2
 L  dshees 1.80 yey 1.48 cheey 1.96 raiin 1.79 otchdy 1.42 qodos 2.10 ches 1.43 or 2.43 cheey
@@ -12842,7 +13331,7 @@ f105r.25
 L  deeedy 2.01 cheodkedy 1.84 chedy 1.41 decthdy 1.37 daiiils 2.27 airols
 
 f105r.26
-L  pdal 1.53 sheey 1.32 yqopchy 1.76 airal 1.57 sheey 0.43 fchdy 1.22 qopchdy 1.33 raiir 0.57 oky 2.43 chdedy 0.81 qodeedy 1.91 qokedy
+L  pdal 1.53 sheey 1.32 yqopchy 1.76 airal 1.57 sheey 0.43 fchdy 1.22 qopchdy 1.33 raiir 0.57 oky 2.43 chdedy 0.81 q'odeedy 1.91 qokedy
 
 f105r.27
 L  dair 2.33 cho 0.95 al 2.85 r 2.09 lal 1.76 cheesy 1.44 cphedy
@@ -13223,7 +13712,7 @@ f106v.29
 L  ycheey 1.65 olchey 1.75 chedy 0.83 qotaiin 1.62 cheos 1.87 otaiin 1.25 otain 1.46 chotar 1.32 olos 1.25 aiin 1.17 cheog
 
 f106v.30
-L  otaiin 1.98 okochey 1.48 qody 1.74 oeesysarx 0.78 okeey 1.45 oteedy 2.05 ksheody 1.04 qokeedy 1.45 qotokody
+L  otaiin 1.98 okochey 1.48 qody 1.74 o[i:e][n:e?]ysarx 0.78 okeey 1.45 oteedy 2.05 ksheody 1.04 qokeedy 1.45 qotokody
 
 f106v.31
 L  sheey 0.57 ko 0.96 shody 1.84 chosaiin 1.31 olcham
@@ -13679,7 +14168,7 @@ f108r.30
 L  ykeol 1.60 chedal 2.42 chokedy 2.23 o 0.82 qokedy 1.41 okchedy 1.24 saiin 0.96 alkan
 
 f108r.31
-L  keol 1.14 sheody 1.17 qokedy 1.18 qokeedy 1.18 qokoy 1.52 qoiiedy 1.91 otedy 1.50 qokedy 1.14 qokedy 1.09 qokal
+L  keol 1.14 sheody 1.17 qokedy 1.18 qokeedy 1.18 qokoy 1.52 qotedy 1.91 otedy 1.50 qokedy 1.14 qokedy 1.09 qokal
 
 f108r.32
 L  ykedar 1.82 chedy 1.50 qokey 1.90 lkeedy 1.77 otedy 1.82 okedy 1.67 otedy 1.68 otal 1.41 shol 1.24 alodar 0.90 or 0.87 alold
@@ -14144,7 +14633,7 @@ f111v.23
 L  qokaiin 0.98 sheckhy 1.43 qokar 1.00 chalkain 1.54 chckhedy 1.53 lcheol 1.75 okaiin 1.68 qokain 1.02 cheol 1.12 daiin 0.81 lam
 
 f111v.24
-L  cheodain 1.13 qokar 1.45 otain 1.02 chedy 0.65 lkain 0.97 chey 1.52 shckhy 1.43 qokl 0.92 chedy 1.94 qokar 1.05 chctham
+L  cheodain 1.13 qokar 1.45 otain 1.02 chedy 0.65 lkain 0.97 chey 1.52 shckhy 1.43 qokl 0.92 chedy 1.94 qo'kar 1.05 chctham
 
 f111v.25
 L  tair 1.32 alchedar 1.19 shykaiin 0.98 chd[i:e]y
@@ -14434,7 +14923,7 @@ f112v.23
 L  ycheol 0.91 keeor 2.34 olkeeey 1.55 chedain 1.87 ol 1.34 cheedaiin 2.30 sheedy 2.00 qokeedy 1.36 qotain
 
 f112v.24
-L  saiin 1.44 ar 1.49 okain 2.13 otchedy 0.68 qokeedy 1.55 eeedeed 1.89 ckhedy 1.50 cheedaiin 1.20 cheedy
+L  saiin 1.44 ar 1.49 okain 2.13 otchedy 0.68 qokeedy 1.55 eeedeed 1.89 ckhedy 1.50 cheedaiin 1.20 chee[d:?]y
 
 f112v.25
 L  pchdaiin 1.79 shedy 1.55 otaiin 1.55 cheedy 1.36 qokeeey 1.28 lkeeedy 2.09 cheey 0.75 lor 1.14 eeedy 0.60 qokeey
@@ -14727,7 +15216,7 @@ f113v.20
 L  lkaiin 1.57 chckhhy 1.87 chody 1.82 otchar 0.94 ar 2.34 otary 1.45 olaiin
 
 f113v.21
-L  polaiin 0.96 otar 1.38 qotain 1.86 chtol 1.67 tarol 1.91 cheol 1.36 kaiin 2.14 chpkcheos 1.61 okar 1.80 a{ith}ar 0.79 lo
+L  polaiin 0.96 otar 1.38 qotain 1.86 chtol 1.67 tarol 1.91 cheol 1.36 kaiin 2.14 chpkcheos 1.61 okar 1.80 a{ith}ar 0.79 l'o
 
 f113v.22
 L  okaiin 1.73 okaiin 2.37 cheeky 1.64 raiin 2.16 olal 1.34 okaiin 1.22 cheody 1.67 okaiin 1.78 okaiin 2.03 otar 1.11 aly
@@ -14929,7 +15418,7 @@ f114r.38
 L  qoeedy 1.95 qokchedy 2.15 cheey 1.81 raiin 1.85 arain 2.07 aiin 1.81 al 1.33 chol 0.51 ?
 
 f114r.39
-L  todaiin 1.54 cheoltchedaiin 2.15 daiin 1.53 okar 1.96 qoeedain 1.41 ycho 1.15 oedair 2.77 opchedy 2.30 qetchar
+L  todaiin 1.54 cheoltchedaiin 2.15 daiin 1.53 okar 1.96 qoeedain 1.41 ycho 1.15 oedair 1.75 opchedy 2.30 qetchar
 
 f114r.40
 L  yteedy 1.82 qotey 1.56 qoedaiin 1.40 qokchedy 1.61 teedy 1.05 qoteeedy 1.53 qotar 2.43 otees 1.65 chos 1.85 otchdy

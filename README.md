@@ -1,8 +1,8 @@
 # Voynich Digitized Original Glyphs
 
-**Version Jost_WV_1b (working version). PRELIMINARY BETA: it still contains errors, and they are being corrected step by step.**
+**Version Jost_WV_1c (working version). PRELIMINARY BETA: it still contains errors, and they are being corrected step by step.**
 
-Glyphs of the Voynich manuscript (Beinecke MS 408) as the exact shape of their ink, together with their measurements and the transliteration. 226 pages, 37,718 words, 171,976 glyphs.
+Glyphs of the Voynich manuscript (Beinecke MS 408) as the exact shape of their ink, together with their measurements and the transliteration. 227 pages, 38,207 words, 174,455 glyphs.
 
 **[Open Main Site](https://jojo-jost.github.io/voynich-digitized-original-glyphs/)**
 
@@ -15,13 +15,13 @@ This is not a decipherment. EVA names are labels only, not letters and not sound
 
 ## Downloads
 
-Status 1 January 2027.
+Status 2 January 2027.
 
 | File | Contents |
 |---|---|
-| [Everything](downloads/Jost_WV_1b_three_levels_complete.zip) | Reading, measurements and exact shapes, one text file per page |
-| [Reading and measurements](downloads/Jost_WV_1b_reading_and_measurements.zip) | The same without the exact shapes |
-| [Reading only](downloads/Jost_WV_1b_reading_all_pages.txt) | One text file for all pages |
+| [Everything](downloads/Jost_WV_1c_three_levels_complete.zip) | Reading, measurements and exact shapes, one text file per page |
+| [Reading and measurements](downloads/Jost_WV_1c_reading_and_measurements.zip) | The same without the exact shapes |
+| [Reading only](downloads/Jost_WV_1c_reading_all_pages.txt) | One text file for all pages |
 
 [How the files are built](downloads/README.md)
 

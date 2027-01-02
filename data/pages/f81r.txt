@@ -1,4 +1,4 @@
-# VOYNICH f81r IN THREE LEVELS. Version Jost_WV_1b, 1 January 2027. Preliminary working version, still contains errors.
+# VOYNICH f81r IN THREE LEVELS. Version Jost_WV_1c, 2 January 2027. Preliminary working version, still contains errors.
 # Photograph: scan 1006220, Beinecke Library, Yale. Masks: Glyph Atlas by Edward Bozzard, with kind permission.
 # Glyph names (EVA) are labels only, not letters and not sounds.
 # All measurements in U: 1.00 U = height of o and a on this page (median) = 21 pixels. Conversion to the photograph (pixels of the full-size Yale photograph, counted from 0, factor 1): Photo 1006220: x_photo = x, y_photo = y.
