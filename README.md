@@ -40,7 +40,7 @@ The list has one line per correction:
 
 ## Use
 
-The transliteration may be used freely. If you publish work based on it, please cite the source and the version (for example: Jost_WV_1c, 2 January 2027).
+The transliteration may be used freely. If you publish work based on it, please cite the source and the version (for example: Jost_WV_1c, 2 January 2027). The sources named below keep their own terms and credits.
 
 ## Sources and licences
 

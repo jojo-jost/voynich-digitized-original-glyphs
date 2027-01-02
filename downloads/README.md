@@ -12,6 +12,6 @@ Each page of the manuscript is one plain text file with three levels.
 
 EVA names are labels only, not letters and not sounds.
 
-The transliteration may be used freely. If you publish work based on it, please cite the source and the version (for example: Jost_WV_1c, 2 January 2027).
+The transliteration may be used freely. If you publish work based on it, please cite the source and the version (for example: Jost_WV_1c, 2 January 2027). The sources named below keep their own terms and credits.
 
 Sources: Beinecke Rare Book and Manuscript Library, Yale University, MS 408 (photographs); masks: Glyph Atlas by Edward Bozzard, with kind permission; René Zandbergen, ZL transliteration 3b (voynich.nu); Voynichese.com; Takeshi Takahashi.
