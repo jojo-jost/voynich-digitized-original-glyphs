@@ -38,6 +38,10 @@ The list has one line per correction:
 - `M id x y width height note` is a new shape. x and y are the top left corner in pixels of the full-size photograph, as in the page file (level 3). An id with `~name` was traced on an earlier release, where the glyph had that name; its coordinates are valid all the same.
 - `L id reading note` is a new reading of a word. Reading and note are UTF-8 in base64url, `-` means empty.
 
+## Use
+
+The transliteration may be used freely. If you publish work based on it, please cite the source and the version (for example: Jost_WV_1c, 2 January 2027).
+
 ## Sources and licences
 
 Photographs: Beinecke Rare Book and Manuscript Library, Yale University, MS 408. Readings: René Zandbergen, ZL transliteration 3b; Voynichese.com; Takeshi Takahashi. Masks: Glyph Atlas by Edward Bozzard, with kind permission. Details in [licenses/SOURCES.md](licenses/SOURCES.md).
